@@ -31,13 +31,17 @@ EXTRA_AREAS = {iso: "European Union" for iso in EU} | {"TWN": "China", "HKG": "C
 # China-claimed areas drawn as part of China (author's choice): the base map has no separate area for them, so
 # approximate outlines (lon, lat; clockwise, which is what Plotly fills as the inside) are painted over the base
 # map in China's colour. They add no data. Taiwan has its own map area and is handled through EXTRA_AREAS.
-CLAIMED = {
-    "Zangnan": [(91.6, 27.8), (92.4, 27.9), (93.0, 28.2), (93.8, 28.7), (94.5, 29.2), (95.2, 29.1), (95.8, 29.3),
-                (96.4, 29.2), (96.9, 28.6), (97.4, 28.3), (97.2, 27.9), (96.6, 27.7), (95.9, 27.3), (95.2, 27.4),
-                (94.3, 27.5), (93.5, 27.0), (92.6, 26.9), (91.9, 27.1), (91.6, 27.8)],
-    "Aksai Chin": [(77.8, 35.5), (79.0, 35.9), (80.2, 35.6), (80.3, 35.0), (79.5, 34.0), (78.7, 34.3),
-                   (78.0, 34.5), (77.8, 35.5)],
+CLAIMED = {   # each outline reaches well into China's own area so no white seam shows along the shared border
+    "Zangnan": [(91.5, 27.8), (91.6, 28.5), (92.5, 28.9), (93.5, 29.4), (94.5, 29.9), (95.5, 30.0), (96.5, 29.8),
+                (97.6, 28.8), (97.4, 28.2), (97.2, 27.9), (96.6, 27.7), (95.9, 27.3), (95.2, 27.4),
+                (94.3, 27.5), (93.5, 27.0), (92.6, 26.9), (91.9, 27.1), (91.5, 27.8)],
+    "Aksai Chin": [(77.8, 35.5), (78.5, 36.2), (79.5, 36.4), (80.8, 36.0), (81.0, 35.0), (80.4, 33.9),
+                   (79.5, 34.0), (78.7, 34.3), (78.0, 34.5), (77.8, 35.5)],
 }
+CLAIMED_GEOJSON = {"type": "FeatureCollection", "features": [
+    {"type": "Feature", "id": name, "properties": {},
+     "geometry": {"type": "Polygon", "coordinates": [[list(p) for p in outline]]}}
+    for name, outline in CLAIMED.items()]}
 AREAS = (country[country["iso3"] != ""][["iso3", "country"]].drop_duplicates()
          .pipe(lambda d: pd.concat([d, pd.DataFrame(list(EXTRA_AREAS.items()), columns=["iso3", "country"])]))
          .drop_duplicates("iso3"))
@@ -122,12 +126,19 @@ def v1_figure(sel):
             locations=d["iso3"], z=[1] * len(d), customdata=d["country"],
             colorscale=[[0, colour], [1, colour]], showscale=False, marker_line=dict(color="white", width=0.6),
             hovertemplate=f"<b>{c}</b><br>{fmt(v.h100e)} H100e ({fmt(v.h100e_low)}–{fmt(v.h100e_high)})<extra></extra>"))
-    china = cols.get("China") or (RAMP[int(areas.loc[areas["country"] == "China", "bin"].iloc[0])]
-                                   if snap.loc["China", "h100e"] > 0 else NO_DATA)
-    for outline in CLAIMED.values():
-        fig.add_trace(go.Scattergeo(lon=[p[0] for p in outline], lat=[p[1] for p in outline], mode="lines",
-                                    fill="toself", fillcolor=china, line=dict(color=china, width=0.5),
-                                    hoverinfo="skip"))
+    # claimed areas: their own map areas (custom GeoJSON) that look, hover and click exactly like China
+    cv = snap.loc["China"]
+    if "China" in cols:
+        china, tip = cols["China"], f"{fmt(cv.h100e)} H100e ({fmt(cv.h100e_low)}–{fmt(cv.h100e_high)})"
+    elif cv.h100e > 0:
+        b_ = int(areas.loc[areas["country"] == "China", "bin"].iloc[0])
+        china, tip = RAMP[b_], f"{BIN_LABELS[b_]} H100e"
+    else:
+        china, tip = NO_DATA, "no AI chips recorded"
+    fig.add_trace(go.Choropleth(
+        geojson=CLAIMED_GEOJSON, featureidkey="id", locations=list(CLAIMED), z=[1] * len(CLAIMED),
+        customdata=["China"] * len(CLAIMED), colorscale=[[0, china], [1, china]], showscale=False,
+        marker_line=dict(color=china, width=2), hovertemplate=f"<b>China</b><br>{tip}<extra></extra>"))
     base_layout(fig, dragmode=False, margin=dict(l=0, r=0, t=0, b=24))
     fig.update_geos(projection_type="natural earth", showframe=False, showcoastlines=False, showcountries=False,
                     showland=True, landcolor=NO_DATA, lataxis_range=[-58, 85], bgcolor="white")
