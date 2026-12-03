@@ -1,0 +1,12 @@
+body { margin: 0; background: #f5f6f8; font-family: Helvetica, Arial, sans-serif; color: #222; }
+.page { padding: 12px 18px; }
+.header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 10px; }
+h1 { font-size: 20px; margin: 0 0 4px 0; }
+.status { font-size: 13px; color: #333; }
+.reset { font-size: 13px; padding: 6px 14px; border: 1px solid #888; border-radius: 4px; background: white; cursor: pointer; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 42vh 42vh; gap: 12px; }
+.frame { background: white; border: 1px solid #dde1e6; border-radius: 6px; padding: 8px 10px; display: flex; flex-direction: column; min-height: 0; }
+.frame-title { font-weight: bold; font-size: 14px; }
+.frame-hint { font-size: 12px; color: #555; margin: 2px 0 4px 0; }
+.graph { flex: 1; min-height: 0; }
+.footer { font-size: 11px; color: #555; margin-top: 8px; }

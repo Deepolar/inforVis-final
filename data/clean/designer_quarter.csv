@@ -1,0 +1,4936 @@
+quarter,country,designer,h100e
+2022 Q1,Algeria,Nvidia,2.4
+2022 Q1,Angola,Nvidia,23.0
+2022 Q1,Argentina,Nvidia,297.7
+2022 Q1,Armenia,Nvidia,1.6
+2022 Q1,Bahrain,Nvidia,24.7
+2022 Q1,Bangladesh,Nvidia,3.4
+2022 Q1,Barbados,Nvidia,17.1
+2022 Q1,Belize,Nvidia,0.8
+2022 Q1,Bermuda,Nvidia,1.4
+2022 Q1,Bolivia,Nvidia,7.1
+2022 Q1,Bonaire,Nvidia,0.4
+2022 Q1,Bosnia and Herzegovina,Nvidia,2.2
+2022 Q1,Brazil,Nvidia,264.5
+2022 Q1,Cambodia,Nvidia,2.5
+2022 Q1,Canada,Nvidia,345.7
+2022 Q1,Cayman Islands,Nvidia,2.2
+2022 Q1,Central African Republic,Nvidia,0.8
+2022 Q1,Chile,Nvidia,6.6
+2022 Q1,China,Nvidia,3035.4
+2022 Q1,Colombia,Nvidia,1.0
+2022 Q1,Costa Rica,Nvidia,8.1
+2022 Q1,Cuba,Nvidia,1.7
+2022 Q1,Democratic Republic of the Congo,Nvidia,10.2
+2022 Q1,Djibouti,Nvidia,12.7
+2022 Q1,Dominican Republic,Nvidia,15.6
+2022 Q1,Ecuador,Nvidia,44.1
+2022 Q1,Egypt,Nvidia,328.0
+2022 Q1,El Salvador,Nvidia,37.3
+2022 Q1,Ethiopia,Nvidia,29.7
+2022 Q1,European Union,Nvidia,1986.4
+2022 Q1,Faroe Islands,Nvidia,5.1
+2022 Q1,Fiji,Nvidia,2.0
+2022 Q1,French Guiana,Nvidia,0.6
+2022 Q1,Georgia,Nvidia,1.3
+2022 Q1,Gibraltar,Nvidia,0.4
+2022 Q1,Guatemala,Nvidia,6.1
+2022 Q1,Haiti,Nvidia,1.5
+2022 Q1,Honduras,Nvidia,1.2
+2022 Q1,Iceland,Nvidia,99.1
+2022 Q1,Indonesia,Nvidia,493.1
+2022 Q1,Iraq,Nvidia,23.6
+2022 Q1,Israel,Nvidia,3.9
+2022 Q1,Ivory Coast,Nvidia,7.1
+2022 Q1,Jamaica,Nvidia,4.6
+2022 Q1,Japan,Nvidia,33.2
+2022 Q1,Kuwait,Nvidia,29.0
+2022 Q1,Kyrgyzstan,Nvidia,0.9
+2022 Q1,Laos,Nvidia,4.1
+2022 Q1,Lesotho,Nvidia,0.4
+2022 Q1,Libya,Nvidia,13.1
+2022 Q1,Mali,Nvidia,20.1
+2022 Q1,Marshall Islands,Nvidia,0.8
+2022 Q1,Martinique,Nvidia,0.5
+2022 Q1,Mauritius,Nvidia,0.4
+2022 Q1,Mongolia,Nvidia,4.6
+2022 Q1,Montenegro,Nvidia,1.0
+2022 Q1,Morocco,Nvidia,6.4
+2022 Q1,Namibia,Nvidia,3.7
+2022 Q1,New Caledonia,Nvidia,1.4
+2022 Q1,Nigeria,Nvidia,31.3
+2022 Q1,North Macedonia,Nvidia,1.4
+2022 Q1,Norway,Nvidia,104.3
+2022 Q1,Oman,Nvidia,8.1
+2022 Q1,Palestine,Nvidia,1.9
+2022 Q1,Panama,Nvidia,0.4
+2022 Q1,Paraguay,Nvidia,30.3
+2022 Q1,Philippines,Nvidia,1.1
+2022 Q1,Qatar,Nvidia,304.1
+2022 Q1,Rwanda,Nvidia,19.0
+2022 Q1,Réunion,Nvidia,0.4
+2022 Q1,Saint Lucia,Nvidia,1.9
+2022 Q1,Saint Pierre and Miquelon,Nvidia,1.0
+2022 Q1,Saint Vincent and the Grenadines,Nvidia,1.2
+2022 Q1,Saudi Arabia,Nvidia,5.9
+2022 Q1,Serbia,Nvidia,6.2
+2022 Q1,Sierra Leone,Nvidia,5.0
+2022 Q1,Singapore,Nvidia,332.9
+2022 Q1,Somalia,Nvidia,1.3
+2022 Q1,South Africa,Nvidia,28.9
+2022 Q1,Sri Lanka,Nvidia,0.8
+2022 Q1,Suriname,Nvidia,2.7
+2022 Q1,Thailand,Nvidia,1404.4
+2022 Q1,Timor-Leste,Nvidia,5.5
+2022 Q1,Trinidad and Tobago,Nvidia,0.6
+2022 Q1,Tunisia,Nvidia,2.9
+2022 Q1,Turkey,Nvidia,133.2
+2022 Q1,U.S. Virgin Islands,Nvidia,0.5
+2022 Q1,United Arab Emirates,Nvidia,146.6
+2022 Q1,United Kingdom,Nvidia,82.0
+2022 Q1,United States,Nvidia,12334.3
+2022 Q1,Uruguay,Nvidia,1.2
+2022 Q1,Uzbekistan,Nvidia,0.9
+2022 Q1,Venezuela,Nvidia,3.1
+2022 Q1,Yemen,Nvidia,0.8
+2022 Q1,Zambia,Nvidia,1.6
+2022 Q1,Zimbabwe,Nvidia,3.6
+2022 Q2,Algeria,Nvidia,216.5
+2022 Q2,Andorra,Nvidia,2.2
+2022 Q2,Angola,Nvidia,49.1
+2022 Q2,Argentina,Nvidia,729.0
+2022 Q2,Armenia,Nvidia,21.9
+2022 Q2,Bahamas,Nvidia,0.4
+2022 Q2,Bahrain,Nvidia,123.3
+2022 Q2,Bangladesh,Nvidia,4.2
+2022 Q2,Barbados,Nvidia,17.1
+2022 Q2,Belize,Nvidia,0.8
+2022 Q2,Bermuda,Nvidia,6.7
+2022 Q2,Bolivia,Nvidia,43.2
+2022 Q2,Bonaire,Nvidia,0.4
+2022 Q2,Bosnia and Herzegovina,Nvidia,5.2
+2022 Q2,Brazil,Nvidia,901.6
+2022 Q2,Brunei,Nvidia,51.7
+2022 Q2,Burkina Faso,Nvidia,1.9
+2022 Q2,Cambodia,Nvidia,9.0
+2022 Q2,Canada,Nvidia,1245.0
+2022 Q2,Cayman Islands,Nvidia,4.6
+2022 Q2,Central African Republic,Nvidia,0.8
+2022 Q2,Chile,Nvidia,6.6
+2022 Q2,China,Nvidia,6033.0
+2022 Q2,Colombia,Nvidia,2.5
+2022 Q2,Cook Islands,Nvidia,1.3
+2022 Q2,Costa Rica,Nvidia,68.1
+2022 Q2,Cuba,Nvidia,25.4
+2022 Q2,Democratic Republic of the Congo,Nvidia,30.9
+2022 Q2,Djibouti,Nvidia,17.2
+2022 Q2,Dominica,Nvidia,3.8
+2022 Q2,Dominican Republic,Nvidia,23.9
+2022 Q2,Ecuador,Nvidia,94.0
+2022 Q2,Egypt,Nvidia,355.9
+2022 Q2,El Salvador,Nvidia,37.3
+2022 Q2,Eswatini,Nvidia,1.7
+2022 Q2,Ethiopia,Nvidia,41.6
+2022 Q2,European Union,Nvidia,2467.9
+2022 Q2,Faroe Islands,Nvidia,8.7
+2022 Q2,Fiji,Nvidia,21.1
+2022 Q2,French Guiana,Nvidia,0.6
+2022 Q2,Georgia,Nvidia,108.8
+2022 Q2,Gibraltar,Nvidia,6.0
+2022 Q2,Guadeloupe,Nvidia,1.1
+2022 Q2,Guatemala,Nvidia,7.7
+2022 Q2,Haiti,Nvidia,1.5
+2022 Q2,Honduras,Nvidia,4.0
+2022 Q2,Iceland,Nvidia,157.0
+2022 Q2,India,Nvidia,570.7
+2022 Q2,Indonesia,Nvidia,1030.0
+2022 Q2,Iraq,Nvidia,32.2
+2022 Q2,Israel,Nvidia,1508.7
+2022 Q2,Ivory Coast,Nvidia,19.2
+2022 Q2,Jamaica,Nvidia,5.3
+2022 Q2,Japan,Nvidia,1056.3
+2022 Q2,Jordan,Nvidia,4.2
+2022 Q2,Kazakhstan,Nvidia,13.1
+2022 Q2,Kosovo,Nvidia,7.0
+2022 Q2,Kuwait,Nvidia,35.0
+2022 Q2,Kyrgyzstan,Nvidia,8.2
+2022 Q2,Laos,Nvidia,4.9
+2022 Q2,Lesotho,Nvidia,0.4
+2022 Q2,Liberia,Nvidia,3.2
+2022 Q2,Libya,Nvidia,27.9
+2022 Q2,Malawi,Nvidia,0.3
+2022 Q2,Maldives,Nvidia,9.3
+2022 Q2,Mali,Nvidia,20.1
+2022 Q2,Marshall Islands,Nvidia,1.5
+2022 Q2,Martinique,Nvidia,0.5
+2022 Q2,Mauritania,Nvidia,8.0
+2022 Q2,Mauritius,Nvidia,1.0
+2022 Q2,Mexico,Nvidia,15407.1
+2022 Q2,Micronesia,Nvidia,1.3
+2022 Q2,Mongolia,Nvidia,6.8
+2022 Q2,Montenegro,Nvidia,10.7
+2022 Q2,Montserrat,Nvidia,0.4
+2022 Q2,Morocco,Nvidia,23.4
+2022 Q2,Myanmar,Nvidia,0.8
+2022 Q2,Namibia,Nvidia,6.2
+2022 Q2,Nepal,Nvidia,13.0
+2022 Q2,New Caledonia,Nvidia,3.6
+2022 Q2,New Zealand,Nvidia,3.2
+2022 Q2,Nicaragua,Nvidia,0.7
+2022 Q2,Nigeria,Nvidia,152.9
+2022 Q2,North Macedonia,Nvidia,5.8
+2022 Q2,Norway,Nvidia,229.7
+2022 Q2,Oman,Nvidia,225.0
+2022 Q2,Palestine,Nvidia,2.9
+2022 Q2,Panama,Nvidia,5.4
+2022 Q2,Papua New Guinea,Nvidia,6.1
+2022 Q2,Paraguay,Nvidia,103.1
+2022 Q2,Peru,Nvidia,0.5
+2022 Q2,Philippines,Nvidia,1.5
+2022 Q2,Puerto Rico,Nvidia,4.7
+2022 Q2,Qatar,Nvidia,925.4
+2022 Q2,Republic of the Congo,Nvidia,1.5
+2022 Q2,Rwanda,Nvidia,19.0
+2022 Q2,Réunion,Nvidia,2.0
+2022 Q2,Saint Lucia,Nvidia,3.3
+2022 Q2,Saint Pierre and Miquelon,Nvidia,1.0
+2022 Q2,Saint Vincent and the Grenadines,Nvidia,1.2
+2022 Q2,Saudi Arabia,Nvidia,13.2
+2022 Q2,Serbia,Nvidia,21.5
+2022 Q2,Sierra Leone,Nvidia,5.0
+2022 Q2,Singapore,Nvidia,896.9
+2022 Q2,Solomon Islands,Nvidia,0.9
+2022 Q2,Somalia,Nvidia,1.8
+2022 Q2,South Africa,Nvidia,479.0
+2022 Q2,Sri Lanka,Nvidia,0.8
+2022 Q2,Suriname,Nvidia,2.7
+2022 Q2,Switzerland,Nvidia,14.8
+2022 Q2,Thailand,Nvidia,1558.7
+2022 Q2,Timor-Leste,Nvidia,6.2
+2022 Q2,Tonga,Nvidia,0.3
+2022 Q2,Trinidad and Tobago,Nvidia,0.6
+2022 Q2,Tunisia,Nvidia,6.7
+2022 Q2,Turkey,Nvidia,637.7
+2022 Q2,U.S. Virgin Islands,Nvidia,0.5
+2022 Q2,Uganda,Nvidia,0.8
+2022 Q2,United Arab Emirates,Nvidia,3464.6
+2022 Q2,United Kingdom,Nvidia,430.6
+2022 Q2,United States,Nvidia,48565.4
+2022 Q2,Uruguay,Nvidia,1.2
+2022 Q2,Uzbekistan,Nvidia,32.3
+2022 Q2,Venezuela,Nvidia,21.8
+2022 Q2,Yemen,Nvidia,2.5
+2022 Q2,Zambia,Nvidia,26.0
+2022 Q2,Zimbabwe,Nvidia,17.0
+2022 Q3,Algeria,Nvidia,216.5
+2022 Q3,Andorra,Nvidia,5.3
+2022 Q3,Angola,Nvidia,75.5
+2022 Q3,Argentina,Nvidia,729.0
+2022 Q3,Armenia,Nvidia,40.0
+2022 Q3,Australia,Nvidia,974.9
+2022 Q3,Azerbaijan,Nvidia,11.700000000000001
+2022 Q3,Bahamas,Nvidia,0.4
+2022 Q3,Bahrain,Nvidia,142.4
+2022 Q3,Bangladesh,Nvidia,5.1
+2022 Q3,Barbados,Nvidia,17.1
+2022 Q3,Belize,Nvidia,1.6
+2022 Q3,Bermuda,Nvidia,6.7
+2022 Q3,Bolivia,Nvidia,71.0
+2022 Q3,Bonaire,Nvidia,0.8
+2022 Q3,Bosnia and Herzegovina,Nvidia,8.4
+2022 Q3,Brazil,Nvidia,937.1
+2022 Q3,Brunei,Nvidia,51.7
+2022 Q3,Burkina Faso,Nvidia,1.9
+2022 Q3,Cabo Verde,Nvidia,11.100000000000001
+2022 Q3,Cambodia,Nvidia,43.2
+2022 Q3,Canada,Nvidia,1379.7
+2022 Q3,Cayman Islands,Nvidia,16.900000000000002
+2022 Q3,Central African Republic,Nvidia,8.6
+2022 Q3,Chad,Nvidia,11.0
+2022 Q3,Chile,Nvidia,6.6
+2022 Q3,China,Nvidia,15511.0
+2022 Q3,Colombia,Nvidia,2.9
+2022 Q3,Cook Islands,Nvidia,1.3
+2022 Q3,Costa Rica,Nvidia,90.1
+2022 Q3,Cuba,Nvidia,27.8
+2022 Q3,Democratic Republic of the Congo,Nvidia,31.8
+2022 Q3,Djibouti,Nvidia,17.2
+2022 Q3,Dominica,Nvidia,3.8
+2022 Q3,Dominican Republic,Nvidia,44.300000000000004
+2022 Q3,Ecuador,Nvidia,109.4
+2022 Q3,Egypt,Nvidia,383.2
+2022 Q3,El Salvador,Nvidia,37.9
+2022 Q3,Eritrea,Nvidia,0.4
+2022 Q3,Eswatini,Nvidia,2.3
+2022 Q3,Ethiopia,Nvidia,43.800000000000004
+2022 Q3,European Union,Nvidia,8151.3
+2022 Q3,Faroe Islands,Nvidia,9.3
+2022 Q3,Fiji,Nvidia,32.699999999999996
+2022 Q3,French Guiana,Nvidia,0.6
+2022 Q3,French Polynesia,Nvidia,1.4
+2022 Q3,Georgia,Nvidia,110.4
+2022 Q3,Ghana,Nvidia,5.6000000000000005
+2022 Q3,Gibraltar,Nvidia,6.0
+2022 Q3,Guadeloupe,Nvidia,1.1
+2022 Q3,Guam,Nvidia,1.1
+2022 Q3,Guatemala,Nvidia,30.1
+2022 Q3,Haiti,Nvidia,2.2
+2022 Q3,Honduras,Nvidia,4.0
+2022 Q3,Iceland,Nvidia,571.5
+2022 Q3,India,Nvidia,1342.8999999999999
+2022 Q3,Indonesia,Nvidia,1667.0
+2022 Q3,Iraq,Nvidia,333.2
+2022 Q3,Israel,Nvidia,2738.7
+2022 Q3,Ivory Coast,Nvidia,23.900000000000002
+2022 Q3,Jamaica,Nvidia,5.3
+2022 Q3,Japan,Nvidia,3045.1
+2022 Q3,Jordan,Nvidia,20.7
+2022 Q3,Kazakhstan,Nvidia,104.8
+2022 Q3,Kosovo,Nvidia,7.0
+2022 Q3,Kuwait,Nvidia,35.0
+2022 Q3,Kyrgyzstan,Nvidia,44.9
+2022 Q3,Laos,Nvidia,7.699999999999999
+2022 Q3,Lesotho,Nvidia,4.6
+2022 Q3,Liberia,Nvidia,8.7
+2022 Q3,Libya,Nvidia,34.800000000000004
+2022 Q3,Malawi,Nvidia,0.3
+2022 Q3,Malaysia,Nvidia,254.0
+2022 Q3,Maldives,Nvidia,12.7
+2022 Q3,Mali,Nvidia,20.1
+2022 Q3,Marshall Islands,Nvidia,1.5
+2022 Q3,Martinique,Nvidia,0.8
+2022 Q3,Mauritania,Nvidia,10.6
+2022 Q3,Mauritius,Nvidia,5.6
+2022 Q3,Mexico,Nvidia,15407.1
+2022 Q3,Micronesia,Nvidia,1.8
+2022 Q3,Moldova,Nvidia,7.7
+2022 Q3,Monaco,Nvidia,0.7
+2022 Q3,Mongolia,Nvidia,20.5
+2022 Q3,Montenegro,Nvidia,17.4
+2022 Q3,Montserrat,Nvidia,0.4
+2022 Q3,Morocco,Nvidia,28.1
+2022 Q3,Myanmar,Nvidia,0.8
+2022 Q3,Namibia,Nvidia,6.2
+2022 Q3,Nepal,Nvidia,18.1
+2022 Q3,New Caledonia,Nvidia,5.5
+2022 Q3,New Zealand,Nvidia,115.8
+2022 Q3,Nicaragua,Nvidia,1.7
+2022 Q3,Nigeria,Nvidia,152.9
+2022 Q3,North Macedonia,Nvidia,8.299999999999999
+2022 Q3,Norway,Nvidia,475.7
+2022 Q3,Oman,Nvidia,266.0
+2022 Q3,Pakistan,Nvidia,1.3
+2022 Q3,Palestine,Nvidia,2.9
+2022 Q3,Panama,Nvidia,11.1
+2022 Q3,Papua New Guinea,Nvidia,6.7
+2022 Q3,Paraguay,Nvidia,148.4
+2022 Q3,Peru,Nvidia,18.1
+2022 Q3,Philippines,Nvidia,5.5
+2022 Q3,Puerto Rico,Nvidia,5.3
+2022 Q3,Qatar,Nvidia,1196.6999999999998
+2022 Q3,Republic of the Congo,Nvidia,1.5
+2022 Q3,Rwanda,Nvidia,23.1
+2022 Q3,Réunion,Nvidia,2.0
+2022 Q3,Saint Helena,Nvidia,1.1
+2022 Q3,Saint Lucia,Nvidia,4.3
+2022 Q3,Saint Pierre and Miquelon,Nvidia,2.1
+2022 Q3,Saint Vincent and the Grenadines,Nvidia,1.7
+2022 Q3,Saudi Arabia,Nvidia,18.7
+2022 Q3,Serbia,Nvidia,28.4
+2022 Q3,Sierra Leone,Nvidia,6.4
+2022 Q3,Singapore,Nvidia,1394.6
+2022 Q3,Solomon Islands,Nvidia,0.9
+2022 Q3,Somalia,Nvidia,3.9
+2022 Q3,South Africa,Nvidia,928.8000000000001
+2022 Q3,Sri Lanka,Nvidia,1.3
+2022 Q3,Suriname,Nvidia,3.6
+2022 Q3,Switzerland,Nvidia,15.3
+2022 Q3,Tajikistan,Nvidia,91.1
+2022 Q3,Tanzania,Nvidia,11.5
+2022 Q3,Thailand,Nvidia,1789.8
+2022 Q3,Timor-Leste,Nvidia,7.7
+2022 Q3,Togo,Nvidia,0.4
+2022 Q3,Tonga,Nvidia,0.3
+2022 Q3,Trinidad and Tobago,Nvidia,25.3
+2022 Q3,Tunisia,Nvidia,13.799999999999999
+2022 Q3,Turkey,Nvidia,827.5
+2022 Q3,Turkmenistan,Nvidia,6.1000000000000005
+2022 Q3,U.S. Virgin Islands,Nvidia,0.5
+2022 Q3,Uganda,Nvidia,10.8
+2022 Q3,United Arab Emirates,Nvidia,9341.900000000001
+2022 Q3,United Kingdom,Nvidia,511.0
+2022 Q3,United States,Nvidia,90082.09999999999
+2022 Q3,Uruguay,Nvidia,44.5
+2022 Q3,Uzbekistan,Nvidia,107.69999999999999
+2022 Q3,Venezuela,Nvidia,37.4
+2022 Q3,Yemen,Nvidia,2.5
+2022 Q3,Zambia,Nvidia,32.1
+2022 Q3,Zimbabwe,Nvidia,17.0
+2022 Q4,Algeria,Nvidia,216.5
+2022 Q4,Andorra,Nvidia,15.1
+2022 Q4,Angola,Nvidia,93.10000000000001
+2022 Q4,Antigua and Barbuda,Nvidia,1.4000000000000001
+2022 Q4,Argentina,Nvidia,729.0
+2022 Q4,Armenia,Nvidia,65.3
+2022 Q4,Aruba,Nvidia,4.0
+2022 Q4,Australia,Nvidia,1607.9
+2022 Q4,Azerbaijan,Nvidia,31.700000000000003
+2022 Q4,Bahamas,Nvidia,0.4
+2022 Q4,Bahrain,Nvidia,142.4
+2022 Q4,Bangladesh,Nvidia,109.69999999999999
+2022 Q4,Barbados,Nvidia,31.099999999999998
+2022 Q4,Belize,Nvidia,1.6
+2022 Q4,Bermuda,Nvidia,6.7
+2022 Q4,Bolivia,Nvidia,78.3
+2022 Q4,Bonaire,Nvidia,0.8
+2022 Q4,Bosnia and Herzegovina,Nvidia,13.799999999999999
+2022 Q4,Brazil,Nvidia,1016.1999999999999
+2022 Q4,Brunei,Nvidia,51.7
+2022 Q4,Burkina Faso,Nvidia,10.1
+2022 Q4,Cabo Verde,Nvidia,15.6
+2022 Q4,Cambodia,Nvidia,49.0
+2022 Q4,Canada,Google,3.7
+2022 Q4,Canada,Nvidia,1588.3000000000002
+2022 Q4,Cayman Islands,Nvidia,24.0
+2022 Q4,Central African Republic,Nvidia,8.6
+2022 Q4,Chad,Nvidia,11.0
+2022 Q4,Chile,Nvidia,6.6
+2022 Q4,China,Nvidia,18470.399999999998
+2022 Q4,Colombia,Nvidia,2.9
+2022 Q4,Cook Islands,Nvidia,1.3
+2022 Q4,Costa Rica,Nvidia,116.1
+2022 Q4,Cuba,Nvidia,33.599999999999994
+2022 Q4,Curaçao,Nvidia,7.9
+2022 Q4,Democratic Republic of the Congo,Nvidia,50.0
+2022 Q4,Djibouti,Nvidia,19.099999999999998
+2022 Q4,Dominica,Nvidia,3.8
+2022 Q4,Dominican Republic,Nvidia,83.60000000000001
+2022 Q4,Ecuador,Nvidia,120.0
+2022 Q4,Egypt,Nvidia,438.4
+2022 Q4,El Salvador,Nvidia,38.4
+2022 Q4,Eritrea,Nvidia,0.4
+2022 Q4,Eswatini,Nvidia,2.8000000000000003
+2022 Q4,Ethiopia,Nvidia,46.800000000000004
+2022 Q4,European Union,Google,63.4
+2022 Q4,European Union,Nvidia,11706.7
+2022 Q4,Faroe Islands,Nvidia,9.3
+2022 Q4,Fiji,Nvidia,35.3
+2022 Q4,French Guiana,Nvidia,1.2000000000000002
+2022 Q4,French Polynesia,Nvidia,4.5
+2022 Q4,French Southern Territories,Nvidia,2.8000000000000003
+2022 Q4,Gambia,Nvidia,2.4
+2022 Q4,Georgia,Nvidia,123.2
+2022 Q4,Ghana,Nvidia,18.8
+2022 Q4,Gibraltar,Nvidia,11.2
+2022 Q4,Guadeloupe,Nvidia,1.6
+2022 Q4,Guam,Nvidia,1.1
+2022 Q4,Guatemala,Nvidia,31.599999999999998
+2022 Q4,Guinea,Nvidia,1.4000000000000001
+2022 Q4,Guyana,Nvidia,0.8999999999999999
+2022 Q4,Haiti,Nvidia,2.2
+2022 Q4,Honduras,Nvidia,5.800000000000001
+2022 Q4,Iceland,Nvidia,717.6999999999999
+2022 Q4,India,Nvidia,4607.3
+2022 Q4,Indonesia,Nvidia,1853.8
+2022 Q4,Iran,Nvidia,4.4
+2022 Q4,Iraq,Nvidia,365.8
+2022 Q4,Israel,Nvidia,3260.1000000000004
+2022 Q4,Ivory Coast,Nvidia,56.699999999999996
+2022 Q4,Jamaica,Nvidia,5.3
+2022 Q4,Japan,Google,59.7
+2022 Q4,Japan,Nvidia,6389.4
+2022 Q4,Jordan,Nvidia,29.2
+2022 Q4,Kazakhstan,Nvidia,347.1
+2022 Q4,Kenya,Nvidia,14.4
+2022 Q4,Kosovo,Nvidia,7.5
+2022 Q4,Kuwait,Nvidia,35.0
+2022 Q4,Kyrgyzstan,Nvidia,73.2
+2022 Q4,Laos,Nvidia,8.9
+2022 Q4,Lebanon,Nvidia,8.1
+2022 Q4,Lesotho,Nvidia,4.6
+2022 Q4,Liberia,Nvidia,10.1
+2022 Q4,Libya,Nvidia,36.4
+2022 Q4,Madagascar,Nvidia,19.2
+2022 Q4,Malawi,Nvidia,1.8
+2022 Q4,Malaysia,Nvidia,1221.4
+2022 Q4,Maldives,Nvidia,21.0
+2022 Q4,Mali,Nvidia,20.6
+2022 Q4,Marshall Islands,Nvidia,2.4000000000000004
+2022 Q4,Martinique,Nvidia,0.8
+2022 Q4,Mauritania,Nvidia,10.6
+2022 Q4,Mauritius,Nvidia,24.2
+2022 Q4,Mexico,Nvidia,15407.1
+2022 Q4,Micronesia,Nvidia,1.8
+2022 Q4,Moldova,Nvidia,7.7
+2022 Q4,Monaco,Nvidia,0.7
+2022 Q4,Mongolia,Nvidia,43.2
+2022 Q4,Montenegro,Nvidia,19.0
+2022 Q4,Montserrat,Nvidia,0.4
+2022 Q4,Morocco,Nvidia,43.599999999999994
+2022 Q4,Mozambique,Nvidia,20.7
+2022 Q4,Myanmar,Nvidia,0.8
+2022 Q4,Namibia,Nvidia,8.3
+2022 Q4,Nepal,Nvidia,18.8
+2022 Q4,New Caledonia,Nvidia,9.700000000000001
+2022 Q4,New Zealand,Nvidia,118.3
+2022 Q4,Nicaragua,Nvidia,3.3
+2022 Q4,Nigeria,Nvidia,161.60000000000002
+2022 Q4,North Macedonia,Nvidia,9.4
+2022 Q4,Norway,Nvidia,488.70000000000005
+2022 Q4,Oman,Nvidia,280.0
+2022 Q4,Pakistan,Nvidia,2.5
+2022 Q4,Palestine,Nvidia,2.9
+2022 Q4,Panama,Nvidia,24.4
+2022 Q4,Papua New Guinea,Nvidia,23.2
+2022 Q4,Paraguay,Nvidia,166.5
+2022 Q4,Peru,Nvidia,87.80000000000001
+2022 Q4,Philippines,Nvidia,38.1
+2022 Q4,Puerto Rico,Nvidia,5.3
+2022 Q4,Qatar,Nvidia,1621.3
+2022 Q4,Republic of the Congo,Nvidia,4.9
+2022 Q4,Rwanda,Nvidia,28.4
+2022 Q4,Réunion,Nvidia,2.0
+2022 Q4,Saint Helena,Nvidia,1.1
+2022 Q4,Saint Lucia,Nvidia,6.300000000000001
+2022 Q4,Saint Pierre and Miquelon,Nvidia,2.6
+2022 Q4,Saint Vincent and the Grenadines,Nvidia,4.1
+2022 Q4,Saudi Arabia,Nvidia,23.599999999999998
+2022 Q4,Senegal,Nvidia,0.8
+2022 Q4,Serbia,Nvidia,28.4
+2022 Q4,Seychelles,Nvidia,1.6
+2022 Q4,Sierra Leone,Nvidia,15.3
+2022 Q4,Singapore,Google,1.3
+2022 Q4,Singapore,Nvidia,1467.8
+2022 Q4,Solomon Islands,Nvidia,0.9
+2022 Q4,Somalia,Nvidia,3.9
+2022 Q4,South Africa,Nvidia,1093.4
+2022 Q4,South Sudan,Nvidia,1.1
+2022 Q4,Sri Lanka,Nvidia,12.3
+2022 Q4,Sudan,Nvidia,1.7999999999999998
+2022 Q4,Suriname,Nvidia,3.6
+2022 Q4,Switzerland,Nvidia,15.799999999999999
+2022 Q4,Tajikistan,Nvidia,94.6
+2022 Q4,Tanzania,Nvidia,16.9
+2022 Q4,Thailand,Nvidia,2897.0
+2022 Q4,Timor-Leste,Nvidia,7.7
+2022 Q4,Togo,Nvidia,1.3
+2022 Q4,Tonga,Nvidia,1.9000000000000001
+2022 Q4,Trinidad and Tobago,Nvidia,44.2
+2022 Q4,Tunisia,Nvidia,22.5
+2022 Q4,Turkey,Nvidia,1044.7
+2022 Q4,Turkmenistan,Nvidia,6.1000000000000005
+2022 Q4,Turks and Caicos Islands,Nvidia,0.4
+2022 Q4,U.S. Virgin Islands,Nvidia,0.5
+2022 Q4,Uganda,Nvidia,33.4
+2022 Q4,United Arab Emirates,Nvidia,11535.2
+2022 Q4,United Kingdom,Nvidia,3288.8
+2022 Q4,United States,Google,4465.2
+2022 Q4,United States,Nvidia,141063.7
+2022 Q4,Uruguay,Nvidia,61.2
+2022 Q4,Uzbekistan,Nvidia,166.1
+2022 Q4,Venezuela,Nvidia,51.699999999999996
+2022 Q4,Yemen,Nvidia,2.5
+2022 Q4,Zambia,Nvidia,38.5
+2022 Q4,Zimbabwe,Nvidia,33.3
+2023 Q1,Algeria,Nvidia,243.5
+2023 Q1,Andorra,Nvidia,31.5
+2023 Q1,Angola,Nvidia,121.9
+2023 Q1,Antigua and Barbuda,Nvidia,2.5
+2023 Q1,Argentina,Nvidia,1330.4
+2023 Q1,Armenia,Nvidia,84.6
+2023 Q1,Aruba,Nvidia,9.6
+2023 Q1,Australia,Nvidia,4232.4
+2023 Q1,Azerbaijan,Nvidia,84.6
+2023 Q1,Bahamas,Nvidia,2.0
+2023 Q1,Bahrain,Nvidia,331.0
+2023 Q1,Bangladesh,Nvidia,170.2
+2023 Q1,Barbados,Nvidia,38.6
+2023 Q1,Belarus,Nvidia,1404.4
+2023 Q1,Belize,Nvidia,1.6
+2023 Q1,Benin,Nvidia,50.6
+2023 Q1,Bermuda,Nvidia,9.2
+2023 Q1,Bhutan,Nvidia,14.8
+2023 Q1,Bolivia,Nvidia,81.39999999999999
+2023 Q1,Bonaire,Nvidia,0.8
+2023 Q1,Bosnia and Herzegovina,Nvidia,17.1
+2023 Q1,Botswana,Nvidia,9.3
+2023 Q1,Brazil,Nvidia,1045.2
+2023 Q1,British Virgin Islands,Nvidia,1.2999999999999998
+2023 Q1,Brunei,Nvidia,51.7
+2023 Q1,Burkina Faso,Nvidia,62.2
+2023 Q1,Cabo Verde,Nvidia,15.6
+2023 Q1,Cambodia,Nvidia,66.0
+2023 Q1,Canada,Google,56.3
+2023 Q1,Canada,Nvidia,2086.0
+2023 Q1,Cayman Islands,Nvidia,24.0
+2023 Q1,Central African Republic,Nvidia,23.0
+2023 Q1,Chad,Nvidia,11.0
+2023 Q1,Chile,Nvidia,6.6
+2023 Q1,China,Nvidia,29933.100000000002
+2023 Q1,Colombia,Nvidia,3.5
+2023 Q1,Cook Islands,Nvidia,1.3
+2023 Q1,Costa Rica,Nvidia,128.8
+2023 Q1,Cuba,Nvidia,33.599999999999994
+2023 Q1,Curaçao,Nvidia,11.9
+2023 Q1,Democratic Republic of the Congo,Nvidia,59.0
+2023 Q1,Djibouti,Nvidia,20.2
+2023 Q1,Dominica,Nvidia,3.8
+2023 Q1,Dominican Republic,Nvidia,93.2
+2023 Q1,Ecuador,Nvidia,155.4
+2023 Q1,Egypt,Nvidia,486.79999999999995
+2023 Q1,El Salvador,Nvidia,39.1
+2023 Q1,Equatorial Guinea,Nvidia,0.5
+2023 Q1,Eritrea,Nvidia,0.4
+2023 Q1,Eswatini,Nvidia,2.8000000000000003
+2023 Q1,Ethiopia,Nvidia,46.800000000000004
+2023 Q1,European Union,Google,512.9
+2023 Q1,European Union,Nvidia,15962.699999999999
+2023 Q1,Faroe Islands,Nvidia,9.3
+2023 Q1,Fiji,Nvidia,56.900000000000006
+2023 Q1,French Guiana,Nvidia,9.0
+2023 Q1,French Polynesia,Nvidia,23.4
+2023 Q1,French Southern Territories,Nvidia,4.8
+2023 Q1,Gabon,Nvidia,3.7
+2023 Q1,Gambia,Nvidia,2.4
+2023 Q1,Georgia,Nvidia,128.5
+2023 Q1,Ghana,Nvidia,18.8
+2023 Q1,Gibraltar,Nvidia,19.1
+2023 Q1,Grenada,Nvidia,0.9
+2023 Q1,Guadeloupe,Nvidia,1.6
+2023 Q1,Guam,Nvidia,1.1
+2023 Q1,Guatemala,Nvidia,267.5
+2023 Q1,Guinea,Nvidia,30.9
+2023 Q1,Guinea-Bissau,Nvidia,0.7
+2023 Q1,Guyana,Nvidia,0.8999999999999999
+2023 Q1,Haiti,Nvidia,2.2
+2023 Q1,Honduras,Nvidia,10.0
+2023 Q1,Iceland,Nvidia,745.6
+2023 Q1,India,Nvidia,9137.7
+2023 Q1,Indonesia,Nvidia,3088.4
+2023 Q1,Iran,Nvidia,5.1
+2023 Q1,Iraq,Nvidia,387.09999999999997
+2023 Q1,Israel,Nvidia,4791.3
+2023 Q1,Ivory Coast,Nvidia,99.10000000000001
+2023 Q1,Jamaica,Nvidia,16.799999999999997
+2023 Q1,Japan,Google,112.4
+2023 Q1,Japan,Nvidia,6888.6
+2023 Q1,Jordan,Nvidia,54.1
+2023 Q1,Kazakhstan,Nvidia,598.0
+2023 Q1,Kenya,Nvidia,31.5
+2023 Q1,Kosovo,Nvidia,10.2
+2023 Q1,Kuwait,Nvidia,39.5
+2023 Q1,Kyrgyzstan,Nvidia,189.3
+2023 Q1,Laos,Nvidia,41.3
+2023 Q1,Lebanon,Nvidia,22.7
+2023 Q1,Lesotho,Nvidia,4.6
+2023 Q1,Liberia,Nvidia,14.5
+2023 Q1,Libya,Nvidia,74.3
+2023 Q1,Madagascar,Nvidia,20.5
+2023 Q1,Malawi,Nvidia,2.5999999999999996
+2023 Q1,Malaysia,Nvidia,1284.7
+2023 Q1,Maldives,Nvidia,41.2
+2023 Q1,Mali,Nvidia,20.6
+2023 Q1,Marshall Islands,Nvidia,2.4000000000000004
+2023 Q1,Martinique,Nvidia,0.8
+2023 Q1,Mauritania,Nvidia,15.3
+2023 Q1,Mauritius,Nvidia,48.5
+2023 Q1,Mexico,Nvidia,15407.1
+2023 Q1,Micronesia,Nvidia,1.8
+2023 Q1,Moldova,Nvidia,7.7
+2023 Q1,Monaco,Nvidia,0.7
+2023 Q1,Mongolia,Nvidia,63.1
+2023 Q1,Montenegro,Nvidia,21.9
+2023 Q1,Montserrat,Nvidia,0.4
+2023 Q1,Morocco,Nvidia,107.6
+2023 Q1,Mozambique,Nvidia,22.6
+2023 Q1,Myanmar,Nvidia,0.8
+2023 Q1,Namibia,Nvidia,15.6
+2023 Q1,Nepal,Nvidia,18.8
+2023 Q1,New Caledonia,Nvidia,21.299999999999997
+2023 Q1,New Zealand,Nvidia,123.80000000000001
+2023 Q1,Nicaragua,Nvidia,6.0
+2023 Q1,Nigeria,Nvidia,209.39999999999998
+2023 Q1,North Macedonia,Nvidia,16.9
+2023 Q1,Norway,Nvidia,578.5
+2023 Q1,Oman,Nvidia,404.29999999999995
+2023 Q1,Pakistan,Nvidia,9.3
+2023 Q1,Palau,Nvidia,4.5
+2023 Q1,Palestine,Nvidia,2.9
+2023 Q1,Panama,Nvidia,28.4
+2023 Q1,Papua New Guinea,Nvidia,31.7
+2023 Q1,Paraguay,Nvidia,167.3
+2023 Q1,Peru,Nvidia,199.2
+2023 Q1,Philippines,Nvidia,99.3
+2023 Q1,Puerto Rico,Nvidia,7.699999999999999
+2023 Q1,Qatar,Nvidia,1621.3
+2023 Q1,Republic of the Congo,Nvidia,21.8
+2023 Q1,Rwanda,Nvidia,32.4
+2023 Q1,Réunion,Nvidia,3.5
+2023 Q1,Saint Helena,Nvidia,1.1
+2023 Q1,Saint Lucia,Nvidia,6.300000000000001
+2023 Q1,Saint Pierre and Miquelon,Nvidia,2.6
+2023 Q1,Saint Vincent and the Grenadines,Nvidia,4.1
+2023 Q1,Saudi Arabia,Nvidia,155.2
+2023 Q1,Senegal,Nvidia,18.1
+2023 Q1,Serbia,Nvidia,31.5
+2023 Q1,Seychelles,Nvidia,10.8
+2023 Q1,Sierra Leone,Nvidia,17.400000000000002
+2023 Q1,Singapore,Google,1.3
+2023 Q1,Singapore,Nvidia,1467.8
+2023 Q1,Sint Maarten,Nvidia,5.2
+2023 Q1,Solomon Islands,Nvidia,0.9
+2023 Q1,Somalia,Nvidia,3.9
+2023 Q1,South Africa,Nvidia,1513.4
+2023 Q1,South Korea,Nvidia,1065.6
+2023 Q1,South Sudan,Nvidia,1.1
+2023 Q1,Sri Lanka,Nvidia,12.3
+2023 Q1,Sudan,Nvidia,1.7999999999999998
+2023 Q1,Suriname,Nvidia,4.9
+2023 Q1,Switzerland,Nvidia,139.5
+2023 Q1,São Tomé and Príncipe,Nvidia,2.4
+2023 Q1,Tajikistan,Nvidia,94.6
+2023 Q1,Tanzania,Nvidia,21.299999999999997
+2023 Q1,Thailand,Nvidia,6034.5
+2023 Q1,Timor-Leste,Nvidia,7.7
+2023 Q1,Togo,Nvidia,2.7
+2023 Q1,Tonga,Nvidia,7.5
+2023 Q1,Trinidad and Tobago,Nvidia,63.0
+2023 Q1,Tunisia,Nvidia,63.6
+2023 Q1,Turkey,Nvidia,1071.8
+2023 Q1,Turkmenistan,Nvidia,7.0
+2023 Q1,Turks and Caicos Islands,Nvidia,2.3
+2023 Q1,U.S. Virgin Islands,Nvidia,0.5
+2023 Q1,Uganda,Nvidia,35.2
+2023 Q1,United Arab Emirates,Nvidia,12763.2
+2023 Q1,United Kingdom,Nvidia,6989.9
+2023 Q1,United States,Google,21441.9
+2023 Q1,United States,Nvidia,179997.8
+2023 Q1,Uruguay,Nvidia,61.9
+2023 Q1,Uzbekistan,Nvidia,2295.5
+2023 Q1,Vanuatu,Nvidia,1.2
+2023 Q1,Venezuela,Nvidia,56.5
+2023 Q1,Yemen,Nvidia,2.5
+2023 Q1,Zambia,Nvidia,54.9
+2023 Q1,Zimbabwe,Nvidia,33.3
+2023 Q2,Albania,Nvidia,1.3
+2023 Q2,Algeria,Nvidia,263.7
+2023 Q2,Andorra,Nvidia,37.2
+2023 Q2,Angola,Nvidia,213.5
+2023 Q2,Antigua and Barbuda,Nvidia,2.5
+2023 Q2,Argentina,Nvidia,2261.7
+2023 Q2,Armenia,Nvidia,142.60000000000002
+2023 Q2,Aruba,Nvidia,9.6
+2023 Q2,Australia,Nvidia,8986.7
+2023 Q2,Azerbaijan,Nvidia,100.1
+2023 Q2,Bahamas,Nvidia,3.2
+2023 Q2,Bahrain,Nvidia,466.7
+2023 Q2,Bangladesh,Nvidia,203.6
+2023 Q2,Barbados,Nvidia,40.3
+2023 Q2,Belarus,Nvidia,1404.4
+2023 Q2,Belize,Nvidia,3.2
+2023 Q2,Benin,Nvidia,54.3
+2023 Q2,Bermuda,Nvidia,14.0
+2023 Q2,Bhutan,Nvidia,14.8
+2023 Q2,Bolivia,Nvidia,122.7
+2023 Q2,Bonaire,Nvidia,0.8
+2023 Q2,Bosnia and Herzegovina,Nvidia,23.0
+2023 Q2,Botswana,Nvidia,19.8
+2023 Q2,Bouvet Island,Nvidia,3.2
+2023 Q2,Brazil,Nvidia,1074.8
+2023 Q2,British Virgin Islands,Nvidia,1.2999999999999998
+2023 Q2,Brunei,Nvidia,51.7
+2023 Q2,Burkina Faso,Nvidia,62.2
+2023 Q2,Cabo Verde,Nvidia,24.6
+2023 Q2,Cambodia,Nvidia,148.9
+2023 Q2,Canada,Google,99.0
+2023 Q2,Canada,Nvidia,2333.2
+2023 Q2,Cayman Islands,Nvidia,24.7
+2023 Q2,Central African Republic,Nvidia,23.9
+2023 Q2,Chad,Nvidia,11.0
+2023 Q2,Chile,Google,0.1
+2023 Q2,Chile,Nvidia,7.1000000000000005
+2023 Q2,China,Nvidia,54436.8
+2023 Q2,Colombia,Nvidia,1965.0
+2023 Q2,Cook Islands,Nvidia,2.4
+2023 Q2,Costa Rica,Nvidia,149.2
+2023 Q2,Cuba,Nvidia,44.300000000000004
+2023 Q2,Curaçao,Nvidia,11.9
+2023 Q2,Democratic Republic of the Congo,Nvidia,69.4
+2023 Q2,Djibouti,Nvidia,25.5
+2023 Q2,Dominica,Nvidia,42.3
+2023 Q2,Dominican Republic,Nvidia,114.5
+2023 Q2,Ecuador,Nvidia,782.8000000000001
+2023 Q2,Egypt,Nvidia,530.1
+2023 Q2,El Salvador,Nvidia,39.1
+2023 Q2,Equatorial Guinea,Nvidia,0.5
+2023 Q2,Eritrea,Nvidia,1.2
+2023 Q2,Eswatini,Nvidia,4.3
+2023 Q2,Ethiopia,Nvidia,60.0
+2023 Q2,European Union,Google,2094.4
+2023 Q2,European Union,Nvidia,25105.3
+2023 Q2,Faroe Islands,Nvidia,9.3
+2023 Q2,Fiji,Nvidia,67.5
+2023 Q2,French Guiana,Nvidia,9.0
+2023 Q2,French Polynesia,Nvidia,24.7
+2023 Q2,French Southern Territories,Nvidia,4.8
+2023 Q2,Gabon,Nvidia,53.199999999999996
+2023 Q2,Gambia,Nvidia,2.4
+2023 Q2,Georgia,Nvidia,135.2
+2023 Q2,Ghana,Nvidia,31.7
+2023 Q2,Gibraltar,Nvidia,22.7
+2023 Q2,Grenada,Nvidia,0.9
+2023 Q2,Guadeloupe,Nvidia,1.6
+2023 Q2,Guam,Nvidia,1.1
+2023 Q2,Guatemala,Nvidia,282.20000000000005
+2023 Q2,Guinea,Nvidia,44.0
+2023 Q2,Guinea-Bissau,Nvidia,5.8
+2023 Q2,Guyana,Nvidia,0.8999999999999999
+2023 Q2,Haiti,Nvidia,2.2
+2023 Q2,Honduras,Nvidia,11.3
+2023 Q2,Iceland,Nvidia,1008.7
+2023 Q2,India,Nvidia,10006.0
+2023 Q2,Indonesia,Nvidia,4257.0
+2023 Q2,Iran,Nvidia,5.1
+2023 Q2,Iraq,Nvidia,451.7
+2023 Q2,Israel,Nvidia,5364.700000000001
+2023 Q2,Ivory Coast,Nvidia,104.3
+2023 Q2,Jamaica,Nvidia,16.799999999999997
+2023 Q2,Japan,Google,671.9
+2023 Q2,Japan,Nvidia,10122.8
+2023 Q2,Jordan,Nvidia,116.7
+2023 Q2,Kazakhstan,Nvidia,1213.2
+2023 Q2,Kenya,Nvidia,44.8
+2023 Q2,Kosovo,Nvidia,11.1
+2023 Q2,Kuwait,Nvidia,42.1
+2023 Q2,Kyrgyzstan,Nvidia,206.8
+2023 Q2,Laos,Nvidia,47.6
+2023 Q2,Lebanon,Nvidia,41.0
+2023 Q2,Lesotho,Nvidia,5.7
+2023 Q2,Liberia,Nvidia,18.2
+2023 Q2,Libya,Nvidia,78.5
+2023 Q2,Madagascar,Nvidia,30.700000000000003
+2023 Q2,Malawi,Nvidia,3.6
+2023 Q2,Malaysia,Nvidia,5212.799999999999
+2023 Q2,Maldives,Nvidia,65.2
+2023 Q2,Mali,Nvidia,20.6
+2023 Q2,Marshall Islands,Nvidia,2.4000000000000004
+2023 Q2,Martinique,Nvidia,0.8
+2023 Q2,Mauritania,Nvidia,72.9
+2023 Q2,Mauritius,Nvidia,51.5
+2023 Q2,Mexico,Nvidia,15407.1
+2023 Q2,Micronesia,Nvidia,3.9000000000000004
+2023 Q2,Micronesia and Palau,Nvidia,8.0
+2023 Q2,Moldova,Nvidia,7.7
+2023 Q2,Monaco,Nvidia,1.8
+2023 Q2,Mongolia,Nvidia,87.8
+2023 Q2,Montenegro,Nvidia,37.900000000000006
+2023 Q2,Montserrat,Nvidia,0.4
+2023 Q2,Morocco,Nvidia,176.0
+2023 Q2,Mozambique,Nvidia,60.6
+2023 Q2,Myanmar,Nvidia,0.8
+2023 Q2,Namibia,Nvidia,15.6
+2023 Q2,Nepal,Nvidia,18.8
+2023 Q2,New Caledonia,Nvidia,58.6
+2023 Q2,New Zealand,Nvidia,137.0
+2023 Q2,Nicaragua,Nvidia,6.0
+2023 Q2,Niger,Nvidia,4.9
+2023 Q2,Nigeria,Nvidia,226.2
+2023 Q2,North Macedonia,Nvidia,51.1
+2023 Q2,Norway,Nvidia,583.8
+2023 Q2,Oman,Nvidia,477.0
+2023 Q2,Pakistan,Nvidia,14.5
+2023 Q2,Palau,Nvidia,4.5
+2023 Q2,Palestine,Nvidia,2.9
+2023 Q2,Panama,Nvidia,44.1
+2023 Q2,Papua New Guinea,Nvidia,67.3
+2023 Q2,Paraguay,Nvidia,431.1
+2023 Q2,Peru,Nvidia,275.1
+2023 Q2,Philippines,Nvidia,108.0
+2023 Q2,Puerto Rico,Nvidia,8.5
+2023 Q2,Qatar,Nvidia,2519.8
+2023 Q2,Republic of the Congo,Nvidia,27.0
+2023 Q2,Rwanda,Nvidia,91.0
+2023 Q2,Réunion,Nvidia,3.5
+2023 Q2,Saint Helena,Nvidia,1.1
+2023 Q2,Saint Kitts and Nevis,Nvidia,1.5
+2023 Q2,Saint Lucia,Nvidia,148.2
+2023 Q2,Saint Pierre and Miquelon,Nvidia,2.6
+2023 Q2,Saint Vincent and the Grenadines,Nvidia,4.9
+2023 Q2,Saudi Arabia,Nvidia,392.5
+2023 Q2,Senegal,Nvidia,18.1
+2023 Q2,Serbia,Nvidia,32.4
+2023 Q2,Seychelles,Nvidia,12.7
+2023 Q2,Sierra Leone,Nvidia,17.400000000000002
+2023 Q2,Singapore,Google,3.0
+2023 Q2,Singapore,Nvidia,1477.7
+2023 Q2,Sint Maarten,Nvidia,14.0
+2023 Q2,Solomon Islands,Nvidia,0.9
+2023 Q2,Somalia,Nvidia,57.8
+2023 Q2,South Africa,Nvidia,1859.6
+2023 Q2,South Korea,Nvidia,1754.1
+2023 Q2,South Sudan,Nvidia,14.0
+2023 Q2,Sri Lanka,Nvidia,19.0
+2023 Q2,Sudan,Nvidia,1.7999999999999998
+2023 Q2,Suriname,Nvidia,5.699999999999999
+2023 Q2,Switzerland,Nvidia,532.6
+2023 Q2,São Tomé and Príncipe,Nvidia,2.4
+2023 Q2,Tajikistan,Nvidia,96.1
+2023 Q2,Tanzania,Nvidia,60.5
+2023 Q2,Thailand,Nvidia,6270.0
+2023 Q2,Timor-Leste,Nvidia,16.700000000000003
+2023 Q2,Togo,Nvidia,15.200000000000001
+2023 Q2,Tonga,Nvidia,9.0
+2023 Q2,Trinidad and Tobago,Nvidia,109.3
+2023 Q2,Tunisia,Nvidia,63.6
+2023 Q2,Turkey,Nvidia,1115.5
+2023 Q2,Turkmenistan,Nvidia,10.7
+2023 Q2,Turks and Caicos Islands,Nvidia,4.9
+2023 Q2,U.S. Virgin Islands,Nvidia,0.5
+2023 Q2,Uganda,Nvidia,35.2
+2023 Q2,Ukraine,Nvidia,121.3
+2023 Q2,United Arab Emirates,Nvidia,17372.5
+2023 Q2,United Kingdom,Nvidia,12523.8
+2023 Q2,United States,Google,46993.6
+2023 Q2,United States,Nvidia,243455.6
+2023 Q2,Uruguay,Nvidia,64.10000000000001
+2023 Q2,Uzbekistan,Nvidia,2407.8
+2023 Q2,Vanuatu,Nvidia,3.4
+2023 Q2,Venezuela,Nvidia,67.2
+2023 Q2,Yemen,Nvidia,2.5
+2023 Q2,Zambia,Nvidia,93.69999999999999
+2023 Q2,Zimbabwe,Nvidia,58.599999999999994
+2023 Q3,Afghanistan,Nvidia,63.0
+2023 Q3,Albania,Nvidia,31.3
+2023 Q3,Algeria,Nvidia,277.4
+2023 Q3,Andorra,Nvidia,42.3
+2023 Q3,Angola,Nvidia,307.4
+2023 Q3,Antigua and Barbuda,Nvidia,2.5
+2023 Q3,Argentina,Nvidia,3247.8
+2023 Q3,Armenia,Nvidia,153.4
+2023 Q3,Aruba,Nvidia,11.2
+2023 Q3,Australia,Nvidia,11467.8
+2023 Q3,Azerbaijan,Nvidia,144.2
+2023 Q3,Bahamas,Nvidia,5.3
+2023 Q3,Bahrain,Nvidia,466.7
+2023 Q3,Bangladesh,Nvidia,827.8
+2023 Q3,Barbados,Nvidia,40.3
+2023 Q3,Belarus,Nvidia,1404.4
+2023 Q3,Belize,Nvidia,3.2
+2023 Q3,Benin,Nvidia,80.6
+2023 Q3,Bermuda,Nvidia,14.0
+2023 Q3,Bhutan,Nvidia,14.8
+2023 Q3,Bolivia,Nvidia,201.0
+2023 Q3,Bonaire,Nvidia,0.8
+2023 Q3,Bosnia and Herzegovina,Nvidia,29.5
+2023 Q3,Botswana,Nvidia,19.8
+2023 Q3,Bouvet Island,Nvidia,3.2
+2023 Q3,Brazil,Nvidia,1120.8
+2023 Q3,British Virgin Islands,Nvidia,2.5
+2023 Q3,Brunei,Nvidia,51.7
+2023 Q3,Burkina Faso,Nvidia,68.8
+2023 Q3,Cabo Verde,Nvidia,30.4
+2023 Q3,Cambodia,Nvidia,241.6
+2023 Q3,Cameroon,Nvidia,5.6
+2023 Q3,Canada,Google,163.0
+2023 Q3,Canada,Nvidia,2648.8
+2023 Q3,Cayman Islands,Nvidia,24.7
+2023 Q3,Central African Republic,Nvidia,40.7
+2023 Q3,Chad,Nvidia,11.0
+2023 Q3,Chile,Google,16.9
+2023 Q3,Chile,Nvidia,90.3
+2023 Q3,China,Nvidia,128470.3
+2023 Q3,Colombia,Nvidia,2140.0
+2023 Q3,Cook Islands,Nvidia,2.4
+2023 Q3,Costa Rica,Nvidia,160.6
+2023 Q3,Cuba,Nvidia,62.4
+2023 Q3,Curaçao,Nvidia,27.0
+2023 Q3,Democratic Republic of the Congo,Nvidia,69.4
+2023 Q3,Djibouti,Nvidia,30.400000000000002
+2023 Q3,Dominica,Nvidia,42.3
+2023 Q3,Dominican Republic,Nvidia,134.5
+2023 Q3,Ecuador,Nvidia,811.0999999999999
+2023 Q3,Egypt,Nvidia,576.0
+2023 Q3,El Salvador,Nvidia,41.4
+2023 Q3,Equatorial Guinea,Nvidia,2.6999999999999997
+2023 Q3,Eritrea,Nvidia,2.7
+2023 Q3,Eswatini,Nvidia,6.0
+2023 Q3,Ethiopia,Nvidia,60.0
+2023 Q3,European Union,Google,5983.5
+2023 Q3,European Union,Nvidia,44286.8
+2023 Q3,Faroe Islands,Nvidia,9.3
+2023 Q3,Fiji,Nvidia,69.4
+2023 Q3,French Guiana,Nvidia,9.0
+2023 Q3,French Polynesia,Nvidia,53.400000000000006
+2023 Q3,French Southern Territories,Nvidia,4.8
+2023 Q3,Gabon,Nvidia,78.10000000000001
+2023 Q3,Gambia,Nvidia,2.4
+2023 Q3,Georgia,Nvidia,137.2
+2023 Q3,Ghana,Nvidia,34.3
+2023 Q3,Gibraltar,Nvidia,26.7
+2023 Q3,Grenada,Nvidia,0.9
+2023 Q3,Guadeloupe,Nvidia,6.7
+2023 Q3,Guam,Nvidia,1.1
+2023 Q3,Guatemala,Nvidia,287.9
+2023 Q3,Guinea,Nvidia,44.0
+2023 Q3,Guinea-Bissau,Nvidia,5.8
+2023 Q3,Guyana,Nvidia,5.4
+2023 Q3,Haiti,Nvidia,18.6
+2023 Q3,Honduras,Nvidia,14.3
+2023 Q3,Iceland,Nvidia,1312.5
+2023 Q3,India,Nvidia,11071.8
+2023 Q3,Indonesia,Nvidia,5053.9
+2023 Q3,Iran,Nvidia,6.1
+2023 Q3,Iraq,Nvidia,534.5
+2023 Q3,Israel,Nvidia,6161.299999999999
+2023 Q3,Ivory Coast,Nvidia,176.89999999999998
+2023 Q3,Jamaica,Nvidia,16.799999999999997
+2023 Q3,Japan,Google,1963.3
+2023 Q3,Japan,Nvidia,16492.4
+2023 Q3,Jordan,Nvidia,136.9
+2023 Q3,Kazakhstan,Nvidia,1579.7
+2023 Q3,Kenya,Nvidia,44.8
+2023 Q3,Kosovo,Nvidia,11.1
+2023 Q3,Kuwait,Nvidia,42.1
+2023 Q3,Kyrgyzstan,Nvidia,244.10000000000002
+2023 Q3,Laos,Nvidia,53.1
+2023 Q3,Lebanon,Nvidia,80.7
+2023 Q3,Lesotho,Nvidia,5.7
+2023 Q3,Liberia,Nvidia,18.2
+2023 Q3,Libya,Nvidia,134.6
+2023 Q3,Madagascar,Nvidia,83.7
+2023 Q3,Malawi,Nvidia,3.6
+2023 Q3,Malaysia,Nvidia,5947.2
+2023 Q3,Maldives,Nvidia,78.6
+2023 Q3,Mali,Nvidia,20.6
+2023 Q3,Marshall Islands,Nvidia,3.9
+2023 Q3,Martinique,Nvidia,4.8
+2023 Q3,Mauritania,Nvidia,75.2
+2023 Q3,Mauritius,Nvidia,55.7
+2023 Q3,Mexico,Nvidia,15407.1
+2023 Q3,Micronesia,Nvidia,3.9000000000000004
+2023 Q3,Micronesia and Palau,Nvidia,8.0
+2023 Q3,Moldova,Nvidia,7.7
+2023 Q3,Monaco,Nvidia,1.8
+2023 Q3,Mongolia,Nvidia,100.30000000000001
+2023 Q3,Montenegro,Nvidia,41.2
+2023 Q3,Montserrat,Nvidia,0.4
+2023 Q3,Morocco,Nvidia,225.9
+2023 Q3,Mozambique,Nvidia,105.5
+2023 Q3,Myanmar,Nvidia,0.8
+2023 Q3,Namibia,Nvidia,17.799999999999997
+2023 Q3,Nepal,Nvidia,18.8
+2023 Q3,New Caledonia,Nvidia,65.2
+2023 Q3,New Zealand,Nvidia,230.4
+2023 Q3,Nicaragua,Nvidia,6.0
+2023 Q3,Niger,Nvidia,4.9
+2023 Q3,Nigeria,Nvidia,226.2
+2023 Q3,North Macedonia,Nvidia,58.5
+2023 Q3,Norway,Nvidia,595.9
+2023 Q3,Oman,Nvidia,565.0
+2023 Q3,Pakistan,Nvidia,14.5
+2023 Q3,Palau,Nvidia,4.5
+2023 Q3,Palestine,Nvidia,2.9
+2023 Q3,Panama,Nvidia,46.099999999999994
+2023 Q3,Papua New Guinea,Nvidia,80.3
+2023 Q3,Paraguay,Nvidia,437.4
+2023 Q3,Peru,Nvidia,560.5
+2023 Q3,Philippines,Nvidia,155.3
+2023 Q3,Puerto Rico,Nvidia,10.2
+2023 Q3,Qatar,Nvidia,2729.0
+2023 Q3,Republic of the Congo,Nvidia,27.0
+2023 Q3,Rwanda,Nvidia,94.4
+2023 Q3,Réunion,Nvidia,3.5
+2023 Q3,Saint Helena,Nvidia,1.1
+2023 Q3,Saint Kitts and Nevis,Nvidia,11.6
+2023 Q3,Saint Lucia,Nvidia,148.2
+2023 Q3,Saint Pierre and Miquelon,Nvidia,2.6
+2023 Q3,Saint Vincent and the Grenadines,Nvidia,7.5
+2023 Q3,Saudi Arabia,Nvidia,708.4
+2023 Q3,Senegal,Nvidia,18.1
+2023 Q3,Serbia,Nvidia,32.4
+2023 Q3,Seychelles,Nvidia,12.7
+2023 Q3,Sierra Leone,Nvidia,17.400000000000002
+2023 Q3,Singapore,Google,120.4
+2023 Q3,Singapore,Nvidia,2056.5
+2023 Q3,Sint Maarten,Nvidia,18.4
+2023 Q3,Solomon Islands,Nvidia,0.9
+2023 Q3,Somalia,Nvidia,57.8
+2023 Q3,South Africa,Nvidia,2323.8
+2023 Q3,South Korea,Nvidia,3019.7
+2023 Q3,South Sudan,Nvidia,30.7
+2023 Q3,Sri Lanka,Nvidia,27.3
+2023 Q3,Sudan,Nvidia,1.7999999999999998
+2023 Q3,Suriname,Nvidia,7.2
+2023 Q3,Switzerland,Nvidia,2916.1000000000004
+2023 Q3,São Tomé and Príncipe,Nvidia,3.4
+2023 Q3,Tajikistan,Nvidia,96.1
+2023 Q3,Tanzania,Nvidia,60.5
+2023 Q3,Thailand,Nvidia,6553.1
+2023 Q3,Timor-Leste,Nvidia,16.700000000000003
+2023 Q3,Togo,Nvidia,15.200000000000001
+2023 Q3,Tokelau,Nvidia,2.1
+2023 Q3,Tonga,Nvidia,9.0
+2023 Q3,Trinidad and Tobago,Nvidia,135.8
+2023 Q3,Tunisia,Nvidia,63.6
+2023 Q3,Turkey,Nvidia,1132.7
+2023 Q3,Turkmenistan,Nvidia,10.7
+2023 Q3,Turks and Caicos Islands,Nvidia,6.3
+2023 Q3,U.S. Virgin Islands,Nvidia,0.5
+2023 Q3,Uganda,Nvidia,35.2
+2023 Q3,Ukraine,Nvidia,178.8
+2023 Q3,United Arab Emirates,Nvidia,18239.1
+2023 Q3,United Kingdom,Nvidia,17309.6
+2023 Q3,United States,Google,80797.9
+2023 Q3,United States,Nvidia,377373.19999999995
+2023 Q3,Uruguay,Nvidia,65.6
+2023 Q3,Uzbekistan,Nvidia,2497.6000000000004
+2023 Q3,Vanuatu,Nvidia,7.6
+2023 Q3,Venezuela,Nvidia,113.1
+2023 Q3,Yemen,Nvidia,2.5
+2023 Q3,Zambia,Nvidia,93.69999999999999
+2023 Q3,Zimbabwe,Nvidia,80.9
+2023 Q4,Afghanistan,Nvidia,143.5
+2023 Q4,Albania,Nvidia,31.3
+2023 Q4,Algeria,Nvidia,343.9
+2023 Q4,Andorra,Nvidia,42.3
+2023 Q4,Angola,Nvidia,465.6
+2023 Q4,Antigua and Barbuda,Nvidia,3.5
+2023 Q4,Argentina,Nvidia,3247.8
+2023 Q4,Armenia,Nvidia,183.8
+2023 Q4,Aruba,Nvidia,11.2
+2023 Q4,Australia,Nvidia,11670.6
+2023 Q4,Azerbaijan,Nvidia,191.29999999999998
+2023 Q4,Bahamas,Nvidia,7.199999999999999
+2023 Q4,Bahrain,Nvidia,652.8
+2023 Q4,Bangladesh,Nvidia,1251.1999999999998
+2023 Q4,Barbados,Nvidia,40.3
+2023 Q4,Belarus,Nvidia,1404.4
+2023 Q4,Belize,Nvidia,3.2
+2023 Q4,Benin,Nvidia,80.6
+2023 Q4,Bermuda,Nvidia,14.0
+2023 Q4,Bhutan,Nvidia,14.8
+2023 Q4,Bolivia,Nvidia,308.4
+2023 Q4,Bonaire,Nvidia,0.8
+2023 Q4,Bosnia and Herzegovina,Nvidia,51.8
+2023 Q4,Botswana,Nvidia,19.8
+2023 Q4,Bouvet Island,Nvidia,3.2
+2023 Q4,Brazil,Nvidia,1185.8
+2023 Q4,British Virgin Islands,Nvidia,2.5
+2023 Q4,Brunei,Nvidia,51.7
+2023 Q4,Burkina Faso,Nvidia,79.30000000000001
+2023 Q4,Cabo Verde,Nvidia,45.8
+2023 Q4,Cambodia,Nvidia,277.8
+2023 Q4,Cameroon,Nvidia,14.6
+2023 Q4,Canada,Google,640.1
+2023 Q4,Canada,Nvidia,5009.3
+2023 Q4,Cayman Islands,Nvidia,27.5
+2023 Q4,Central African Republic,Nvidia,41.900000000000006
+2023 Q4,Chad,Nvidia,14.5
+2023 Q4,Chile,Google,16.9
+2023 Q4,Chile,Nvidia,90.3
+2023 Q4,China,Nvidia,179605.6
+2023 Q4,Colombia,Nvidia,2188.1
+2023 Q4,Cook Islands,Nvidia,2.4
+2023 Q4,Costa Rica,Nvidia,198.89999999999998
+2023 Q4,Cuba,Nvidia,72.4
+2023 Q4,Curaçao,Nvidia,64.60000000000001
+2023 Q4,Democratic Republic of the Congo,Nvidia,156.6
+2023 Q4,Djibouti,Nvidia,30.400000000000002
+2023 Q4,Dominica,Nvidia,42.3
+2023 Q4,Dominican Republic,Nvidia,165.0
+2023 Q4,Ecuador,Nvidia,885.9000000000001
+2023 Q4,Egypt,Nvidia,626.0
+2023 Q4,El Salvador,Nvidia,42.3
+2023 Q4,Equatorial Guinea,Nvidia,14.0
+2023 Q4,Eritrea,Nvidia,2.7
+2023 Q4,Eswatini,Nvidia,7.9
+2023 Q4,Ethiopia,Nvidia,1069.8
+2023 Q4,European Union,Google,12021.7
+2023 Q4,European Union,Nvidia,73052.5
+2023 Q4,Faroe Islands,Nvidia,9.3
+2023 Q4,Fiji,Nvidia,69.4
+2023 Q4,French Guiana,Nvidia,9.0
+2023 Q4,French Polynesia,Nvidia,53.400000000000006
+2023 Q4,French Southern Territories,Nvidia,4.8
+2023 Q4,Gabon,Nvidia,78.10000000000001
+2023 Q4,Gambia,Nvidia,2.4
+2023 Q4,Georgia,Nvidia,178.5
+2023 Q4,Ghana,Nvidia,36.0
+2023 Q4,Gibraltar,Nvidia,41.2
+2023 Q4,Grenada,Nvidia,0.9
+2023 Q4,Guadeloupe,Nvidia,6.7
+2023 Q4,Guam,Nvidia,1.1
+2023 Q4,Guatemala,Nvidia,297.8
+2023 Q4,Guinea,Nvidia,73.8
+2023 Q4,Guinea-Bissau,Nvidia,5.8
+2023 Q4,Guyana,Nvidia,7.7
+2023 Q4,Haiti,Nvidia,47.4
+2023 Q4,Honduras,Nvidia,26.3
+2023 Q4,Iceland,Nvidia,3002.1000000000004
+2023 Q4,India,Nvidia,12500.7
+2023 Q4,Indonesia,Nvidia,9761.8
+2023 Q4,Iran,Nvidia,7.0
+2023 Q4,Iraq,Nvidia,540.2
+2023 Q4,Israel,Nvidia,7479.799999999999
+2023 Q4,Ivory Coast,Nvidia,290.5
+2023 Q4,Jamaica,Nvidia,16.799999999999997
+2023 Q4,Japan,Google,2475.1
+2023 Q4,Japan,Nvidia,19025.1
+2023 Q4,Jordan,Nvidia,192.20000000000002
+2023 Q4,Kazakhstan,Nvidia,1662.3
+2023 Q4,Kenya,Nvidia,89.0
+2023 Q4,Kosovo,Nvidia,11.1
+2023 Q4,Kuwait,Nvidia,117.30000000000001
+2023 Q4,Kyrgyzstan,Nvidia,282.70000000000005
+2023 Q4,Laos,Nvidia,55.0
+2023 Q4,Lebanon,Nvidia,85.6
+2023 Q4,Lesotho,Nvidia,5.7
+2023 Q4,Liberia,Nvidia,18.2
+2023 Q4,Libya,Nvidia,211.4
+2023 Q4,Liechtenstein,Nvidia,1.1
+2023 Q4,Madagascar,Nvidia,99.10000000000001
+2023 Q4,Malawi,Nvidia,20.3
+2023 Q4,Malaysia,Nvidia,15466.5
+2023 Q4,Maldives,Nvidia,88.4
+2023 Q4,Mali,Nvidia,20.6
+2023 Q4,Marshall Islands,Nvidia,5.3
+2023 Q4,Martinique,Nvidia,6.6000000000000005
+2023 Q4,Mauritania,Nvidia,104.5
+2023 Q4,Mauritius,Nvidia,66.4
+2023 Q4,Mexico,Nvidia,15407.1
+2023 Q4,Micronesia,Nvidia,3.9000000000000004
+2023 Q4,Micronesia and Palau,Nvidia,8.0
+2023 Q4,Moldova,Nvidia,7.7
+2023 Q4,Monaco,Nvidia,7.699999999999999
+2023 Q4,Mongolia,Nvidia,136.0
+2023 Q4,Montenegro,Nvidia,89.0
+2023 Q4,Montserrat,Nvidia,0.4
+2023 Q4,Morocco,Nvidia,330.5
+2023 Q4,Mozambique,Nvidia,129.3
+2023 Q4,Myanmar,Nvidia,2.1
+2023 Q4,Namibia,Nvidia,18.700000000000003
+2023 Q4,Nauru,Nvidia,4.9
+2023 Q4,Nepal,Nvidia,18.8
+2023 Q4,New Caledonia,Nvidia,105.1
+2023 Q4,New Zealand,Nvidia,4423.9
+2023 Q4,Nicaragua,Nvidia,6.0
+2023 Q4,Niger,Nvidia,4.9
+2023 Q4,Nigeria,Nvidia,230.20000000000002
+2023 Q4,North Macedonia,Nvidia,65.1
+2023 Q4,Norway,Nvidia,1248.3000000000002
+2023 Q4,Oman,Nvidia,1061.1
+2023 Q4,Pakistan,Nvidia,18.0
+2023 Q4,Palau,Nvidia,4.5
+2023 Q4,Palestine,Nvidia,2.9
+2023 Q4,Panama,Nvidia,74.8
+2023 Q4,Papua New Guinea,Nvidia,109.19999999999999
+2023 Q4,Paraguay,Nvidia,454.79999999999995
+2023 Q4,Peru,Nvidia,610.7
+2023 Q4,Philippines,Nvidia,175.60000000000002
+2023 Q4,Puerto Rico,Nvidia,14.399999999999999
+2023 Q4,Qatar,Nvidia,2996.3999999999996
+2023 Q4,Republic of the Congo,Nvidia,208.6
+2023 Q4,Rwanda,Nvidia,169.5
+2023 Q4,Réunion,Nvidia,5.6
+2023 Q4,Saint Helena,Nvidia,1.1
+2023 Q4,Saint Kitts and Nevis,Nvidia,12.7
+2023 Q4,Saint Lucia,Nvidia,149.6
+2023 Q4,Saint Pierre and Miquelon,Nvidia,2.6
+2023 Q4,Saint Vincent and the Grenadines,Nvidia,7.5
+2023 Q4,Samoa,Nvidia,3.2
+2023 Q4,Saudi Arabia,Nvidia,738.5
+2023 Q4,Senegal,Nvidia,18.1
+2023 Q4,Serbia,Nvidia,136.9
+2023 Q4,Seychelles,Nvidia,16.9
+2023 Q4,Sierra Leone,Nvidia,17.400000000000002
+2023 Q4,Singapore,Google,278.1
+2023 Q4,Singapore,Nvidia,2836.7
+2023 Q4,Sint Maarten,Nvidia,42.900000000000006
+2023 Q4,Solomon Islands,Nvidia,0.9
+2023 Q4,Somalia,Nvidia,57.8
+2023 Q4,South Africa,Nvidia,3056.1
+2023 Q4,South Korea,Nvidia,4576.6
+2023 Q4,South Sudan,Nvidia,30.7
+2023 Q4,Sri Lanka,Nvidia,36.3
+2023 Q4,Sudan,Nvidia,1.7999999999999998
+2023 Q4,Suriname,Nvidia,22.1
+2023 Q4,Switzerland,Nvidia,3727.8
+2023 Q4,São Tomé and Príncipe,Nvidia,3.4
+2023 Q4,Tajikistan,Nvidia,96.1
+2023 Q4,Tanzania,Nvidia,84.5
+2023 Q4,Thailand,Nvidia,6553.1
+2023 Q4,Timor-Leste,Nvidia,27.0
+2023 Q4,Togo,Nvidia,15.200000000000001
+2023 Q4,Tokelau,Nvidia,2.1
+2023 Q4,Tonga,Nvidia,9.0
+2023 Q4,Trinidad and Tobago,Nvidia,162.5
+2023 Q4,Tunisia,Nvidia,85.19999999999999
+2023 Q4,Turkey,Nvidia,1145.8
+2023 Q4,Turkmenistan,Nvidia,10.7
+2023 Q4,Turks and Caicos Islands,Nvidia,6.3
+2023 Q4,U.S. Virgin Islands,Nvidia,0.5
+2023 Q4,Uganda,Nvidia,35.2
+2023 Q4,Ukraine,Nvidia,362.5
+2023 Q4,United Arab Emirates,Nvidia,19912.1
+2023 Q4,United Kingdom,Nvidia,19668.5
+2023 Q4,United States,Google,135751.1
+2023 Q4,United States,Nvidia,634223.7
+2023 Q4,Uruguay,Nvidia,66.5
+2023 Q4,Uzbekistan,Nvidia,2678.6
+2023 Q4,Vanuatu,Nvidia,7.6
+2023 Q4,Vatican City,Nvidia,4.2
+2023 Q4,Venezuela,Nvidia,149.7
+2023 Q4,Wallis and Futuna,Nvidia,5.8
+2023 Q4,Yemen,Nvidia,2.5
+2023 Q4,Zambia,Nvidia,93.69999999999999
+2023 Q4,Zimbabwe,Nvidia,80.9
+2024 Q1,Afghanistan,AMD,5.1000000000000005
+2024 Q1,Afghanistan,Nvidia,273.3
+2024 Q1,Albania,Nvidia,31.3
+2024 Q1,Algeria,AMD,1.0
+2024 Q1,Algeria,Nvidia,367.9
+2024 Q1,Andorra,Nvidia,43.5
+2024 Q1,Angola,AMD,5.1000000000000005
+2024 Q1,Angola,Nvidia,594.2
+2024 Q1,Antigua and Barbuda,Nvidia,3.5
+2024 Q1,Argentina,Nvidia,3247.8
+2024 Q1,Armenia,AMD,1.0
+2024 Q1,Armenia,Nvidia,209.5
+2024 Q1,Aruba,AMD,4.2
+2024 Q1,Aruba,Nvidia,118.5
+2024 Q1,Australia,AMD,138.79999999999998
+2024 Q1,Australia,Nvidia,15222.599999999999
+2024 Q1,Azerbaijan,AMD,1.0
+2024 Q1,Azerbaijan,Nvidia,216.8
+2024 Q1,Bahamas,AMD,0.1
+2024 Q1,Bahamas,Nvidia,10.4
+2024 Q1,Bahrain,Nvidia,652.8
+2024 Q1,Bangladesh,AMD,9.899999999999999
+2024 Q1,Bangladesh,Nvidia,1505.9
+2024 Q1,Barbados,Nvidia,40.3
+2024 Q1,Belarus,Nvidia,1404.4
+2024 Q1,Belize,Nvidia,3.2
+2024 Q1,Benin,AMD,1.0
+2024 Q1,Benin,Nvidia,104.2
+2024 Q1,Bermuda,AMD,1.1
+2024 Q1,Bermuda,Nvidia,40.6
+2024 Q1,Bhutan,Nvidia,14.8
+2024 Q1,Bolivia,Nvidia,308.4
+2024 Q1,Bonaire,Nvidia,2.1
+2024 Q1,Bosnia and Herzegovina,AMD,0.2
+2024 Q1,Bosnia and Herzegovina,Nvidia,58.5
+2024 Q1,Botswana,Nvidia,19.8
+2024 Q1,Bouvet Island,Nvidia,3.2
+2024 Q1,Brazil,AMD,2.0
+2024 Q1,Brazil,Nvidia,1237.2
+2024 Q1,British Virgin Islands,Nvidia,2.5
+2024 Q1,Brunei,AMD,0.1
+2024 Q1,Brunei,Nvidia,54.6
+2024 Q1,Burkina Faso,AMD,0.6
+2024 Q1,Burkina Faso,Nvidia,93.8
+2024 Q1,Cabo Verde,AMD,0.1
+2024 Q1,Cabo Verde,Nvidia,48.4
+2024 Q1,Cambodia,AMD,1.0
+2024 Q1,Cambodia,Nvidia,303.0
+2024 Q1,Cameroon,AMD,0.7999999999999999
+2024 Q1,Cameroon,Nvidia,35.1
+2024 Q1,Canada,AMD,219.79999999999998
+2024 Q1,Canada,Google,1884.9
+2024 Q1,Canada,Nvidia,10633.9
+2024 Q1,Cayman Islands,AMD,0.2
+2024 Q1,Cayman Islands,Nvidia,33.4
+2024 Q1,Central African Republic,AMD,0.1
+2024 Q1,Central African Republic,Nvidia,46.4
+2024 Q1,Chad,AMD,0.1
+2024 Q1,Chad,Nvidia,16.3
+2024 Q1,Chile,AMD,0.5
+2024 Q1,Chile,Google,19.7
+2024 Q1,Chile,Nvidia,102.69999999999999
+2024 Q1,China,Cambricon,47.3
+2024 Q1,China,Huawei,15009.2
+2024 Q1,China,Nvidia,215520.0
+2024 Q1,Colombia,AMD,51.599999999999994
+2024 Q1,Colombia,Nvidia,3510.3999999999996
+2024 Q1,Cook Islands,Nvidia,2.4
+2024 Q1,Costa Rica,AMD,0.1
+2024 Q1,Costa Rica,Nvidia,202.2
+2024 Q1,Cuba,AMD,0.2
+2024 Q1,Cuba,Nvidia,79.8
+2024 Q1,Curaçao,Nvidia,64.60000000000001
+2024 Q1,Democratic Republic of the Congo,AMD,0.7999999999999999
+2024 Q1,Democratic Republic of the Congo,Nvidia,177.8
+2024 Q1,Djibouti,AMD,0.1
+2024 Q1,Djibouti,Nvidia,34.6
+2024 Q1,Dominica,Nvidia,42.3
+2024 Q1,Dominican Republic,AMD,3.4
+2024 Q1,Dominican Republic,Nvidia,253.0
+2024 Q1,Ecuador,AMD,0.4
+2024 Q1,Ecuador,Nvidia,896.3
+2024 Q1,Egypt,Nvidia,626.0
+2024 Q1,El Salvador,Nvidia,42.3
+2024 Q1,Equatorial Guinea,AMD,0.4
+2024 Q1,Equatorial Guinea,Nvidia,22.0
+2024 Q1,Eritrea,Nvidia,2.7
+2024 Q1,Eswatini,AMD,1.0
+2024 Q1,Eswatini,Nvidia,32.9
+2024 Q1,Ethiopia,AMD,24.1
+2024 Q1,Ethiopia,Nvidia,1685.6999999999998
+2024 Q1,European Union,AMD,2008.8000000000002
+2024 Q1,European Union,Google,26037.199999999997
+2024 Q1,European Union,Nvidia,124465.9
+2024 Q1,Faroe Islands,AMD,0.1
+2024 Q1,Faroe Islands,Nvidia,11.200000000000001
+2024 Q1,Fiji,Nvidia,69.4
+2024 Q1,French Guiana,Nvidia,9.0
+2024 Q1,French Polynesia,Nvidia,54.5
+2024 Q1,French Southern Territories,Nvidia,4.8
+2024 Q1,Gabon,AMD,0.1
+2024 Q1,Gabon,Nvidia,79.9
+2024 Q1,Gambia,Nvidia,2.4
+2024 Q1,Georgia,AMD,0.7
+2024 Q1,Georgia,Nvidia,196.9
+2024 Q1,Ghana,Nvidia,37.2
+2024 Q1,Gibraltar,AMD,0.1
+2024 Q1,Gibraltar,Nvidia,44.3
+2024 Q1,Greenland,AMD,1.8
+2024 Q1,Greenland,Nvidia,46.199999999999996
+2024 Q1,Grenada,AMD,0.1
+2024 Q1,Grenada,Nvidia,3.1999999999999997
+2024 Q1,Guadeloupe,AMD,0.2
+2024 Q1,Guadeloupe,Nvidia,13.0
+2024 Q1,Guam,Nvidia,1.1
+2024 Q1,Guatemala,AMD,0.7
+2024 Q1,Guatemala,Nvidia,317.3
+2024 Q1,Guinea,AMD,0.6
+2024 Q1,Guinea,Nvidia,89.0
+2024 Q1,Guinea-Bissau,Nvidia,5.8
+2024 Q1,Guyana,AMD,1.1
+2024 Q1,Guyana,Nvidia,37.0
+2024 Q1,Haiti,AMD,0.4
+2024 Q1,Haiti,Nvidia,55.5
+2024 Q1,Honduras,AMD,1.6
+2024 Q1,Honduras,Nvidia,65.9
+2024 Q1,Iceland,AMD,175.1
+2024 Q1,Iceland,Nvidia,7485.200000000001
+2024 Q1,India,AMD,292.5
+2024 Q1,India,Nvidia,19987.699999999997
+2024 Q1,Indonesia,AMD,217.29999999999998
+2024 Q1,Indonesia,Nvidia,15323.7
+2024 Q1,Iran,Nvidia,7.0
+2024 Q1,Iraq,AMD,7.8
+2024 Q1,Iraq,Nvidia,741.9000000000001
+2024 Q1,Israel,AMD,103.8
+2024 Q1,Israel,Nvidia,10136.2
+2024 Q1,Ivory Coast,AMD,0.2
+2024 Q1,Ivory Coast,Nvidia,295.7
+2024 Q1,Jamaica,AMD,0.1
+2024 Q1,Jamaica,Nvidia,19.6
+2024 Q1,Japan,AMD,523.4
+2024 Q1,Japan,Google,5439.9
+2024 Q1,Japan,Nvidia,32421.1
+2024 Q1,Jordan,AMD,1.7
+2024 Q1,Jordan,Nvidia,236.3
+2024 Q1,Kazakhstan,AMD,2.2
+2024 Q1,Kazakhstan,Nvidia,1718.9
+2024 Q1,Kenya,AMD,0.1
+2024 Q1,Kenya,Nvidia,93.1
+2024 Q1,Kosovo,Nvidia,11.1
+2024 Q1,Kuwait,Nvidia,117.30000000000001
+2024 Q1,Kyrgyzstan,AMD,3.0
+2024 Q1,Kyrgyzstan,Nvidia,361.0
+2024 Q1,Laos,Nvidia,55.0
+2024 Q1,Lebanon,Nvidia,86.6
+2024 Q1,Lesotho,Nvidia,5.7
+2024 Q1,Liberia,AMD,0.1
+2024 Q1,Liberia,Nvidia,20.9
+2024 Q1,Libya,Nvidia,211.4
+2024 Q1,Liechtenstein,AMD,0.1
+2024 Q1,Liechtenstein,Nvidia,4.1
+2024 Q1,Madagascar,Nvidia,99.10000000000001
+2024 Q1,Malawi,AMD,0.5
+2024 Q1,Malawi,Nvidia,34.1
+2024 Q1,Malaysia,AMD,2192.9
+2024 Q1,Malaysia,Nvidia,71590.09999999999
+2024 Q1,Maldives,AMD,0.1
+2024 Q1,Maldives,Nvidia,91.0
+2024 Q1,Mali,Nvidia,20.6
+2024 Q1,Marshall Islands,Nvidia,5.3
+2024 Q1,Martinique,Nvidia,6.6000000000000005
+2024 Q1,Mauritania,AMD,0.4
+2024 Q1,Mauritania,Nvidia,115.10000000000001
+2024 Q1,Mauritius,AMD,0.4
+2024 Q1,Mauritius,Nvidia,74.3
+2024 Q1,Mexico,Nvidia,15407.1
+2024 Q1,Micronesia,Nvidia,3.9000000000000004
+2024 Q1,Micronesia and Palau,Nvidia,8.0
+2024 Q1,Moldova,Nvidia,7.7
+2024 Q1,Monaco,Nvidia,7.699999999999999
+2024 Q1,Mongolia,AMD,5.0
+2024 Q1,Mongolia,Nvidia,263.7
+2024 Q1,Montenegro,AMD,0.1
+2024 Q1,Montenegro,Nvidia,92.7
+2024 Q1,Montserrat,Nvidia,0.4
+2024 Q1,Morocco,AMD,4.7
+2024 Q1,Morocco,Nvidia,451.7
+2024 Q1,Mozambique,AMD,1.0
+2024 Q1,Mozambique,Nvidia,153.20000000000002
+2024 Q1,Myanmar,Nvidia,2.1
+2024 Q1,Namibia,AMD,0.2
+2024 Q1,Namibia,Nvidia,25.9
+2024 Q1,Nauru,Nvidia,4.9
+2024 Q1,Nepal,Nvidia,18.8
+2024 Q1,New Caledonia,AMD,0.6
+2024 Q1,New Caledonia,Nvidia,119.9
+2024 Q1,New Zealand,AMD,11.7
+2024 Q1,New Zealand,Nvidia,4722.4
+2024 Q1,Nicaragua,AMD,0.1
+2024 Q1,Nicaragua,Nvidia,9.2
+2024 Q1,Niger,Nvidia,4.9
+2024 Q1,Nigeria,AMD,0.4
+2024 Q1,Nigeria,Nvidia,240.9
+2024 Q1,North Macedonia,AMD,0.4
+2024 Q1,North Macedonia,Nvidia,72.9
+2024 Q1,Norway,AMD,345.8
+2024 Q1,Norway,Nvidia,10099.3
+2024 Q1,Oman,AMD,41.5
+2024 Q1,Oman,Nvidia,2123.2
+2024 Q1,Pakistan,Nvidia,18.0
+2024 Q1,Palau,Nvidia,4.5
+2024 Q1,Palestine,Nvidia,2.9
+2024 Q1,Panama,AMD,1.3
+2024 Q1,Panama,Nvidia,109.69999999999999
+2024 Q1,Papua New Guinea,AMD,0.2
+2024 Q1,Papua New Guinea,Nvidia,116.5
+2024 Q1,Paraguay,AMD,4.1
+2024 Q1,Paraguay,Nvidia,558.7
+2024 Q1,Peru,AMD,0.2
+2024 Q1,Peru,Nvidia,618.0
+2024 Q1,Philippines,AMD,6.6
+2024 Q1,Philippines,Nvidia,343.90000000000003
+2024 Q1,Puerto Rico,Nvidia,14.399999999999999
+2024 Q1,Qatar,AMD,2.1
+2024 Q1,Qatar,Nvidia,3049.3
+2024 Q1,Republic of the Congo,AMD,3.2
+2024 Q1,Republic of the Congo,Nvidia,290.59999999999997
+2024 Q1,Rwanda,AMD,0.7999999999999999
+2024 Q1,Rwanda,Nvidia,190.10000000000002
+2024 Q1,Réunion,Nvidia,7.0
+2024 Q1,Saint Helena,Nvidia,1.1
+2024 Q1,Saint Kitts and Nevis,AMD,0.1
+2024 Q1,Saint Kitts and Nevis,Nvidia,16.7
+2024 Q1,Saint Lucia,Nvidia,149.6
+2024 Q1,Saint Pierre and Miquelon,Nvidia,2.6
+2024 Q1,Saint Vincent and the Grenadines,Nvidia,7.5
+2024 Q1,Samoa,AMD,0.1
+2024 Q1,Samoa,Nvidia,5.6
+2024 Q1,Saudi Arabia,AMD,1.0
+2024 Q1,Saudi Arabia,Nvidia,762.7
+2024 Q1,Senegal,Nvidia,19.1
+2024 Q1,Serbia,AMD,0.1
+2024 Q1,Serbia,Nvidia,138.9
+2024 Q1,Seychelles,AMD,2.3
+2024 Q1,Seychelles,Nvidia,76.3
+2024 Q1,Sierra Leone,Nvidia,17.400000000000002
+2024 Q1,Singapore,Google,278.1
+2024 Q1,Singapore,Nvidia,2836.7
+2024 Q1,Sint Maarten,Nvidia,44.1
+2024 Q1,Solomon Islands,Nvidia,0.9
+2024 Q1,Somalia,Nvidia,57.8
+2024 Q1,South Africa,AMD,75.4
+2024 Q1,South Africa,Nvidia,4986.200000000001
+2024 Q1,South Korea,AMD,85.5
+2024 Q1,South Korea,Nvidia,6766.3
+2024 Q1,South Sudan,Nvidia,30.7
+2024 Q1,Sri Lanka,AMD,1.5
+2024 Q1,Sri Lanka,Nvidia,74.2
+2024 Q1,Sudan,Nvidia,1.7999999999999998
+2024 Q1,Suriname,AMD,0.1
+2024 Q1,Suriname,Nvidia,24.0
+2024 Q1,Switzerland,AMD,125.0
+2024 Q1,Switzerland,Nvidia,6925.9
+2024 Q1,São Tomé and Príncipe,Nvidia,3.4
+2024 Q1,Tajikistan,Nvidia,96.1
+2024 Q1,Tanzania,Nvidia,85.4
+2024 Q1,Thailand,Nvidia,6553.1
+2024 Q1,Timor-Leste,AMD,0.1
+2024 Q1,Timor-Leste,Nvidia,28.7
+2024 Q1,Togo,Nvidia,15.200000000000001
+2024 Q1,Tokelau,Nvidia,2.1
+2024 Q1,Tonga,Nvidia,9.0
+2024 Q1,Trinidad and Tobago,AMD,1.7
+2024 Q1,Trinidad and Tobago,Nvidia,206.39999999999998
+2024 Q1,Tunisia,AMD,0.1
+2024 Q1,Tunisia,Nvidia,87.19999999999999
+2024 Q1,Turkey,AMD,6.6
+2024 Q1,Turkey,Nvidia,1315.9
+2024 Q1,Turkmenistan,AMD,0.4
+2024 Q1,Turkmenistan,Nvidia,20.9
+2024 Q1,Turks and Caicos Islands,AMD,0.1
+2024 Q1,Turks and Caicos Islands,Nvidia,8.5
+2024 Q1,U.S. Virgin Islands,Nvidia,0.5
+2024 Q1,Uganda,Nvidia,35.2
+2024 Q1,Ukraine,AMD,8.1
+2024 Q1,Ukraine,Nvidia,570.4
+2024 Q1,United Arab Emirates,AMD,147.6
+2024 Q1,United Arab Emirates,Nvidia,23689.9
+2024 Q1,United Kingdom,AMD,231.3
+2024 Q1,United Kingdom,Nvidia,25588.6
+2024 Q1,United States,AMD,11208.9
+2024 Q1,United States,Amazon,11063.4
+2024 Q1,United States,Google,213955.6
+2024 Q1,United States,Nvidia,921103.3
+2024 Q1,Uruguay,Nvidia,67.8
+2024 Q1,Uzbekistan,AMD,4.0
+2024 Q1,Uzbekistan,Nvidia,2781.2
+2024 Q1,Vanuatu,Nvidia,7.6
+2024 Q1,Vatican City,Nvidia,5.3
+2024 Q1,Venezuela,AMD,1.6
+2024 Q1,Venezuela,Nvidia,190.89999999999998
+2024 Q1,Wallis and Futuna,Nvidia,5.8
+2024 Q1,Yemen,Nvidia,2.5
+2024 Q1,Zambia,AMD,0.5
+2024 Q1,Zambia,Nvidia,104.8
+2024 Q1,Zimbabwe,AMD,0.2
+2024 Q1,Zimbabwe,Nvidia,86.2
+2024 Q2,Afghanistan,AMD,5.1000000000000005
+2024 Q2,Afghanistan,Nvidia,273.3
+2024 Q2,Albania,Nvidia,31.3
+2024 Q2,Algeria,AMD,2.1
+2024 Q2,Algeria,Nvidia,376.6
+2024 Q2,Andorra,AMD,1.5
+2024 Q2,Andorra,Nvidia,53.6
+2024 Q2,Angola,AMD,32.6
+2024 Q2,Angola,Nvidia,789.3
+2024 Q2,Antigua and Barbuda,Nvidia,3.5
+2024 Q2,Argentina,Nvidia,3247.8
+2024 Q2,Armenia,AMD,9.9
+2024 Q2,Armenia,Nvidia,272.1
+2024 Q2,Aruba,AMD,6.9
+2024 Q2,Aruba,Nvidia,137.4
+2024 Q2,Australia,AMD,2078.2
+2024 Q2,Australia,Nvidia,28975.0
+2024 Q2,Azerbaijan,AMD,8.5
+2024 Q2,Azerbaijan,Nvidia,269.9
+2024 Q2,Bahamas,AMD,0.3
+2024 Q2,Bahamas,Nvidia,11.9
+2024 Q2,Bahrain,Nvidia,652.8
+2024 Q2,Bangladesh,AMD,17.4
+2024 Q2,Bangladesh,Nvidia,1558.8000000000002
+2024 Q2,Barbados,Nvidia,40.3
+2024 Q2,Belarus,Nvidia,1404.4
+2024 Q2,Belize,Nvidia,3.2
+2024 Q2,Benin,AMD,1.0
+2024 Q2,Benin,Nvidia,104.2
+2024 Q2,Bermuda,AMD,1.5
+2024 Q2,Bermuda,Nvidia,44.2
+2024 Q2,Bhutan,AMD,0.5
+2024 Q2,Bhutan,Nvidia,18.4
+2024 Q2,Bolivia,Nvidia,308.4
+2024 Q2,Bonaire,AMD,0.2
+2024 Q2,Bonaire,Nvidia,3.2
+2024 Q2,Bosnia and Herzegovina,AMD,5.2
+2024 Q2,Bosnia and Herzegovina,Nvidia,93.4
+2024 Q2,Botswana,Nvidia,19.8
+2024 Q2,Bouvet Island,Nvidia,3.2
+2024 Q2,Brazil,AMD,26.7
+2024 Q2,Brazil,Nvidia,1412.1
+2024 Q2,British Virgin Islands,AMD,0.4
+2024 Q2,British Virgin Islands,Nvidia,5.3
+2024 Q2,Brunei,AMD,0.1
+2024 Q2,Brunei,Nvidia,54.6
+2024 Q2,Burkina Faso,AMD,0.6
+2024 Q2,Burkina Faso,Nvidia,93.8
+2024 Q2,Cabo Verde,AMD,0.7999999999999999
+2024 Q2,Cabo Verde,Nvidia,53.599999999999994
+2024 Q2,Cambodia,AMD,1.0
+2024 Q2,Cambodia,Nvidia,303.0
+2024 Q2,Cameroon,AMD,0.7999999999999999
+2024 Q2,Cameroon,Nvidia,35.1
+2024 Q2,Canada,AMD,713.6
+2024 Q2,Canada,Google,2476.4
+2024 Q2,Canada,Nvidia,14135.8
+2024 Q2,Cayman Islands,AMD,138.1
+2024 Q2,Cayman Islands,Nvidia,1011.1
+2024 Q2,Central African Republic,AMD,0.1
+2024 Q2,Central African Republic,Nvidia,46.4
+2024 Q2,Chad,AMD,0.2
+2024 Q2,Chad,Nvidia,17.5
+2024 Q2,Chile,AMD,130.2
+2024 Q2,Chile,Google,175.1
+2024 Q2,Chile,Nvidia,1022.9
+2024 Q2,China,Cambricon,213.7
+2024 Q2,China,Huawei,60037.0
+2024 Q2,China,Nvidia,293598.8
+2024 Q2,Colombia,AMD,51.599999999999994
+2024 Q2,Colombia,Nvidia,3510.3999999999996
+2024 Q2,Cook Islands,Nvidia,2.4
+2024 Q2,Costa Rica,AMD,3.9
+2024 Q2,Costa Rica,Nvidia,229.5
+2024 Q2,Cuba,AMD,0.2
+2024 Q2,Cuba,Nvidia,79.8
+2024 Q2,Curaçao,AMD,3.5
+2024 Q2,Curaçao,Nvidia,89.4
+2024 Q2,Democratic Republic of the Congo,AMD,5.6
+2024 Q2,Democratic Republic of the Congo,Nvidia,211.1
+2024 Q2,Djibouti,AMD,5.0
+2024 Q2,Djibouti,Nvidia,68.5
+2024 Q2,Dominica,Nvidia,42.3
+2024 Q2,Dominican Republic,AMD,7.199999999999999
+2024 Q2,Dominican Republic,Nvidia,280.0
+2024 Q2,Ecuador,AMD,0.4
+2024 Q2,Ecuador,Nvidia,896.3
+2024 Q2,Egypt,AMD,5.4
+2024 Q2,Egypt,Nvidia,664.8
+2024 Q2,El Salvador,Nvidia,42.3
+2024 Q2,Equatorial Guinea,AMD,1.9000000000000001
+2024 Q2,Equatorial Guinea,Nvidia,33.199999999999996
+2024 Q2,Eritrea,Nvidia,2.7
+2024 Q2,Eswatini,AMD,1.0
+2024 Q2,Eswatini,Nvidia,32.9
+2024 Q2,Ethiopia,AMD,194.79999999999998
+2024 Q2,Ethiopia,Nvidia,2896.2
+2024 Q2,European Union,AMD,10312.0
+2024 Q2,European Union,Google,42654.8
+2024 Q2,European Union,Nvidia,183342.5
+2024 Q2,Faroe Islands,AMD,5.8
+2024 Q2,Faroe Islands,Nvidia,51.8
+2024 Q2,Fiji,Nvidia,69.4
+2024 Q2,French Guiana,Nvidia,9.0
+2024 Q2,French Polynesia,AMD,0.3
+2024 Q2,French Polynesia,Nvidia,56.599999999999994
+2024 Q2,French Southern Territories,Nvidia,4.8
+2024 Q2,Gabon,AMD,0.1
+2024 Q2,Gabon,Nvidia,79.9
+2024 Q2,Gambia,Nvidia,2.4
+2024 Q2,Georgia,AMD,2.0
+2024 Q2,Georgia,Nvidia,205.7
+2024 Q2,Ghana,AMD,0.3
+2024 Q2,Ghana,Nvidia,39.0
+2024 Q2,Gibraltar,AMD,0.9
+2024 Q2,Gibraltar,Nvidia,50.2
+2024 Q2,Greenland,AMD,1.8
+2024 Q2,Greenland,Nvidia,46.199999999999996
+2024 Q2,Grenada,AMD,0.1
+2024 Q2,Grenada,Nvidia,3.1999999999999997
+2024 Q2,Guadeloupe,AMD,0.2
+2024 Q2,Guadeloupe,Nvidia,13.0
+2024 Q2,Guam,Nvidia,1.1
+2024 Q2,Guatemala,AMD,1.5
+2024 Q2,Guatemala,Nvidia,322.70000000000005
+2024 Q2,Guinea,AMD,3.7
+2024 Q2,Guinea,Nvidia,110.8
+2024 Q2,Guinea-Bissau,Nvidia,5.8
+2024 Q2,Guyana,AMD,1.1
+2024 Q2,Guyana,Nvidia,37.0
+2024 Q2,Haiti,AMD,0.4
+2024 Q2,Haiti,Nvidia,55.5
+2024 Q2,Honduras,AMD,1.7
+2024 Q2,Honduras,Nvidia,66.8
+2024 Q2,Iceland,AMD,601.9
+2024 Q2,Iceland,Nvidia,10511.2
+2024 Q2,India,AMD,2009.8999999999999
+2024 Q2,India,Nvidia,32166.0
+2024 Q2,Indonesia,AMD,923.2
+2024 Q2,Indonesia,Nvidia,20329.1
+2024 Q2,Iran,Nvidia,7.0
+2024 Q2,Iraq,AMD,17.400000000000002
+2024 Q2,Iraq,Nvidia,809.4000000000001
+2024 Q2,Israel,AMD,304.3
+2024 Q2,Israel,Nvidia,11557.7
+2024 Q2,Ivory Coast,AMD,4.9
+2024 Q2,Ivory Coast,Nvidia,328.6
+2024 Q2,Jamaica,AMD,0.5
+2024 Q2,Jamaica,Nvidia,21.7
+2024 Q2,Japan,AMD,5545.8
+2024 Q2,Japan,Google,11455.6
+2024 Q2,Japan,Nvidia,68034.2
+2024 Q2,Jordan,AMD,3.8000000000000003
+2024 Q2,Jordan,Nvidia,251.0
+2024 Q2,Kazakhstan,AMD,7.0
+2024 Q2,Kazakhstan,Nvidia,1753.1000000000001
+2024 Q2,Kenya,AMD,5.2
+2024 Q2,Kenya,Nvidia,129.2
+2024 Q2,Kosovo,Nvidia,11.1
+2024 Q2,Kuwait,AMD,6.4
+2024 Q2,Kuwait,Nvidia,162.3
+2024 Q2,Kyrgyzstan,AMD,4.4
+2024 Q2,Kyrgyzstan,Nvidia,370.7
+2024 Q2,Laos,AMD,2.8
+2024 Q2,Laos,Nvidia,75.0
+2024 Q2,Lebanon,AMD,0.7999999999999999
+2024 Q2,Lebanon,Nvidia,91.8
+2024 Q2,Lesotho,Nvidia,5.7
+2024 Q2,Liberia,AMD,0.2
+2024 Q2,Liberia,Nvidia,22.2
+2024 Q2,Libya,AMD,3.9
+2024 Q2,Libya,Nvidia,239.6
+2024 Q2,Liechtenstein,AMD,1.5999999999999999
+2024 Q2,Liechtenstein,Nvidia,14.9
+2024 Q2,Madagascar,AMD,4.699999999999999
+2024 Q2,Madagascar,Nvidia,132.9
+2024 Q2,Malawi,AMD,1.4
+2024 Q2,Malawi,Nvidia,39.9
+2024 Q2,Malaysia,AMD,2683.3
+2024 Q2,Malaysia,Nvidia,75068.0
+2024 Q2,Maldives,AMD,1.0
+2024 Q2,Maldives,Nvidia,97.69999999999999
+2024 Q2,Mali,Nvidia,20.6
+2024 Q2,Marshall Islands,AMD,0.1
+2024 Q2,Marshall Islands,Nvidia,6.3
+2024 Q2,Martinique,Nvidia,6.6000000000000005
+2024 Q2,Mauritania,AMD,0.4
+2024 Q2,Mauritania,Nvidia,115.10000000000001
+2024 Q2,Mauritius,AMD,0.6
+2024 Q2,Mauritius,Nvidia,76.6
+2024 Q2,Mexico,Nvidia,15407.1
+2024 Q2,Micronesia,Nvidia,3.9000000000000004
+2024 Q2,Micronesia and Palau,Nvidia,8.0
+2024 Q2,Moldova,AMD,0.2
+2024 Q2,Moldova,Nvidia,9.3
+2024 Q2,Monaco,Nvidia,7.699999999999999
+2024 Q2,Mongolia,AMD,18.9
+2024 Q2,Mongolia,Nvidia,362.4
+2024 Q2,Montenegro,AMD,0.7999999999999999
+2024 Q2,Montenegro,Nvidia,97.8
+2024 Q2,Montserrat,Nvidia,0.4
+2024 Q2,Morocco,AMD,7.9
+2024 Q2,Morocco,Nvidia,474.2
+2024 Q2,Mozambique,AMD,1.7
+2024 Q2,Mozambique,Nvidia,158.20000000000002
+2024 Q2,Myanmar,Nvidia,2.1
+2024 Q2,Namibia,AMD,0.6
+2024 Q2,Namibia,Nvidia,27.900000000000002
+2024 Q2,Nauru,AMD,0.3
+2024 Q2,Nauru,Nvidia,7.2
+2024 Q2,Nepal,AMD,0.1
+2024 Q2,Nepal,Nvidia,19.8
+2024 Q2,New Caledonia,AMD,0.6
+2024 Q2,New Caledonia,Nvidia,119.9
+2024 Q2,New Zealand,AMD,61.3
+2024 Q2,New Zealand,Nvidia,5074.3
+2024 Q2,Nicaragua,AMD,0.5
+2024 Q2,Nicaragua,Nvidia,11.399999999999999
+2024 Q2,Niger,Nvidia,4.9
+2024 Q2,Nigeria,AMD,4.9
+2024 Q2,Nigeria,Nvidia,272.4
+2024 Q2,North Macedonia,AMD,1.1
+2024 Q2,North Macedonia,Nvidia,78.4
+2024 Q2,Norway,AMD,1008.8
+2024 Q2,Norway,Nvidia,14800.4
+2024 Q2,Oman,AMD,66.3
+2024 Q2,Oman,Nvidia,2299.2
+2024 Q2,Pakistan,AMD,1.5
+2024 Q2,Pakistan,Nvidia,28.3
+2024 Q2,Palau,Nvidia,4.5
+2024 Q2,Palestine,Nvidia,2.9
+2024 Q2,Panama,AMD,4.7
+2024 Q2,Panama,Nvidia,133.1
+2024 Q2,Papua New Guinea,AMD,2.6
+2024 Q2,Papua New Guinea,Nvidia,133.0
+2024 Q2,Paraguay,AMD,42.8
+2024 Q2,Paraguay,Nvidia,833.6
+2024 Q2,Peru,AMD,0.2
+2024 Q2,Peru,Nvidia,618.0
+2024 Q2,Philippines,AMD,11.3
+2024 Q2,Philippines,Nvidia,377.0
+2024 Q2,Puerto Rico,Nvidia,14.399999999999999
+2024 Q2,Qatar,AMD,2.1
+2024 Q2,Qatar,Nvidia,3049.3
+2024 Q2,Republic of the Congo,AMD,3.6
+2024 Q2,Republic of the Congo,Nvidia,293.09999999999997
+2024 Q2,Rwanda,AMD,5.8
+2024 Q2,Rwanda,Nvidia,225.39999999999998
+2024 Q2,Réunion,Nvidia,7.0
+2024 Q2,Saint Helena,AMD,4.2
+2024 Q2,Saint Helena,Nvidia,30.8
+2024 Q2,Saint Kitts and Nevis,AMD,0.1
+2024 Q2,Saint Kitts and Nevis,Nvidia,16.7
+2024 Q2,Saint Lucia,Nvidia,149.6
+2024 Q2,Saint Pierre and Miquelon,AMD,0.2
+2024 Q2,Saint Pierre and Miquelon,Nvidia,4.4
+2024 Q2,Saint Vincent and the Grenadines,AMD,0.2
+2024 Q2,Saint Vincent and the Grenadines,Nvidia,8.9
+2024 Q2,Samoa,AMD,0.3
+2024 Q2,Samoa,Nvidia,7.3
+2024 Q2,Saudi Arabia,AMD,11.2
+2024 Q2,Saudi Arabia,Nvidia,835.5999999999999
+2024 Q2,Senegal,Nvidia,19.1
+2024 Q2,Serbia,AMD,0.7999999999999999
+2024 Q2,Serbia,Nvidia,144.0
+2024 Q2,Seychelles,AMD,6.2
+2024 Q2,Seychelles,Nvidia,104.39999999999999
+2024 Q2,Sierra Leone,Nvidia,17.400000000000002
+2024 Q2,Singapore,AMD,1345.5
+2024 Q2,Singapore,Google,1889.8
+2024 Q2,Singapore,Nvidia,12378.199999999999
+2024 Q2,Sint Maarten,Nvidia,44.1
+2024 Q2,Solomon Islands,Nvidia,0.9
+2024 Q2,Somalia,Nvidia,57.8
+2024 Q2,South Africa,AMD,651.8
+2024 Q2,South Africa,Nvidia,9072.9
+2024 Q2,South Korea,AMD,827.0999999999999
+2024 Q2,South Korea,Nvidia,12024.1
+2024 Q2,South Sudan,Nvidia,30.7
+2024 Q2,Sri Lanka,AMD,18.900000000000002
+2024 Q2,Sri Lanka,Nvidia,198.0
+2024 Q2,Sudan,Nvidia,1.7999999999999998
+2024 Q2,Suriname,AMD,3.0
+2024 Q2,Suriname,Nvidia,44.5
+2024 Q2,Switzerland,AMD,590.1
+2024 Q2,Switzerland,Nvidia,10224.4
+2024 Q2,São Tomé and Príncipe,Nvidia,3.4
+2024 Q2,Tajikistan,AMD,0.5
+2024 Q2,Tajikistan,Nvidia,99.6
+2024 Q2,Tanzania,AMD,5.8999999999999995
+2024 Q2,Tanzania,Nvidia,127.1
+2024 Q2,Thailand,Nvidia,6553.1
+2024 Q2,Timor-Leste,AMD,1.2
+2024 Q2,Timor-Leste,Nvidia,36.0
+2024 Q2,Togo,Nvidia,15.200000000000001
+2024 Q2,Tokelau,Nvidia,2.1
+2024 Q2,Tonga,Nvidia,9.0
+2024 Q2,Trinidad and Tobago,AMD,2.2
+2024 Q2,Trinidad and Tobago,Nvidia,209.39999999999998
+2024 Q2,Tunisia,AMD,0.1
+2024 Q2,Tunisia,Nvidia,87.19999999999999
+2024 Q2,Turkey,AMD,16.8
+2024 Q2,Turkey,Nvidia,1387.8000000000002
+2024 Q2,Turkmenistan,AMD,1.1
+2024 Q2,Turkmenistan,Nvidia,25.3
+2024 Q2,Turks and Caicos Islands,AMD,0.1
+2024 Q2,Turks and Caicos Islands,Nvidia,8.5
+2024 Q2,U.S. Virgin Islands,Nvidia,0.5
+2024 Q2,Uganda,Nvidia,35.2
+2024 Q2,Ukraine,AMD,8.1
+2024 Q2,Ukraine,Nvidia,570.4
+2024 Q2,United Arab Emirates,AMD,238.6
+2024 Q2,United Arab Emirates,Nvidia,24334.699999999997
+2024 Q2,United Kingdom,AMD,898.2
+2024 Q2,United Kingdom,Nvidia,30317.2
+2024 Q2,United States,AMD,62719.8
+2024 Q2,United States,Amazon,47535.4
+2024 Q2,United States,Google,317048.2
+2024 Q2,United States,Nvidia,1286363.0
+2024 Q2,Unspecified,AMD,0.2
+2024 Q2,Unspecified,Nvidia,1.3
+2024 Q2,Uruguay,AMD,0.2
+2024 Q2,Uruguay,Nvidia,68.9
+2024 Q2,Uzbekistan,AMD,7.199999999999999
+2024 Q2,Uzbekistan,Nvidia,2803.7
+2024 Q2,Vanuatu,Nvidia,7.6
+2024 Q2,Vatican City,Nvidia,5.3
+2024 Q2,Venezuela,AMD,3.4
+2024 Q2,Venezuela,Nvidia,203.8
+2024 Q2,Wallis and Futuna,Nvidia,5.8
+2024 Q2,Yemen,Nvidia,2.5
+2024 Q2,Zambia,AMD,4.5
+2024 Q2,Zambia,Nvidia,133.5
+2024 Q2,Zimbabwe,AMD,10.700000000000001
+2024 Q2,Zimbabwe,Nvidia,160.8
+2024 Q3,Afghanistan,AMD,5.1000000000000005
+2024 Q3,Afghanistan,Nvidia,273.3
+2024 Q3,Albania,Nvidia,31.3
+2024 Q3,Algeria,AMD,12.2
+2024 Q3,Algeria,Nvidia,422.1
+2024 Q3,Andorra,AMD,1.5
+2024 Q3,Andorra,Nvidia,53.6
+2024 Q3,Angola,AMD,50.3
+2024 Q3,Angola,Nvidia,869.8
+2024 Q3,Antigua and Barbuda,AMD,0.2
+2024 Q3,Antigua and Barbuda,Nvidia,4.6
+2024 Q3,Argentina,Nvidia,3247.8
+2024 Q3,Armenia,AMD,13.3
+2024 Q3,Armenia,Nvidia,287.9
+2024 Q3,Aruba,AMD,6.9
+2024 Q3,Aruba,Nvidia,137.4
+2024 Q3,Australia,AMD,3752.4
+2024 Q3,Australia,Nvidia,36557.3
+2024 Q3,Azerbaijan,AMD,26.0
+2024 Q3,Azerbaijan,Nvidia,349.1
+2024 Q3,Bahamas,AMD,0.3
+2024 Q3,Bahamas,Nvidia,11.9
+2024 Q3,Bahrain,Nvidia,652.8
+2024 Q3,Bangladesh,AMD,17.4
+2024 Q3,Bangladesh,Nvidia,1558.8000000000002
+2024 Q3,Barbados,Nvidia,40.3
+2024 Q3,Belarus,Nvidia,1404.4
+2024 Q3,Belize,Nvidia,3.2
+2024 Q3,Benin,AMD,1.3
+2024 Q3,Benin,Nvidia,105.8
+2024 Q3,Bermuda,AMD,1.5
+2024 Q3,Bermuda,Nvidia,44.2
+2024 Q3,Bhutan,AMD,0.5
+2024 Q3,Bhutan,Nvidia,18.4
+2024 Q3,Bolivia,AMD,4.8999999999999995
+2024 Q3,Bolivia,Nvidia,330.7
+2024 Q3,Bonaire,AMD,0.2
+2024 Q3,Bonaire,Nvidia,3.2
+2024 Q3,Bosnia and Herzegovina,AMD,8.2
+2024 Q3,Bosnia and Herzegovina,Nvidia,107.0
+2024 Q3,Botswana,Nvidia,19.8
+2024 Q3,Bouvet Island,Nvidia,3.2
+2024 Q3,Brazil,AMD,424.9
+2024 Q3,Brazil,Google,43.0
+2024 Q3,Brazil,Nvidia,3215.6000000000004
+2024 Q3,British Virgin Islands,AMD,0.4
+2024 Q3,British Virgin Islands,Nvidia,5.3
+2024 Q3,Brunei,AMD,0.1
+2024 Q3,Brunei,Nvidia,54.6
+2024 Q3,Burkina Faso,AMD,0.6
+2024 Q3,Burkina Faso,Nvidia,93.8
+2024 Q3,Cabo Verde,AMD,1.2
+2024 Q3,Cabo Verde,Nvidia,55.099999999999994
+2024 Q3,Cambodia,AMD,1.4
+2024 Q3,Cambodia,Nvidia,305.1
+2024 Q3,Cameroon,AMD,4.8999999999999995
+2024 Q3,Cameroon,Nvidia,53.9
+2024 Q3,Canada,AMD,2399.1
+2024 Q3,Canada,Google,3531.2
+2024 Q3,Canada,Nvidia,21769.300000000003
+2024 Q3,Cayman Islands,AMD,138.1
+2024 Q3,Cayman Islands,Nvidia,1011.1
+2024 Q3,Central African Republic,AMD,2.4
+2024 Q3,Central African Republic,Nvidia,56.5
+2024 Q3,Chad,AMD,0.2
+2024 Q3,Chad,Nvidia,17.5
+2024 Q3,Chile,AMD,489.9
+2024 Q3,Chile,Google,439.0
+2024 Q3,Chile,Nvidia,2651.7999999999997
+2024 Q3,China,Cambricon,578.3
+2024 Q3,China,Huawei,105064.7
+2024 Q3,China,Nvidia,419199.8
+2024 Q3,Colombia,AMD,51.599999999999994
+2024 Q3,Colombia,Nvidia,3510.3999999999996
+2024 Q3,Cook Islands,Nvidia,2.4
+2024 Q3,Costa Rica,AMD,4.9
+2024 Q3,Costa Rica,Nvidia,233.7
+2024 Q3,Cuba,AMD,0.2
+2024 Q3,Cuba,Nvidia,79.8
+2024 Q3,Curaçao,AMD,9.1
+2024 Q3,Curaçao,Nvidia,114.7
+2024 Q3,Democratic Republic of the Congo,AMD,6.2
+2024 Q3,Democratic Republic of the Congo,Nvidia,214.3
+2024 Q3,Djibouti,AMD,9.3
+2024 Q3,Djibouti,Nvidia,88.19999999999999
+2024 Q3,Dominica,Nvidia,42.3
+2024 Q3,Dominican Republic,AMD,13.1
+2024 Q3,Dominican Republic,Nvidia,306.2
+2024 Q3,Ecuador,AMD,0.4
+2024 Q3,Ecuador,Nvidia,896.3
+2024 Q3,Egypt,AMD,5.8
+2024 Q3,Egypt,Nvidia,666.0
+2024 Q3,El Salvador,Nvidia,42.3
+2024 Q3,Equatorial Guinea,AMD,1.9000000000000001
+2024 Q3,Equatorial Guinea,Nvidia,33.199999999999996
+2024 Q3,Eritrea,Nvidia,2.7
+2024 Q3,Eswatini,AMD,1.6
+2024 Q3,Eswatini,Nvidia,35.4
+2024 Q3,Ethiopia,AMD,234.60000000000002
+2024 Q3,Ethiopia,Nvidia,3076.7
+2024 Q3,European Union,AMD,17674.6
+2024 Q3,European Union,Google,52788.1
+2024 Q3,European Union,Nvidia,216688.6
+2024 Q3,Faroe Islands,AMD,9.0
+2024 Q3,Faroe Islands,Nvidia,66.6
+2024 Q3,Fiji,AMD,0.2
+2024 Q3,Fiji,Nvidia,70.6
+2024 Q3,French Guiana,Nvidia,9.0
+2024 Q3,French Polynesia,AMD,0.7
+2024 Q3,French Polynesia,Nvidia,58.2
+2024 Q3,French Southern Territories,Nvidia,4.8
+2024 Q3,Gabon,AMD,1.1
+2024 Q3,Gabon,Nvidia,84.3
+2024 Q3,Gambia,Nvidia,2.4
+2024 Q3,Georgia,AMD,2.0
+2024 Q3,Georgia,Nvidia,205.7
+2024 Q3,Ghana,AMD,89.7
+2024 Q3,Ghana,Nvidia,443.5
+2024 Q3,Gibraltar,AMD,0.9
+2024 Q3,Gibraltar,Nvidia,50.2
+2024 Q3,Greenland,AMD,1.8
+2024 Q3,Greenland,Nvidia,46.199999999999996
+2024 Q3,Grenada,AMD,0.1
+2024 Q3,Grenada,Nvidia,3.1999999999999997
+2024 Q3,Guadeloupe,AMD,0.2
+2024 Q3,Guadeloupe,Nvidia,13.0
+2024 Q3,Guam,AMD,0.4
+2024 Q3,Guam,Nvidia,2.8
+2024 Q3,Guatemala,AMD,7.5
+2024 Q3,Guatemala,Nvidia,349.6
+2024 Q3,Guinea,AMD,3.7
+2024 Q3,Guinea,Nvidia,110.8
+2024 Q3,Guinea-Bissau,AMD,2.3
+2024 Q3,Guinea-Bissau,Nvidia,16.3
+2024 Q3,Guyana,AMD,2.2
+2024 Q3,Guyana,Nvidia,41.699999999999996
+2024 Q3,Haiti,AMD,7.4
+2024 Q3,Haiti,Nvidia,87.7
+2024 Q3,Honduras,AMD,1.9000000000000001
+2024 Q3,Honduras,Nvidia,68.2
+2024 Q3,Iceland,AMD,691.0
+2024 Q3,Iceland,Nvidia,10914.4
+2024 Q3,India,AMD,3034.5
+2024 Q3,India,Google,110.5
+2024 Q3,India,Nvidia,36806.1
+2024 Q3,Indonesia,AMD,1547.1
+2024 Q3,Indonesia,Nvidia,23154.8
+2024 Q3,Iran,Nvidia,7.0
+2024 Q3,Iraq,AMD,34.3
+2024 Q3,Iraq,Nvidia,885.9000000000001
+2024 Q3,Israel,AMD,672.9
+2024 Q3,Israel,Nvidia,13227.6
+2024 Q3,Ivory Coast,AMD,4.9
+2024 Q3,Ivory Coast,Nvidia,328.6
+2024 Q3,Jamaica,AMD,0.5
+2024 Q3,Jamaica,Nvidia,21.7
+2024 Q3,Japan,AMD,10069.3
+2024 Q3,Japan,Google,14774.6
+2024 Q3,Japan,Nvidia,88521.5
+2024 Q3,Jordan,AMD,9.6
+2024 Q3,Jordan,Nvidia,277.4
+2024 Q3,Kazakhstan,AMD,8.299999999999999
+2024 Q3,Kazakhstan,Nvidia,1758.8
+2024 Q3,Kenya,AMD,6.300000000000001
+2024 Q3,Kenya,Nvidia,133.6
+2024 Q3,Kosovo,Nvidia,11.1
+2024 Q3,Kuwait,AMD,7.3
+2024 Q3,Kuwait,Nvidia,166.9
+2024 Q3,Kyrgyzstan,AMD,6.2
+2024 Q3,Kyrgyzstan,Nvidia,378.7
+2024 Q3,Laos,AMD,6.0
+2024 Q3,Laos,Nvidia,89.5
+2024 Q3,Lebanon,AMD,6.6
+2024 Q3,Lebanon,Nvidia,118.0
+2024 Q3,Lesotho,Nvidia,5.7
+2024 Q3,Liberia,AMD,0.7
+2024 Q3,Liberia,Nvidia,24.4
+2024 Q3,Libya,AMD,3.9
+2024 Q3,Libya,Nvidia,239.6
+2024 Q3,Liechtenstein,AMD,2.6999999999999997
+2024 Q3,Liechtenstein,Nvidia,19.6
+2024 Q3,Madagascar,AMD,6.4
+2024 Q3,Madagascar,Nvidia,140.5
+2024 Q3,Malawi,AMD,3.2
+2024 Q3,Malawi,Nvidia,48.099999999999994
+2024 Q3,Malaysia,AMD,9328.3
+2024 Q3,Malaysia,Nvidia,105163.5
+2024 Q3,Maldives,AMD,1.4
+2024 Q3,Maldives,Nvidia,99.5
+2024 Q3,Mali,Nvidia,20.6
+2024 Q3,Marshall Islands,AMD,0.1
+2024 Q3,Marshall Islands,Nvidia,6.3
+2024 Q3,Martinique,Nvidia,6.6000000000000005
+2024 Q3,Mauritania,AMD,0.4
+2024 Q3,Mauritania,Nvidia,115.10000000000001
+2024 Q3,Mauritius,AMD,1.1
+2024 Q3,Mauritius,Nvidia,78.5
+2024 Q3,Mexico,Nvidia,15407.1
+2024 Q3,Micronesia,Nvidia,3.9000000000000004
+2024 Q3,Micronesia and Palau,Nvidia,8.0
+2024 Q3,Moldova,AMD,0.6
+2024 Q3,Moldova,Nvidia,11.0
+2024 Q3,Monaco,Nvidia,7.699999999999999
+2024 Q3,Mongolia,AMD,27.599999999999998
+2024 Q3,Mongolia,Nvidia,401.4
+2024 Q3,Montenegro,AMD,1.4
+2024 Q3,Montenegro,Nvidia,100.3
+2024 Q3,Montserrat,Nvidia,0.4
+2024 Q3,Morocco,AMD,16.9
+2024 Q3,Morocco,Nvidia,514.9
+2024 Q3,Mozambique,AMD,1.7
+2024 Q3,Mozambique,Nvidia,158.20000000000002
+2024 Q3,Myanmar,Nvidia,2.1
+2024 Q3,Namibia,AMD,2.5
+2024 Q3,Namibia,Nvidia,36.900000000000006
+2024 Q3,Nauru,AMD,0.3
+2024 Q3,Nauru,Nvidia,7.2
+2024 Q3,Nepal,AMD,27.799999999999997
+2024 Q3,Nepal,Nvidia,145.2
+2024 Q3,New Caledonia,AMD,3.5
+2024 Q3,New Caledonia,Nvidia,132.9
+2024 Q3,New Zealand,AMD,339.2
+2024 Q3,New Zealand,Nvidia,6333.0
+2024 Q3,Nicaragua,AMD,2.0
+2024 Q3,Nicaragua,Nvidia,18.799999999999997
+2024 Q3,Niger,Nvidia,4.9
+2024 Q3,Nigeria,AMD,5.1000000000000005
+2024 Q3,Nigeria,Nvidia,273.6
+2024 Q3,North Macedonia,AMD,3.8000000000000003
+2024 Q3,North Macedonia,Nvidia,90.80000000000001
+2024 Q3,Norway,AMD,2393.0
+2024 Q3,Norway,Nvidia,21069.7
+2024 Q3,Oman,AMD,82.8
+2024 Q3,Oman,Nvidia,2373.6
+2024 Q3,Pakistan,AMD,6.5
+2024 Q3,Pakistan,Nvidia,51.2
+2024 Q3,Palau,AMD,1.2
+2024 Q3,Palau,Nvidia,9.9
+2024 Q3,Palestine,Nvidia,2.9
+2024 Q3,Panama,AMD,4.9
+2024 Q3,Panama,Nvidia,134.3
+2024 Q3,Papua New Guinea,AMD,2.6
+2024 Q3,Papua New Guinea,Nvidia,133.0
+2024 Q3,Paraguay,AMD,77.0
+2024 Q3,Paraguay,Nvidia,988.1
+2024 Q3,Peru,AMD,10.1
+2024 Q3,Peru,Nvidia,662.5
+2024 Q3,Philippines,AMD,27.299999999999997
+2024 Q3,Philippines,Nvidia,449.6
+2024 Q3,Puerto Rico,AMD,0.4
+2024 Q3,Puerto Rico,Nvidia,15.899999999999999
+2024 Q3,Qatar,AMD,2.1
+2024 Q3,Qatar,Nvidia,3049.3
+2024 Q3,Republic of the Congo,AMD,5.300000000000001
+2024 Q3,Republic of the Congo,Nvidia,300.7
+2024 Q3,Rwanda,AMD,5.8
+2024 Q3,Rwanda,Nvidia,225.39999999999998
+2024 Q3,Réunion,Nvidia,7.0
+2024 Q3,Saint Helena,AMD,4.2
+2024 Q3,Saint Helena,Nvidia,30.8
+2024 Q3,Saint Kitts and Nevis,AMD,0.1
+2024 Q3,Saint Kitts and Nevis,Nvidia,16.7
+2024 Q3,Saint Lucia,Nvidia,149.6
+2024 Q3,Saint Pierre and Miquelon,AMD,0.7
+2024 Q3,Saint Pierre and Miquelon,Nvidia,6.5
+2024 Q3,Saint Vincent and the Grenadines,AMD,1.0
+2024 Q3,Saint Vincent and the Grenadines,Nvidia,12.4
+2024 Q3,Samoa,AMD,0.3
+2024 Q3,Samoa,Nvidia,7.3
+2024 Q3,Saudi Arabia,AMD,21.7
+2024 Q3,Saudi Arabia,Nvidia,882.9000000000001
+2024 Q3,Senegal,Nvidia,19.1
+2024 Q3,Serbia,AMD,0.7999999999999999
+2024 Q3,Serbia,Nvidia,144.0
+2024 Q3,Seychelles,AMD,8.1
+2024 Q3,Seychelles,Nvidia,112.8
+2024 Q3,Sierra Leone,AMD,0.6
+2024 Q3,Sierra Leone,Nvidia,19.8
+2024 Q3,Singapore,AMD,3957.7999999999997
+2024 Q3,Singapore,Google,3806.5
+2024 Q3,Singapore,Nvidia,24209.2
+2024 Q3,Sint Maarten,Nvidia,44.1
+2024 Q3,Solomon Islands,Nvidia,0.9
+2024 Q3,Somalia,Nvidia,57.8
+2024 Q3,South Africa,AMD,822.9000000000001
+2024 Q3,South Africa,Nvidia,9848.1
+2024 Q3,South Korea,AMD,1167.9
+2024 Q3,South Korea,Nvidia,13568.0
+2024 Q3,South Sudan,Nvidia,30.7
+2024 Q3,Sri Lanka,AMD,20.400000000000002
+2024 Q3,Sri Lanka,Nvidia,204.79999999999998
+2024 Q3,Sudan,Nvidia,1.7999999999999998
+2024 Q3,Suriname,AMD,3.0
+2024 Q3,Suriname,Nvidia,44.5
+2024 Q3,Switzerland,AMD,654.1
+2024 Q3,Switzerland,Nvidia,10514.1
+2024 Q3,São Tomé and Príncipe,Nvidia,3.4
+2024 Q3,Tajikistan,AMD,0.5
+2024 Q3,Tajikistan,Nvidia,99.6
+2024 Q3,Tanzania,AMD,21.4
+2024 Q3,Tanzania,Nvidia,197.20000000000002
+2024 Q3,Thailand,Nvidia,6553.1
+2024 Q3,Timor-Leste,AMD,1.5
+2024 Q3,Timor-Leste,Nvidia,38.0
+2024 Q3,Togo,Nvidia,15.200000000000001
+2024 Q3,Tokelau,Nvidia,2.1
+2024 Q3,Tonga,Nvidia,9.0
+2024 Q3,Trinidad and Tobago,AMD,4.8999999999999995
+2024 Q3,Trinidad and Tobago,Nvidia,222.10000000000002
+2024 Q3,Tunisia,AMD,0.7
+2024 Q3,Tunisia,Nvidia,90.1
+2024 Q3,Turkey,AMD,37.3
+2024 Q3,Turkey,Nvidia,1480.8000000000002
+2024 Q3,Turkmenistan,AMD,1.7
+2024 Q3,Turkmenistan,Nvidia,28.1
+2024 Q3,Turks and Caicos Islands,AMD,0.1
+2024 Q3,Turks and Caicos Islands,Nvidia,8.5
+2024 Q3,Tuvalu,AMD,0.4
+2024 Q3,Tuvalu,Nvidia,1.6
+2024 Q3,U.S. Virgin Islands,Nvidia,0.5
+2024 Q3,Uganda,Nvidia,35.2
+2024 Q3,Ukraine,AMD,34.6
+2024 Q3,Ukraine,Nvidia,690.0999999999999
+2024 Q3,United Arab Emirates,AMD,653.5
+2024 Q3,United Arab Emirates,Nvidia,26214.1
+2024 Q3,United Kingdom,AMD,5468.8
+2024 Q3,United Kingdom,Nvidia,51018.1
+2024 Q3,United States,AMD,163134.3
+2024 Q3,United States,Amazon,101511.4
+2024 Q3,United States,Google,455248.80000000005
+2024 Q3,United States,Nvidia,1741147.0
+2024 Q3,Unspecified,AMD,0.2
+2024 Q3,Unspecified,Nvidia,1.3
+2024 Q3,Uruguay,AMD,7.0
+2024 Q3,Uruguay,Nvidia,99.6
+2024 Q3,Uzbekistan,AMD,9.7
+2024 Q3,Uzbekistan,Nvidia,2815.3
+2024 Q3,Vanuatu,AMD,1.3
+2024 Q3,Vanuatu,Nvidia,13.5
+2024 Q3,Vatican City,Nvidia,5.3
+2024 Q3,Venezuela,AMD,16.9
+2024 Q3,Venezuela,Nvidia,264.8
+2024 Q3,Wallis and Futuna,Nvidia,5.8
+2024 Q3,Yemen,Nvidia,2.5
+2024 Q3,Zambia,AMD,6.300000000000001
+2024 Q3,Zambia,Nvidia,141.8
+2024 Q3,Zimbabwe,AMD,10.700000000000001
+2024 Q3,Zimbabwe,Nvidia,160.8
+2024 Q4,Afghanistan,AMD,5.1000000000000005
+2024 Q4,Afghanistan,Nvidia,273.3
+2024 Q4,Albania,Nvidia,31.3
+2024 Q4,Algeria,AMD,210.7
+2024 Q4,Algeria,Nvidia,1240.9
+2024 Q4,Andorra,AMD,5.8
+2024 Q4,Andorra,Nvidia,71.5
+2024 Q4,Angola,AMD,72.0
+2024 Q4,Angola,Nvidia,959.1
+2024 Q4,Antigua and Barbuda,AMD,0.2
+2024 Q4,Antigua and Barbuda,Nvidia,4.6
+2024 Q4,Argentina,AMD,0.8
+2024 Q4,Argentina,Nvidia,3251.1
+2024 Q4,Armenia,AMD,100.80000000000001
+2024 Q4,Armenia,Nvidia,648.7
+2024 Q4,Aruba,AMD,6.9
+2024 Q4,Aruba,Nvidia,137.4
+2024 Q4,Australia,AMD,8111.8
+2024 Q4,Australia,Nvidia,54542.7
+2024 Q4,Azerbaijan,AMD,29.299999999999997
+2024 Q4,Azerbaijan,Nvidia,363.09999999999997
+2024 Q4,Bahamas,AMD,1.6
+2024 Q4,Bahamas,Nvidia,17.2
+2024 Q4,Bahrain,Nvidia,652.8
+2024 Q4,Bangladesh,AMD,21.8
+2024 Q4,Bangladesh,Nvidia,1576.8
+2024 Q4,Barbados,AMD,0.4
+2024 Q4,Barbados,Nvidia,41.9
+2024 Q4,Belarus,Nvidia,1404.4
+2024 Q4,Belize,AMD,4.7
+2024 Q4,Belize,Nvidia,22.7
+2024 Q4,Benin,AMD,1.6
+2024 Q4,Benin,Nvidia,106.9
+2024 Q4,Bermuda,AMD,1.9000000000000001
+2024 Q4,Bermuda,Nvidia,45.7
+2024 Q4,Bhutan,AMD,3.5
+2024 Q4,Bhutan,Nvidia,30.799999999999997
+2024 Q4,Bolivia,AMD,4.8999999999999995
+2024 Q4,Bolivia,Nvidia,330.7
+2024 Q4,Bonaire,AMD,0.2
+2024 Q4,Bonaire,Nvidia,3.2
+2024 Q4,Bosnia and Herzegovina,AMD,17.2
+2024 Q4,Bosnia and Herzegovina,Nvidia,144.2
+2024 Q4,Botswana,Nvidia,19.8
+2024 Q4,Bouvet Island,Nvidia,3.2
+2024 Q4,Brazil,AMD,441.29999999999995
+2024 Q4,Brazil,Google,52.5
+2024 Q4,Brazil,Nvidia,3283.5
+2024 Q4,British Virgin Islands,AMD,0.4
+2024 Q4,British Virgin Islands,Nvidia,5.3
+2024 Q4,Brunei,AMD,0.1
+2024 Q4,Brunei,Nvidia,54.6
+2024 Q4,Burkina Faso,AMD,5.0
+2024 Q4,Burkina Faso,Nvidia,112.0
+2024 Q4,Cabo Verde,AMD,1.2
+2024 Q4,Cabo Verde,Nvidia,55.099999999999994
+2024 Q4,Cambodia,AMD,6.4
+2024 Q4,Cambodia,Nvidia,325.5
+2024 Q4,Cameroon,AMD,7.5
+2024 Q4,Cameroon,Nvidia,64.3
+2024 Q4,Canada,AMD,4099.7
+2024 Q4,Canada,Google,4376.3
+2024 Q4,Canada,Nvidia,28785.6
+2024 Q4,Cayman Islands,AMD,138.1
+2024 Q4,Cayman Islands,Nvidia,1011.1
+2024 Q4,Central African Republic,AMD,2.4
+2024 Q4,Central African Republic,Nvidia,56.5
+2024 Q4,Chad,AMD,1.3
+2024 Q4,Chad,Nvidia,22.0
+2024 Q4,Chile,AMD,1536.1999999999998
+2024 Q4,Chile,Google,1562.3000000000002
+2024 Q4,Chile,Nvidia,6968.5
+2024 Q4,China,Cambricon,2836.7
+2024 Q4,China,Huawei,150092.5
+2024 Q4,China,Nvidia,644853.0
+2024 Q4,Colombia,AMD,51.599999999999994
+2024 Q4,Colombia,Nvidia,3510.3999999999996
+2024 Q4,Cook Islands,Nvidia,2.4
+2024 Q4,Costa Rica,AMD,7.1
+2024 Q4,Costa Rica,Nvidia,242.6
+2024 Q4,Cuba,AMD,0.2
+2024 Q4,Cuba,Nvidia,79.8
+2024 Q4,Curaçao,AMD,10.0
+2024 Q4,Curaçao,Nvidia,118.69999999999999
+2024 Q4,Democratic Republic of the Congo,AMD,17.9
+2024 Q4,Democratic Republic of the Congo,Nvidia,262.3
+2024 Q4,Djibouti,AMD,97.6
+2024 Q4,Djibouti,Nvidia,452.29999999999995
+2024 Q4,Dominica,Nvidia,42.3
+2024 Q4,Dominican Republic,AMD,14.4
+2024 Q4,Dominican Republic,Nvidia,311.9
+2024 Q4,Ecuador,AMD,7.6
+2024 Q4,Ecuador,Nvidia,926.1
+2024 Q4,Egypt,AMD,5.8
+2024 Q4,Egypt,Nvidia,666.0
+2024 Q4,El Salvador,Nvidia,42.3
+2024 Q4,Equatorial Guinea,AMD,8.1
+2024 Q4,Equatorial Guinea,Nvidia,58.6
+2024 Q4,Eritrea,Nvidia,2.7
+2024 Q4,Eswatini,AMD,1.6
+2024 Q4,Eswatini,Nvidia,35.4
+2024 Q4,Ethiopia,AMD,272.9
+2024 Q4,Ethiopia,Nvidia,3234.8
+2024 Q4,European Union,AMD,23649.800000000003
+2024 Q4,European Union,Google,62581.0
+2024 Q4,European Union,Nvidia,241340.2
+2024 Q4,Faroe Islands,AMD,18.0
+2024 Q4,Faroe Islands,Nvidia,103.5
+2024 Q4,Fiji,AMD,2.0
+2024 Q4,Fiji,Nvidia,77.5
+2024 Q4,French Guiana,Nvidia,9.0
+2024 Q4,French Polynesia,AMD,3.4000000000000004
+2024 Q4,French Polynesia,Nvidia,69.3
+2024 Q4,French Southern Territories,Nvidia,4.8
+2024 Q4,Gabon,AMD,2.8000000000000003
+2024 Q4,Gabon,Nvidia,91.8
+2024 Q4,Gambia,Nvidia,2.4
+2024 Q4,Georgia,AMD,11.7
+2024 Q4,Georgia,Nvidia,246.10000000000002
+2024 Q4,Ghana,AMD,89.7
+2024 Q4,Ghana,Nvidia,443.5
+2024 Q4,Gibraltar,AMD,0.9
+2024 Q4,Gibraltar,Nvidia,50.2
+2024 Q4,Greenland,AMD,1.8
+2024 Q4,Greenland,Nvidia,46.199999999999996
+2024 Q4,Grenada,AMD,0.5
+2024 Q4,Grenada,Nvidia,4.9
+2024 Q4,Guadeloupe,AMD,1.0
+2024 Q4,Guadeloupe,Nvidia,16.2
+2024 Q4,Guam,AMD,1.0
+2024 Q4,Guam,Nvidia,5.5
+2024 Q4,Guatemala,AMD,14.799999999999999
+2024 Q4,Guatemala,Nvidia,379.70000000000005
+2024 Q4,Guinea,AMD,5.1000000000000005
+2024 Q4,Guinea,Nvidia,116.5
+2024 Q4,Guinea-Bissau,AMD,2.3
+2024 Q4,Guinea-Bissau,Nvidia,16.3
+2024 Q4,Guyana,AMD,4.0
+2024 Q4,Guyana,Nvidia,49.199999999999996
+2024 Q4,Haiti,AMD,7.4
+2024 Q4,Haiti,Nvidia,87.7
+2024 Q4,Honduras,AMD,2.8
+2024 Q4,Honduras,Nvidia,71.6
+2024 Q4,Iceland,AMD,2881.8999999999996
+2024 Q4,Iceland,Nvidia,19953.8
+2024 Q4,India,AMD,6694.5
+2024 Q4,India,Google,2220.9
+2024 Q4,India,Nvidia,51906.0
+2024 Q4,Indonesia,AMD,1710.1
+2024 Q4,Indonesia,Nvidia,23827.2
+2024 Q4,Iran,AMD,0.30000000000000004
+2024 Q4,Iran,Nvidia,8.2
+2024 Q4,Iraq,AMD,45.0
+2024 Q4,Iraq,Nvidia,929.9
+2024 Q4,Israel,AMD,1412.8000000000002
+2024 Q4,Israel,Nvidia,16279.8
+2024 Q4,Ivory Coast,AMD,4.9
+2024 Q4,Ivory Coast,Nvidia,328.6
+2024 Q4,Jamaica,AMD,0.5
+2024 Q4,Jamaica,Nvidia,21.7
+2024 Q4,Japan,AMD,15226.5
+2024 Q4,Japan,Google,20310.899999999998
+2024 Q4,Japan,Nvidia,109798.0
+2024 Q4,Jordan,AMD,23.8
+2024 Q4,Jordan,Nvidia,336.0
+2024 Q4,Kazakhstan,AMD,16.0
+2024 Q4,Kazakhstan,Nvidia,1790.7
+2024 Q4,Kenya,AMD,6.300000000000001
+2024 Q4,Kenya,Nvidia,133.6
+2024 Q4,Kosovo,AMD,0.8999999999999999
+2024 Q4,Kosovo,Nvidia,15.1
+2024 Q4,Kuwait,AMD,17.7
+2024 Q4,Kuwait,Nvidia,209.6
+2024 Q4,Kyrgyzstan,AMD,16.2
+2024 Q4,Kyrgyzstan,Nvidia,419.8
+2024 Q4,Laos,AMD,6.699999999999999
+2024 Q4,Laos,Nvidia,92.1
+2024 Q4,Lebanon,AMD,6.6
+2024 Q4,Lebanon,Nvidia,118.0
+2024 Q4,Lesotho,Nvidia,5.7
+2024 Q4,Liberia,AMD,1.0
+2024 Q4,Liberia,Nvidia,25.299999999999997
+2024 Q4,Libya,AMD,26.9
+2024 Q4,Libya,Nvidia,334.1
+2024 Q4,Liechtenstein,AMD,5.7
+2024 Q4,Liechtenstein,Nvidia,32.1
+2024 Q4,Madagascar,AMD,6.8
+2024 Q4,Madagascar,Nvidia,141.9
+2024 Q4,Malawi,AMD,8.0
+2024 Q4,Malawi,Nvidia,68.0
+2024 Q4,Malaysia,AMD,15999.3
+2024 Q4,Malaysia,Nvidia,132685.4
+2024 Q4,Maldives,AMD,18.4
+2024 Q4,Maldives,Nvidia,169.39999999999998
+2024 Q4,Mali,Nvidia,20.6
+2024 Q4,Marshall Islands,AMD,2.0
+2024 Q4,Marshall Islands,Nvidia,14.100000000000001
+2024 Q4,Martinique,AMD,0.7
+2024 Q4,Martinique,Nvidia,9.4
+2024 Q4,Mauritania,AMD,0.4
+2024 Q4,Mauritania,Nvidia,115.10000000000001
+2024 Q4,Mauritius,AMD,1.5
+2024 Q4,Mauritius,Nvidia,80.3
+2024 Q4,Melilla,AMD,0.30000000000000004
+2024 Q4,Melilla,Nvidia,1.0
+2024 Q4,Mexico,Nvidia,15407.1
+2024 Q4,Micronesia,Nvidia,3.9000000000000004
+2024 Q4,Micronesia and Palau,Nvidia,8.0
+2024 Q4,Moldova,AMD,0.6
+2024 Q4,Moldova,Nvidia,11.0
+2024 Q4,Monaco,AMD,4.6
+2024 Q4,Monaco,Nvidia,26.5
+2024 Q4,Mongolia,AMD,35.8
+2024 Q4,Mongolia,Nvidia,435.4
+2024 Q4,Montenegro,AMD,3.8
+2024 Q4,Montenegro,Nvidia,110.30000000000001
+2024 Q4,Montserrat,Nvidia,0.4
+2024 Q4,Morocco,AMD,45.5
+2024 Q4,Morocco,Nvidia,633.1
+2024 Q4,Mozambique,AMD,1.7
+2024 Q4,Mozambique,Nvidia,158.20000000000002
+2024 Q4,Myanmar,Nvidia,2.1
+2024 Q4,Namibia,AMD,3.7
+2024 Q4,Namibia,Nvidia,41.800000000000004
+2024 Q4,Nauru,AMD,0.3
+2024 Q4,Nauru,Nvidia,7.2
+2024 Q4,Nepal,AMD,27.799999999999997
+2024 Q4,Nepal,Nvidia,145.2
+2024 Q4,New Caledonia,AMD,3.5
+2024 Q4,New Caledonia,Nvidia,132.9
+2024 Q4,New Zealand,AMD,886.6
+2024 Q4,New Zealand,Nvidia,8591.2
+2024 Q4,Nicaragua,AMD,2.0
+2024 Q4,Nicaragua,Nvidia,18.799999999999997
+2024 Q4,Niger,AMD,6.0
+2024 Q4,Niger,Nvidia,29.700000000000003
+2024 Q4,Nigeria,AMD,34.7
+2024 Q4,Nigeria,Nvidia,395.6
+2024 Q4,North Macedonia,AMD,6.3999999999999995
+2024 Q4,North Macedonia,Nvidia,101.3
+2024 Q4,Norway,AMD,5698.9
+2024 Q4,Norway,Nvidia,34708.5
+2024 Q4,Oman,AMD,181.7
+2024 Q4,Oman,Nvidia,2782.0
+2024 Q4,Pakistan,AMD,6.800000000000001
+2024 Q4,Pakistan,Nvidia,52.3
+2024 Q4,Palau,AMD,2.0
+2024 Q4,Palau,Nvidia,13.1
+2024 Q4,Palestine,Nvidia,2.9
+2024 Q4,Panama,AMD,15.0
+2024 Q4,Panama,Nvidia,176.0
+2024 Q4,Papua New Guinea,AMD,5.2
+2024 Q4,Papua New Guinea,Nvidia,144.0
+2024 Q4,Paraguay,AMD,82.6
+2024 Q4,Paraguay,Nvidia,1011.7
+2024 Q4,Peru,AMD,18.0
+2024 Q4,Peru,Nvidia,695.3
+2024 Q4,Philippines,AMD,98.4
+2024 Q4,Philippines,Nvidia,742.9
+2024 Q4,Puerto Rico,AMD,0.4
+2024 Q4,Puerto Rico,Nvidia,15.899999999999999
+2024 Q4,Qatar,AMD,188.8
+2024 Q4,Qatar,Nvidia,3819.6
+2024 Q4,Republic of the Congo,AMD,7.1
+2024 Q4,Republic of the Congo,Nvidia,308.40000000000003
+2024 Q4,Rwanda,AMD,9.299999999999999
+2024 Q4,Rwanda,Nvidia,239.8
+2024 Q4,Réunion,Nvidia,7.0
+2024 Q4,Saint Helena,AMD,4.2
+2024 Q4,Saint Helena,Nvidia,30.8
+2024 Q4,Saint Kitts and Nevis,AMD,0.6
+2024 Q4,Saint Kitts and Nevis,Nvidia,18.6
+2024 Q4,Saint Lucia,AMD,0.5
+2024 Q4,Saint Lucia,Nvidia,151.79999999999998
+2024 Q4,Saint Pierre and Miquelon,AMD,0.7
+2024 Q4,Saint Pierre and Miquelon,Nvidia,6.5
+2024 Q4,Saint Vincent and the Grenadines,AMD,1.7
+2024 Q4,Saint Vincent and the Grenadines,Nvidia,15.5
+2024 Q4,Samoa,AMD,0.8999999999999999
+2024 Q4,Samoa,Nvidia,9.5
+2024 Q4,Saudi Arabia,AMD,99.7
+2024 Q4,Saudi Arabia,Nvidia,1204.8000000000002
+2024 Q4,Senegal,Nvidia,19.1
+2024 Q4,Serbia,AMD,24.599999999999998
+2024 Q4,Serbia,Nvidia,242.2
+2024 Q4,Seychelles,AMD,12.700000000000001
+2024 Q4,Seychelles,Nvidia,131.9
+2024 Q4,Sierra Leone,AMD,3.6999999999999997
+2024 Q4,Sierra Leone,Nvidia,33.0
+2024 Q4,Singapore,AMD,7151.299999999999
+2024 Q4,Singapore,Google,7234.7
+2024 Q4,Singapore,Nvidia,37384.3
+2024 Q4,Sint Maarten,Nvidia,44.1
+2024 Q4,Solomon Islands,Nvidia,0.9
+2024 Q4,Somalia,AMD,1.0
+2024 Q4,Somalia,Nvidia,61.900000000000006
+2024 Q4,South Africa,AMD,1697.5
+2024 Q4,South Africa,Nvidia,13456.3
+2024 Q4,South Korea,AMD,2518.1
+2024 Q4,South Korea,Nvidia,19138.4
+2024 Q4,South Sudan,Nvidia,30.7
+2024 Q4,Sri Lanka,AMD,31.200000000000003
+2024 Q4,Sri Lanka,Nvidia,249.29999999999998
+2024 Q4,Sudan,Nvidia,1.7999999999999998
+2024 Q4,Suriname,AMD,8.7
+2024 Q4,Suriname,Nvidia,68.1
+2024 Q4,Switzerland,AMD,1038.0
+2024 Q4,Switzerland,Nvidia,12097.7
+2024 Q4,São Tomé and Príncipe,AMD,1.2
+2024 Q4,São Tomé and Príncipe,Nvidia,8.5
+2024 Q4,Tajikistan,AMD,0.5
+2024 Q4,Tajikistan,Nvidia,99.6
+2024 Q4,Tanzania,AMD,26.299999999999997
+2024 Q4,Tanzania,Nvidia,217.5
+2024 Q4,Thailand,AMD,11834.599999999999
+2024 Q4,Thailand,Nvidia,55378.200000000004
+2024 Q4,Timor-Leste,AMD,3.9000000000000004
+2024 Q4,Timor-Leste,Nvidia,48.0
+2024 Q4,Togo,Nvidia,15.200000000000001
+2024 Q4,Tokelau,Nvidia,2.1
+2024 Q4,Tonga,AMD,0.4
+2024 Q4,Tonga,Nvidia,10.6
+2024 Q4,Trinidad and Tobago,AMD,16.3
+2024 Q4,Trinidad and Tobago,Nvidia,269.1
+2024 Q4,Tunisia,AMD,2.3
+2024 Q4,Tunisia,Nvidia,97.0
+2024 Q4,Turkey,AMD,141.2
+2024 Q4,Turkey,Nvidia,1909.4
+2024 Q4,Turkmenistan,AMD,1.7
+2024 Q4,Turkmenistan,Nvidia,28.1
+2024 Q4,Turks and Caicos Islands,AMD,0.1
+2024 Q4,Turks and Caicos Islands,Nvidia,8.5
+2024 Q4,Tuvalu,AMD,0.4
+2024 Q4,Tuvalu,Nvidia,1.6
+2024 Q4,U.S. Virgin Islands,Nvidia,0.5
+2024 Q4,Uganda,Nvidia,35.2
+2024 Q4,Ukraine,AMD,211.3
+2024 Q4,Ukraine,Nvidia,1419.4
+2024 Q4,United Arab Emirates,AMD,3434.1
+2024 Q4,United Arab Emirates,Nvidia,37685.7
+2024 Q4,United Kingdom,AMD,11360.0
+2024 Q4,United Kingdom,Nvidia,75323.0
+2024 Q4,United States,AMD,281131.9
+2024 Q4,United States,Amazon,201435.0
+2024 Q4,United States,Google,648636.5
+2024 Q4,United States,Nvidia,2227961.4
+2024 Q4,Unspecified,AMD,0.2
+2024 Q4,Unspecified,Nvidia,1.3
+2024 Q4,Uruguay,AMD,20.8
+2024 Q4,Uruguay,Nvidia,156.6
+2024 Q4,Uzbekistan,AMD,11.200000000000001
+2024 Q4,Uzbekistan,Nvidia,2821.3
+2024 Q4,Vanuatu,AMD,3.0999999999999996
+2024 Q4,Vanuatu,Nvidia,21.0
+2024 Q4,Vatican City,Nvidia,5.3
+2024 Q4,Venezuela,AMD,31.9
+2024 Q4,Venezuela,Nvidia,326.79999999999995
+2024 Q4,Wallis and Futuna,Nvidia,5.8
+2024 Q4,Yemen,Nvidia,2.5
+2024 Q4,Zambia,AMD,7.5
+2024 Q4,Zambia,Nvidia,146.8
+2024 Q4,Zimbabwe,AMD,17.5
+2024 Q4,Zimbabwe,Nvidia,188.5
+2025 Q1,Afghanistan,AMD,5.1000000000000005
+2025 Q1,Afghanistan,Nvidia,273.3
+2025 Q1,Albania,Nvidia,31.3
+2025 Q1,Algeria,AMD,268.3
+2025 Q1,Algeria,Nvidia,1576.1
+2025 Q1,Andorra,AMD,5.8
+2025 Q1,Andorra,Nvidia,71.5
+2025 Q1,Angola,AMD,249.6
+2025 Q1,Angola,Nvidia,1992.1999999999998
+2025 Q1,Antigua and Barbuda,AMD,0.2
+2025 Q1,Antigua and Barbuda,Nvidia,4.6
+2025 Q1,Argentina,AMD,0.8
+2025 Q1,Argentina,Nvidia,3251.1
+2025 Q1,Armenia,AMD,105.30000000000001
+2025 Q1,Armenia,Nvidia,675.0999999999999
+2025 Q1,Aruba,AMD,6.9
+2025 Q1,Aruba,Nvidia,137.4
+2025 Q1,Australia,AMD,9045.800000000001
+2025 Q1,Australia,Nvidia,59977.100000000006
+2025 Q1,Azerbaijan,AMD,35.9
+2025 Q1,Azerbaijan,Nvidia,401.0
+2025 Q1,Bahamas,AMD,3.3
+2025 Q1,Bahamas,Nvidia,27.1
+2025 Q1,Bahrain,Nvidia,652.8
+2025 Q1,Bangladesh,AMD,21.8
+2025 Q1,Bangladesh,Nvidia,1576.8
+2025 Q1,Barbados,AMD,0.4
+2025 Q1,Barbados,Nvidia,41.9
+2025 Q1,Belarus,Nvidia,1404.4
+2025 Q1,Belize,AMD,10.6
+2025 Q1,Belize,Nvidia,56.8
+2025 Q1,Benin,AMD,14.8
+2025 Q1,Benin,Nvidia,183.89999999999998
+2025 Q1,Bermuda,AMD,2.3
+2025 Q1,Bermuda,Nvidia,48.1
+2025 Q1,Bhutan,AMD,6.7
+2025 Q1,Bhutan,Nvidia,49.2
+2025 Q1,Bolivia,AMD,4.8999999999999995
+2025 Q1,Bolivia,Nvidia,330.7
+2025 Q1,Bonaire,AMD,0.2
+2025 Q1,Bonaire,Nvidia,3.2
+2025 Q1,Bosnia and Herzegovina,AMD,22.0
+2025 Q1,Bosnia and Herzegovina,Nvidia,172.0
+2025 Q1,Botswana,AMD,0.30000000000000004
+2025 Q1,Botswana,Nvidia,21.4
+2025 Q1,Bouvet Island,Nvidia,3.2
+2025 Q1,Brazil,AMD,1516.4
+2025 Q1,Brazil,Google,1626.2
+2025 Q1,Brazil,Nvidia,9538.7
+2025 Q1,British Virgin Islands,AMD,0.4
+2025 Q1,British Virgin Islands,Nvidia,5.3
+2025 Q1,Brunei,AMD,0.1
+2025 Q1,Brunei,Nvidia,54.6
+2025 Q1,Burkina Faso,AMD,7.9
+2025 Q1,Burkina Faso,Nvidia,129.4
+2025 Q1,Cabo Verde,AMD,1.2
+2025 Q1,Cabo Verde,Nvidia,55.099999999999994
+2025 Q1,Cambodia,AMD,14.899999999999999
+2025 Q1,Cambodia,Nvidia,375.0
+2025 Q1,Cameroon,AMD,7.9
+2025 Q1,Cameroon,Nvidia,66.5
+2025 Q1,Canada,AMD,5190.2
+2025 Q1,Canada,Google,4700.0
+2025 Q1,Canada,Nvidia,35130.1
+2025 Q1,Cayman Islands,AMD,138.5
+2025 Q1,Cayman Islands,Nvidia,1013.1
+2025 Q1,Central African Republic,AMD,2.4
+2025 Q1,Central African Republic,Nvidia,56.5
+2025 Q1,Chad,AMD,1.3
+2025 Q1,Chad,Nvidia,22.0
+2025 Q1,Chile,AMD,1600.1
+2025 Q1,Chile,Google,1674.7
+2025 Q1,Chile,Nvidia,7340.2
+2025 Q1,China,Cambricon,8091.0
+2025 Q1,China,Huawei,224098.9
+2025 Q1,China,Nvidia,931206.9
+2025 Q1,Colombia,AMD,51.599999999999994
+2025 Q1,Colombia,Nvidia,3510.3999999999996
+2025 Q1,Cook Islands,AMD,41.3
+2025 Q1,Cook Islands,Nvidia,243.10000000000002
+2025 Q1,Costa Rica,AMD,7.699999999999999
+2025 Q1,Costa Rica,Nvidia,246.2
+2025 Q1,Cuba,AMD,0.2
+2025 Q1,Cuba,Nvidia,79.8
+2025 Q1,Curaçao,AMD,11.1
+2025 Q1,Curaçao,Nvidia,124.69999999999999
+2025 Q1,Democratic Republic of the Congo,AMD,19.5
+2025 Q1,Democratic Republic of the Congo,Nvidia,271.8
+2025 Q1,Djibouti,AMD,190.3
+2025 Q1,Djibouti,Nvidia,992.1
+2025 Q1,Dominica,Nvidia,42.3
+2025 Q1,Dominican Republic,AMD,16.0
+2025 Q1,Dominican Republic,Nvidia,321.20000000000005
+2025 Q1,Ecuador,AMD,7.9
+2025 Q1,Ecuador,Nvidia,927.8
+2025 Q1,Egypt,AMD,5.8
+2025 Q1,Egypt,Nvidia,666.0
+2025 Q1,El Salvador,AMD,2.9000000000000004
+2025 Q1,El Salvador,Nvidia,58.699999999999996
+2025 Q1,Equatorial Guinea,AMD,9.3
+2025 Q1,Equatorial Guinea,Nvidia,65.5
+2025 Q1,Eritrea,Nvidia,2.7
+2025 Q1,Eswatini,AMD,2.0
+2025 Q1,Eswatini,Nvidia,37.6
+2025 Q1,Ethiopia,AMD,285.0
+2025 Q1,Ethiopia,Nvidia,3304.9
+2025 Q1,European Union,AMD,28335.0
+2025 Q1,European Union,Google,72590.6
+2025 Q1,European Union,Nvidia,268599.7
+2025 Q1,Faroe Islands,AMD,40.8
+2025 Q1,Faroe Islands,Nvidia,235.89999999999998
+2025 Q1,Fiji,AMD,2.0
+2025 Q1,Fiji,Nvidia,77.5
+2025 Q1,French Guiana,Nvidia,9.0
+2025 Q1,French Polynesia,AMD,3.4000000000000004
+2025 Q1,French Polynesia,Nvidia,69.3
+2025 Q1,French Southern Territories,Nvidia,4.8
+2025 Q1,Gabon,AMD,2.8000000000000003
+2025 Q1,Gabon,Nvidia,91.8
+2025 Q1,Gambia,Nvidia,2.4
+2025 Q1,Georgia,AMD,11.7
+2025 Q1,Georgia,Nvidia,246.10000000000002
+2025 Q1,Ghana,AMD,89.7
+2025 Q1,Ghana,Nvidia,443.5
+2025 Q1,Gibraltar,AMD,0.9
+2025 Q1,Gibraltar,Nvidia,50.2
+2025 Q1,Greenland,AMD,1.8
+2025 Q1,Greenland,Nvidia,46.199999999999996
+2025 Q1,Grenada,AMD,0.5
+2025 Q1,Grenada,Nvidia,4.9
+2025 Q1,Guadeloupe,AMD,1.0
+2025 Q1,Guadeloupe,Nvidia,16.2
+2025 Q1,Guam,AMD,1.0
+2025 Q1,Guam,Nvidia,5.5
+2025 Q1,Guatemala,AMD,16.3
+2025 Q1,Guatemala,Nvidia,389.0
+2025 Q1,Guinea,AMD,5.4
+2025 Q1,Guinea,Nvidia,118.30000000000001
+2025 Q1,Guinea-Bissau,AMD,2.3
+2025 Q1,Guinea-Bissau,Nvidia,16.3
+2025 Q1,Guyana,AMD,5.3
+2025 Q1,Guyana,Nvidia,56.5
+2025 Q1,Haiti,AMD,7.4
+2025 Q1,Haiti,Nvidia,87.7
+2025 Q1,Honduras,AMD,2.8
+2025 Q1,Honduras,Nvidia,71.6
+2025 Q1,Iceland,AMD,5818.5
+2025 Q1,Iceland,Nvidia,37039.3
+2025 Q1,India,AMD,10954.2
+2025 Q1,India,Google,8456.0
+2025 Q1,India,Nvidia,76689.70000000001
+2025 Q1,Indonesia,AMD,2358.5
+2025 Q1,Indonesia,Nvidia,27600.1
+2025 Q1,Iran,AMD,0.30000000000000004
+2025 Q1,Iran,Nvidia,8.2
+2025 Q1,Iraq,AMD,111.8
+2025 Q1,Iraq,Nvidia,1318.9
+2025 Q1,Israel,AMD,1725.6
+2025 Q1,Israel,Nvidia,18099.4
+2025 Q1,Ivory Coast,AMD,5.3999999999999995
+2025 Q1,Ivory Coast,Nvidia,331.9
+2025 Q1,Jamaica,AMD,0.5
+2025 Q1,Jamaica,Nvidia,21.7
+2025 Q1,Japan,AMD,19954.7
+2025 Q1,Japan,Google,28635.300000000003
+2025 Q1,Japan,Nvidia,137308.2
+2025 Q1,Jordan,AMD,37.8
+2025 Q1,Jordan,Nvidia,417.1
+2025 Q1,Kazakhstan,AMD,18.5
+2025 Q1,Kazakhstan,Nvidia,1804.6999999999998
+2025 Q1,Kenya,AMD,104.9
+2025 Q1,Kenya,Nvidia,707.5999999999999
+2025 Q1,Kosovo,AMD,3.8
+2025 Q1,Kosovo,Nvidia,31.6
+2025 Q1,Kuwait,AMD,18.2
+2025 Q1,Kuwait,Nvidia,212.39999999999998
+2025 Q1,Kyrgyzstan,AMD,17.9
+2025 Q1,Kyrgyzstan,Nvidia,429.8
+2025 Q1,Laos,AMD,8.3
+2025 Q1,Laos,Nvidia,102.10000000000001
+2025 Q1,Lebanon,AMD,6.6
+2025 Q1,Lebanon,Nvidia,118.0
+2025 Q1,Lesotho,AMD,0.30000000000000004
+2025 Q1,Lesotho,Nvidia,7.1000000000000005
+2025 Q1,Liberia,AMD,1.4000000000000001
+2025 Q1,Liberia,Nvidia,27.5
+2025 Q1,Libya,AMD,38.9
+2025 Q1,Libya,Nvidia,403.90000000000003
+2025 Q1,Liechtenstein,AMD,6.2
+2025 Q1,Liechtenstein,Nvidia,35.0
+2025 Q1,Madagascar,AMD,7.5
+2025 Q1,Madagascar,Nvidia,146.0
+2025 Q1,Malawi,AMD,8.3
+2025 Q1,Malawi,Nvidia,69.9
+2025 Q1,Malaysia,AMD,24432.9
+2025 Q1,Malaysia,Nvidia,181754.5
+2025 Q1,Maldives,AMD,23.0
+2025 Q1,Maldives,Nvidia,196.1
+2025 Q1,Mali,Nvidia,20.6
+2025 Q1,Marshall Islands,AMD,2.0
+2025 Q1,Marshall Islands,Nvidia,14.100000000000001
+2025 Q1,Martinique,AMD,1.2
+2025 Q1,Martinique,Nvidia,12.5
+2025 Q1,Mauritania,AMD,1.6
+2025 Q1,Mauritania,Nvidia,121.6
+2025 Q1,Mauritius,AMD,3.4000000000000004
+2025 Q1,Mauritius,Nvidia,91.1
+2025 Q1,Melilla,AMD,0.30000000000000004
+2025 Q1,Melilla,Nvidia,1.0
+2025 Q1,Mexico,Nvidia,15407.1
+2025 Q1,Micronesia,Nvidia,3.9000000000000004
+2025 Q1,Micronesia and Palau,Nvidia,8.0
+2025 Q1,Moldova,AMD,0.6
+2025 Q1,Moldova,Nvidia,11.0
+2025 Q1,Monaco,AMD,4.6
+2025 Q1,Monaco,Nvidia,26.5
+2025 Q1,Mongolia,AMD,38.8
+2025 Q1,Mongolia,Nvidia,452.8
+2025 Q1,Montenegro,AMD,6.6
+2025 Q1,Montenegro,Nvidia,126.0
+2025 Q1,Montserrat,Nvidia,0.4
+2025 Q1,Morocco,AMD,71.4
+2025 Q1,Morocco,Nvidia,783.8
+2025 Q1,Mozambique,AMD,1.7
+2025 Q1,Mozambique,Nvidia,158.20000000000002
+2025 Q1,Myanmar,Nvidia,2.1
+2025 Q1,Namibia,AMD,3.7
+2025 Q1,Namibia,Nvidia,41.800000000000004
+2025 Q1,Nauru,AMD,0.3
+2025 Q1,Nauru,Nvidia,7.2
+2025 Q1,Nepal,AMD,27.799999999999997
+2025 Q1,Nepal,Nvidia,145.2
+2025 Q1,New Caledonia,AMD,3.5
+2025 Q1,New Caledonia,Nvidia,132.9
+2025 Q1,New Zealand,AMD,1196.3000000000002
+2025 Q1,New Zealand,Nvidia,10393.2
+2025 Q1,Nicaragua,AMD,2.0
+2025 Q1,Nicaragua,Nvidia,18.799999999999997
+2025 Q1,Niger,AMD,6.0
+2025 Q1,Niger,Nvidia,29.700000000000003
+2025 Q1,Nigeria,AMD,35.8
+2025 Q1,Nigeria,Nvidia,402.4
+2025 Q1,North Macedonia,AMD,7.3
+2025 Q1,North Macedonia,Nvidia,106.8
+2025 Q1,Norway,AMD,6803.8
+2025 Q1,Norway,Nvidia,41137.0
+2025 Q1,Oman,AMD,322.29999999999995
+2025 Q1,Oman,Nvidia,3600.3
+2025 Q1,Pakistan,AMD,15.4
+2025 Q1,Pakistan,Nvidia,102.6
+2025 Q1,Palau,AMD,2.0
+2025 Q1,Palau,Nvidia,13.1
+2025 Q1,Palestine,Nvidia,2.9
+2025 Q1,Panama,AMD,16.1
+2025 Q1,Panama,Nvidia,182.4
+2025 Q1,Papua New Guinea,AMD,8.9
+2025 Q1,Papua New Guinea,Nvidia,165.4
+2025 Q1,Paraguay,AMD,83.6
+2025 Q1,Paraguay,Nvidia,1017.4
+2025 Q1,Peru,AMD,18.0
+2025 Q1,Peru,Nvidia,695.3
+2025 Q1,Philippines,AMD,139.2
+2025 Q1,Philippines,Nvidia,980.2
+2025 Q1,Puerto Rico,AMD,0.8999999999999999
+2025 Q1,Puerto Rico,Nvidia,19.7
+2025 Q1,Qatar,AMD,315.1
+2025 Q1,Qatar,Nvidia,4554.599999999999
+2025 Q1,Republic of the Congo,AMD,8.0
+2025 Q1,Republic of the Congo,Nvidia,313.2
+2025 Q1,Rwanda,AMD,9.299999999999999
+2025 Q1,Rwanda,Nvidia,239.8
+2025 Q1,Réunion,AMD,1.3
+2025 Q1,Réunion,Nvidia,14.2
+2025 Q1,Saint Helena,AMD,4.2
+2025 Q1,Saint Helena,Nvidia,30.8
+2025 Q1,Saint Kitts and Nevis,AMD,0.8999999999999999
+2025 Q1,Saint Kitts and Nevis,Nvidia,20.4
+2025 Q1,Saint Lucia,AMD,0.5
+2025 Q1,Saint Lucia,Nvidia,151.79999999999998
+2025 Q1,Saint Pierre and Miquelon,AMD,0.7
+2025 Q1,Saint Pierre and Miquelon,Nvidia,6.5
+2025 Q1,Saint Vincent and the Grenadines,AMD,2.4
+2025 Q1,Saint Vincent and the Grenadines,Nvidia,19.5
+2025 Q1,Samoa,AMD,1.9
+2025 Q1,Samoa,Nvidia,15.200000000000001
+2025 Q1,Saudi Arabia,AMD,145.8
+2025 Q1,Saudi Arabia,Nvidia,1473.5
+2025 Q1,Senegal,Nvidia,19.1
+2025 Q1,Serbia,AMD,26.7
+2025 Q1,Serbia,Nvidia,253.9
+2025 Q1,Seychelles,AMD,12.700000000000001
+2025 Q1,Seychelles,Nvidia,131.9
+2025 Q1,Sierra Leone,AMD,4.2
+2025 Q1,Sierra Leone,Nvidia,35.7
+2025 Q1,Singapore,AMD,7151.299999999999
+2025 Q1,Singapore,Google,7234.7
+2025 Q1,Singapore,Nvidia,37384.3
+2025 Q1,Sint Maarten,AMD,1.1
+2025 Q1,Sint Maarten,Nvidia,50.099999999999994
+2025 Q1,Solomon Islands,Nvidia,0.9
+2025 Q1,Somalia,AMD,1.0
+2025 Q1,Somalia,Nvidia,61.900000000000006
+2025 Q1,South Africa,AMD,2245.6
+2025 Q1,South Africa,Nvidia,16645.600000000002
+2025 Q1,South Korea,AMD,3581.3
+2025 Q1,South Korea,Nvidia,25324.3
+2025 Q1,South Sudan,Nvidia,30.7
+2025 Q1,Sri Lanka,AMD,40.8
+2025 Q1,Sri Lanka,Nvidia,305.2
+2025 Q1,Sudan,Nvidia,1.7999999999999998
+2025 Q1,Suriname,AMD,8.7
+2025 Q1,Suriname,Nvidia,68.1
+2025 Q1,Switzerland,AMD,1447.8
+2025 Q1,Switzerland,Nvidia,14482.5
+2025 Q1,São Tomé and Príncipe,AMD,1.2
+2025 Q1,São Tomé and Príncipe,Nvidia,8.5
+2025 Q1,Tajikistan,AMD,0.5
+2025 Q1,Tajikistan,Nvidia,99.6
+2025 Q1,Tanzania,AMD,27.5
+2025 Q1,Tanzania,Nvidia,224.4
+2025 Q1,Thailand,AMD,12231.3
+2025 Q1,Thailand,Nvidia,57686.5
+2025 Q1,Timor-Leste,AMD,9.100000000000001
+2025 Q1,Timor-Leste,Nvidia,78.0
+2025 Q1,Togo,Nvidia,15.200000000000001
+2025 Q1,Tokelau,Nvidia,2.1
+2025 Q1,Tonga,AMD,0.4
+2025 Q1,Tonga,Nvidia,10.6
+2025 Q1,Trinidad and Tobago,AMD,19.8
+2025 Q1,Trinidad and Tobago,Nvidia,289.4
+2025 Q1,Tunisia,AMD,2.3
+2025 Q1,Tunisia,Nvidia,97.0
+2025 Q1,Turkey,AMD,198.6
+2025 Q1,Turkey,Nvidia,2243.4
+2025 Q1,Turkmenistan,AMD,1.7
+2025 Q1,Turkmenistan,Nvidia,28.1
+2025 Q1,Turks and Caicos Islands,AMD,0.1
+2025 Q1,Turks and Caicos Islands,Nvidia,8.5
+2025 Q1,Tuvalu,AMD,0.4
+2025 Q1,Tuvalu,Nvidia,1.6
+2025 Q1,U.S. Virgin Islands,Nvidia,0.5
+2025 Q1,Uganda,Nvidia,35.2
+2025 Q1,Ukraine,AMD,211.3
+2025 Q1,Ukraine,Nvidia,1419.4
+2025 Q1,United Arab Emirates,AMD,4573.1
+2025 Q1,United Arab Emirates,Nvidia,44312.8
+2025 Q1,United Kingdom,AMD,21552.3
+2025 Q1,United Kingdom,Nvidia,134624.0
+2025 Q1,United States,AMD,425898.7
+2025 Q1,United States,Amazon,346088.3
+2025 Q1,United States,Google,957921.3
+2025 Q1,United States,Nvidia,3070247.1
+2025 Q1,Unspecified,AMD,0.2
+2025 Q1,Unspecified,Nvidia,1.3
+2025 Q1,Uruguay,AMD,25.9
+2025 Q1,Uruguay,Nvidia,186.3
+2025 Q1,Uzbekistan,AMD,11.9
+2025 Q1,Uzbekistan,Nvidia,2825.3999999999996
+2025 Q1,Vanuatu,AMD,3.3
+2025 Q1,Vanuatu,Nvidia,22.4
+2025 Q1,Vatican City,Nvidia,5.3
+2025 Q1,Venezuela,AMD,34.9
+2025 Q1,Venezuela,Nvidia,344.5
+2025 Q1,Wallis and Futuna,Nvidia,5.8
+2025 Q1,Yemen,Nvidia,2.5
+2025 Q1,Zambia,AMD,13.3
+2025 Q1,Zambia,Nvidia,180.3
+2025 Q1,Zimbabwe,AMD,37.6
+2025 Q1,Zimbabwe,Nvidia,305.6
+2025 Q2,Afghanistan,AMD,5.1000000000000005
+2025 Q2,Afghanistan,Nvidia,273.3
+2025 Q2,Albania,Nvidia,31.3
+2025 Q2,Algeria,AMD,276.79999999999995
+2025 Q2,Algeria,Nvidia,1664.6999999999998
+2025 Q2,Andorra,AMD,6.800000000000001
+2025 Q2,Andorra,Nvidia,82.0
+2025 Q2,Angola,AMD,255.2
+2025 Q2,Angola,Nvidia,2050.8
+2025 Q2,Antigua and Barbuda,AMD,0.5
+2025 Q2,Antigua and Barbuda,Nvidia,7.199999999999999
+2025 Q2,Argentina,AMD,29.3
+2025 Q2,Argentina,Nvidia,3547.2
+2025 Q2,Armenia,AMD,107.6
+2025 Q2,Armenia,Nvidia,698.8
+2025 Q2,Aruba,AMD,6.9
+2025 Q2,Aruba,Nvidia,137.4
+2025 Q2,Australia,AMD,13556.7
+2025 Q2,Australia,Nvidia,106749.1
+2025 Q2,Azerbaijan,AMD,41.5
+2025 Q2,Azerbaijan,Nvidia,459.0
+2025 Q2,Bahamas,AMD,11.7
+2025 Q2,Bahamas,Nvidia,114.1
+2025 Q2,Bahrain,AMD,2.8
+2025 Q2,Bahrain,Nvidia,682.3
+2025 Q2,Bangladesh,AMD,21.8
+2025 Q2,Bangladesh,Nvidia,1576.8
+2025 Q2,Barbados,AMD,4.4
+2025 Q2,Barbados,Nvidia,84.0
+2025 Q2,Belarus,Nvidia,1404.4
+2025 Q2,Belize,AMD,10.6
+2025 Q2,Belize,Nvidia,56.8
+2025 Q2,Benin,AMD,15.1
+2025 Q2,Benin,Nvidia,187.4
+2025 Q2,Bermuda,AMD,2.3
+2025 Q2,Bermuda,Nvidia,48.1
+2025 Q2,Bhutan,AMD,7.300000000000001
+2025 Q2,Bhutan,Nvidia,55.8
+2025 Q2,Bolivia,AMD,4.8999999999999995
+2025 Q2,Bolivia,Nvidia,330.7
+2025 Q2,Bonaire,AMD,0.2
+2025 Q2,Bonaire,Nvidia,3.2
+2025 Q2,Bosnia and Herzegovina,AMD,23.6
+2025 Q2,Bosnia and Herzegovina,Nvidia,188.7
+2025 Q2,Botswana,AMD,0.30000000000000004
+2025 Q2,Botswana,Nvidia,21.4
+2025 Q2,Bouvet Island,Nvidia,3.2
+2025 Q2,Brazil,AMD,1608.6999999999998
+2025 Q2,Brazil,Google,2008.8
+2025 Q2,Brazil,Nvidia,10495.0
+2025 Q2,British Indian Ocean Territory,AMD,0.2
+2025 Q2,British Indian Ocean Territory,Nvidia,1.8
+2025 Q2,British Virgin Islands,AMD,0.4
+2025 Q2,British Virgin Islands,Nvidia,5.3
+2025 Q2,Brunei,AMD,0.1
+2025 Q2,Brunei,Nvidia,54.6
+2025 Q2,Burkina Faso,AMD,7.9
+2025 Q2,Burkina Faso,Nvidia,129.4
+2025 Q2,Cabo Verde,AMD,1.2
+2025 Q2,Cabo Verde,Nvidia,55.099999999999994
+2025 Q2,Cambodia,AMD,22.2
+2025 Q2,Cambodia,Nvidia,450.5
+2025 Q2,Cameroon,AMD,7.9
+2025 Q2,Cameroon,Nvidia,66.5
+2025 Q2,Canada,AMD,6079.8
+2025 Q2,Canada,Google,4803.3
+2025 Q2,Canada,Nvidia,44354.6
+2025 Q2,Cayman Islands,AMD,138.7
+2025 Q2,Cayman Islands,Nvidia,1015.6999999999999
+2025 Q2,Central African Republic,AMD,2.4
+2025 Q2,Central African Republic,Nvidia,56.5
+2025 Q2,Chad,AMD,1.3
+2025 Q2,Chad,Nvidia,22.0
+2025 Q2,Chile,AMD,1665.3999999999999
+2025 Q2,Chile,Google,1953.3000000000002
+2025 Q2,Chile,Nvidia,8017.3
+2025 Q2,China,Cambricon,13920.0
+2025 Q2,China,Huawei,356062.7
+2025 Q2,China,Nvidia,1201751.2
+2025 Q2,Colombia,AMD,51.599999999999994
+2025 Q2,Colombia,Nvidia,3510.3999999999996
+2025 Q2,Comoros,AMD,0.30000000000000004
+2025 Q2,Comoros,Nvidia,2.7
+2025 Q2,Cook Islands,AMD,41.3
+2025 Q2,Cook Islands,Nvidia,243.10000000000002
+2025 Q2,Costa Rica,AMD,11.0
+2025 Q2,Costa Rica,Nvidia,280.5
+2025 Q2,Cuba,AMD,0.2
+2025 Q2,Cuba,Nvidia,79.8
+2025 Q2,Curaçao,AMD,12.5
+2025 Q2,Curaçao,Nvidia,139.9
+2025 Q2,Democratic Republic of the Congo,AMD,28.3
+2025 Q2,Democratic Republic of the Congo,Nvidia,363.20000000000005
+2025 Q2,Djibouti,AMD,191.7
+2025 Q2,Djibouti,Nvidia,1006.0
+2025 Q2,Dominica,Nvidia,42.3
+2025 Q2,Dominican Republic,AMD,17.7
+2025 Q2,Dominican Republic,Nvidia,338.0
+2025 Q2,Ecuador,AMD,7.9
+2025 Q2,Ecuador,Nvidia,927.8
+2025 Q2,Egypt,AMD,6.1000000000000005
+2025 Q2,Egypt,Nvidia,669.3
+2025 Q2,El Salvador,AMD,2.9000000000000004
+2025 Q2,El Salvador,Nvidia,58.699999999999996
+2025 Q2,Equatorial Guinea,AMD,9.3
+2025 Q2,Equatorial Guinea,Nvidia,65.5
+2025 Q2,Eritrea,Nvidia,2.7
+2025 Q2,Eswatini,AMD,2.1
+2025 Q2,Eswatini,Nvidia,40.2
+2025 Q2,Ethiopia,AMD,286.1
+2025 Q2,Ethiopia,Nvidia,3315.5
+2025 Q2,European Union,AMD,35025.9
+2025 Q2,European Union,Google,103346.0
+2025 Q2,European Union,Nvidia,337974.9
+2025 Q2,Faroe Islands,AMD,45.1
+2025 Q2,Faroe Islands,Nvidia,280.7
+2025 Q2,Fiji,AMD,2.0
+2025 Q2,Fiji,Nvidia,77.5
+2025 Q2,French Guiana,Nvidia,9.0
+2025 Q2,French Polynesia,AMD,4.0
+2025 Q2,French Polynesia,Nvidia,75.1
+2025 Q2,French Southern Territories,Nvidia,4.8
+2025 Q2,Gabon,AMD,2.8000000000000003
+2025 Q2,Gabon,Nvidia,91.8
+2025 Q2,Gambia,Nvidia,2.4
+2025 Q2,Georgia,AMD,11.7
+2025 Q2,Georgia,Nvidia,246.10000000000002
+2025 Q2,Ghana,AMD,89.7
+2025 Q2,Ghana,Nvidia,443.5
+2025 Q2,Gibraltar,AMD,6.4
+2025 Q2,Gibraltar,Nvidia,106.8
+2025 Q2,Greenland,AMD,1.8
+2025 Q2,Greenland,Nvidia,46.199999999999996
+2025 Q2,Grenada,AMD,0.5
+2025 Q2,Grenada,Nvidia,4.9
+2025 Q2,Guadeloupe,AMD,1.7
+2025 Q2,Guadeloupe,Nvidia,22.9
+2025 Q2,Guam,AMD,1.2
+2025 Q2,Guam,Nvidia,7.5
+2025 Q2,Guatemala,AMD,18.7
+2025 Q2,Guatemala,Nvidia,413.5
+2025 Q2,Guinea,AMD,5.4
+2025 Q2,Guinea,Nvidia,118.30000000000001
+2025 Q2,Guinea-Bissau,AMD,4.0
+2025 Q2,Guinea-Bissau,Nvidia,33.7
+2025 Q2,Guyana,AMD,7.0
+2025 Q2,Guyana,Nvidia,74.9
+2025 Q2,Haiti,AMD,7.4
+2025 Q2,Haiti,Nvidia,87.7
+2025 Q2,Honduras,AMD,9.8
+2025 Q2,Honduras,Nvidia,143.9
+2025 Q2,Iceland,AMD,7519.8
+2025 Q2,Iceland,Nvidia,54679.8
+2025 Q2,India,AMD,12730.8
+2025 Q2,India,Google,15828.2
+2025 Q2,India,Nvidia,95110.6
+2025 Q2,Indonesia,AMD,4625.8
+2025 Q2,Indonesia,Nvidia,51108.4
+2025 Q2,Iran,AMD,0.30000000000000004
+2025 Q2,Iran,Nvidia,8.2
+2025 Q2,Iraq,AMD,114.8
+2025 Q2,Iraq,Nvidia,1349.6
+2025 Q2,Israel,AMD,2530.2
+2025 Q2,Israel,Nvidia,26443.5
+2025 Q2,Ivory Coast,AMD,6.300000000000001
+2025 Q2,Ivory Coast,Nvidia,340.6
+2025 Q2,Jamaica,AMD,0.5
+2025 Q2,Jamaica,Nvidia,21.7
+2025 Q2,Japan,AMD,24586.5
+2025 Q2,Japan,Google,48394.0
+2025 Q2,Japan,Nvidia,185334.8
+2025 Q2,Jordan,AMD,45.7
+2025 Q2,Jordan,Nvidia,498.9
+2025 Q2,Kazakhstan,AMD,257.70000000000005
+2025 Q2,Kazakhstan,Nvidia,4285.8
+2025 Q2,Kenya,AMD,119.9
+2025 Q2,Kenya,Nvidia,864.0999999999999
+2025 Q2,Kosovo,AMD,7.1
+2025 Q2,Kosovo,Nvidia,65.6
+2025 Q2,Kuwait,AMD,18.2
+2025 Q2,Kuwait,Nvidia,212.39999999999998
+2025 Q2,Kyrgyzstan,AMD,22.1
+2025 Q2,Kyrgyzstan,Nvidia,474.1
+2025 Q2,Laos,AMD,9.200000000000001
+2025 Q2,Laos,Nvidia,111.0
+2025 Q2,Lebanon,AMD,11.0
+2025 Q2,Lebanon,Nvidia,164.6
+2025 Q2,Lesotho,AMD,0.30000000000000004
+2025 Q2,Lesotho,Nvidia,7.1000000000000005
+2025 Q2,Liberia,AMD,1.4000000000000001
+2025 Q2,Liberia,Nvidia,27.5
+2025 Q2,Libya,AMD,39.5
+2025 Q2,Libya,Nvidia,410.0
+2025 Q2,Liechtenstein,AMD,7.1
+2025 Q2,Liechtenstein,Nvidia,45.1
+2025 Q2,Madagascar,AMD,8.0
+2025 Q2,Madagascar,Nvidia,151.0
+2025 Q2,Malawi,AMD,8.9
+2025 Q2,Malawi,Nvidia,75.6
+2025 Q2,Malaysia,AMD,37831.2
+2025 Q2,Malaysia,Nvidia,320677.70000000007
+2025 Q2,Maldives,AMD,25.1
+2025 Q2,Maldives,Nvidia,218.0
+2025 Q2,Mali,Nvidia,20.6
+2025 Q2,Marshall Islands,AMD,2.0
+2025 Q2,Marshall Islands,Nvidia,14.100000000000001
+2025 Q2,Martinique,AMD,5.3
+2025 Q2,Martinique,Nvidia,55.0
+2025 Q2,Mauritania,AMD,1.7000000000000002
+2025 Q2,Mauritania,Nvidia,123.5
+2025 Q2,Mauritius,AMD,4.300000000000001
+2025 Q2,Mauritius,Nvidia,100.0
+2025 Q2,Melilla,AMD,0.30000000000000004
+2025 Q2,Melilla,Nvidia,1.0
+2025 Q2,Mexico,Nvidia,15407.1
+2025 Q2,Micronesia,Nvidia,3.9000000000000004
+2025 Q2,Micronesia and Palau,Nvidia,8.0
+2025 Q2,Moldova,AMD,0.6
+2025 Q2,Moldova,Nvidia,11.0
+2025 Q2,Monaco,AMD,4.6
+2025 Q2,Monaco,Nvidia,26.5
+2025 Q2,Mongolia,AMD,48.3
+2025 Q2,Mongolia,Nvidia,552.2
+2025 Q2,Montenegro,AMD,9.7
+2025 Q2,Montenegro,Nvidia,158.5
+2025 Q2,Montserrat,Nvidia,0.4
+2025 Q2,Morocco,AMD,84.2
+2025 Q2,Morocco,Nvidia,916.1
+2025 Q2,Mozambique,AMD,1.8
+2025 Q2,Mozambique,Nvidia,160.3
+2025 Q2,Myanmar,Nvidia,2.1
+2025 Q2,Namibia,AMD,3.7
+2025 Q2,Namibia,Nvidia,41.800000000000004
+2025 Q2,Nauru,AMD,0.3
+2025 Q2,Nauru,Nvidia,7.2
+2025 Q2,Nepal,AMD,27.799999999999997
+2025 Q2,Nepal,Nvidia,145.2
+2025 Q2,New Caledonia,AMD,3.5
+2025 Q2,New Caledonia,Nvidia,132.9
+2025 Q2,New Zealand,AMD,1283.7
+2025 Q2,New Zealand,Nvidia,11299.0
+2025 Q2,Nicaragua,AMD,2.0
+2025 Q2,Nicaragua,Nvidia,18.799999999999997
+2025 Q2,Niger,AMD,6.0
+2025 Q2,Niger,Nvidia,29.700000000000003
+2025 Q2,Nigeria,AMD,35.8
+2025 Q2,Nigeria,Nvidia,402.4
+2025 Q2,North Macedonia,AMD,11.9
+2025 Q2,North Macedonia,Nvidia,154.7
+2025 Q2,Norway,AMD,7386.7
+2025 Q2,Norway,Nvidia,47181.0
+2025 Q2,Oman,AMD,412.4
+2025 Q2,Oman,Nvidia,4534.400000000001
+2025 Q2,Pakistan,AMD,17.6
+2025 Q2,Pakistan,Nvidia,125.4
+2025 Q2,Palau,AMD,2.0
+2025 Q2,Palau,Nvidia,13.1
+2025 Q2,Palestine,Nvidia,2.9
+2025 Q2,Panama,AMD,16.1
+2025 Q2,Panama,Nvidia,182.4
+2025 Q2,Papua New Guinea,AMD,8.9
+2025 Q2,Papua New Guinea,Nvidia,165.4
+2025 Q2,Paraguay,AMD,331.6
+2025 Q2,Paraguay,Nvidia,3588.9
+2025 Q2,Peru,AMD,78.7
+2025 Q2,Peru,Nvidia,1324.3
+2025 Q2,Philippines,AMD,153.9
+2025 Q2,Philippines,Nvidia,1133.0
+2025 Q2,Puerto Rico,AMD,0.8999999999999999
+2025 Q2,Puerto Rico,Nvidia,19.7
+2025 Q2,Qatar,AMD,358.8
+2025 Q2,Qatar,Nvidia,5007.299999999999
+2025 Q2,Republic of the Congo,AMD,8.0
+2025 Q2,Republic of the Congo,Nvidia,313.2
+2025 Q2,Rwanda,AMD,13.2
+2025 Q2,Rwanda,Nvidia,280.7
+2025 Q2,Réunion,AMD,1.3
+2025 Q2,Réunion,Nvidia,14.2
+2025 Q2,Saint Helena,AMD,4.2
+2025 Q2,Saint Helena,Nvidia,30.8
+2025 Q2,Saint Kitts and Nevis,AMD,1.2
+2025 Q2,Saint Kitts and Nevis,Nvidia,24.1
+2025 Q2,Saint Lucia,AMD,5.6
+2025 Q2,Saint Lucia,Nvidia,203.6
+2025 Q2,Saint Pierre and Miquelon,AMD,1.7000000000000002
+2025 Q2,Saint Pierre and Miquelon,Nvidia,16.9
+2025 Q2,Saint Vincent and the Grenadines,AMD,2.4
+2025 Q2,Saint Vincent and the Grenadines,Nvidia,19.5
+2025 Q2,Samoa,AMD,1.9
+2025 Q2,Samoa,Nvidia,15.200000000000001
+2025 Q2,Saudi Arabia,AMD,293.70000000000005
+2025 Q2,Saudi Arabia,Nvidia,3006.2
+2025 Q2,Senegal,Nvidia,19.1
+2025 Q2,Serbia,AMD,30.200000000000003
+2025 Q2,Serbia,Nvidia,291.0
+2025 Q2,Seychelles,AMD,13.299999999999999
+2025 Q2,Seychelles,Nvidia,138.1
+2025 Q2,Sierra Leone,AMD,4.2
+2025 Q2,Sierra Leone,Nvidia,35.7
+2025 Q2,Singapore,AMD,7151.299999999999
+2025 Q2,Singapore,Google,7234.7
+2025 Q2,Singapore,Nvidia,37384.3
+2025 Q2,Sint Maarten,AMD,1.8
+2025 Q2,Sint Maarten,Nvidia,58.0
+2025 Q2,Solomon Islands,Nvidia,0.9
+2025 Q2,Somalia,AMD,1.0
+2025 Q2,Somalia,Nvidia,61.900000000000006
+2025 Q2,South Africa,AMD,2806.9
+2025 Q2,South Africa,Nvidia,22464.8
+2025 Q2,South Korea,AMD,4249.8
+2025 Q2,South Korea,Nvidia,32255.9
+2025 Q2,South Sudan,Nvidia,30.7
+2025 Q2,Sri Lanka,AMD,44.8
+2025 Q2,Sri Lanka,Nvidia,345.90000000000003
+2025 Q2,Sudan,Nvidia,1.7999999999999998
+2025 Q2,Suriname,AMD,8.8
+2025 Q2,Suriname,Nvidia,69.9
+2025 Q2,Switzerland,AMD,1716.8999999999999
+2025 Q2,Switzerland,Nvidia,17272.4
+2025 Q2,São Tomé and Príncipe,AMD,1.2
+2025 Q2,São Tomé and Príncipe,Nvidia,8.5
+2025 Q2,Tajikistan,AMD,0.5
+2025 Q2,Tajikistan,Nvidia,99.6
+2025 Q2,Tanzania,AMD,28.3
+2025 Q2,Tanzania,Nvidia,232.60000000000002
+2025 Q2,Thailand,AMD,13112.1
+2025 Q2,Thailand,Nvidia,66819.3
+2025 Q2,Timor-Leste,AMD,9.399999999999999
+2025 Q2,Timor-Leste,Nvidia,80.9
+2025 Q2,Togo,Nvidia,15.200000000000001
+2025 Q2,Tokelau,Nvidia,2.1
+2025 Q2,Tonga,AMD,0.4
+2025 Q2,Tonga,Nvidia,10.6
+2025 Q2,Trinidad and Tobago,AMD,20.3
+2025 Q2,Trinidad and Tobago,Nvidia,294.7
+2025 Q2,Tunisia,AMD,5.0
+2025 Q2,Tunisia,Nvidia,123.9
+2025 Q2,Turkey,AMD,285.3
+2025 Q2,Turkey,Nvidia,3142.7
+2025 Q2,Turkmenistan,AMD,1.7
+2025 Q2,Turkmenistan,Nvidia,28.1
+2025 Q2,Turks and Caicos Islands,AMD,0.1
+2025 Q2,Turks and Caicos Islands,Nvidia,8.5
+2025 Q2,Tuvalu,AMD,0.4
+2025 Q2,Tuvalu,Nvidia,1.6
+2025 Q2,U.S. Virgin Islands,Nvidia,0.5
+2025 Q2,Uganda,Nvidia,35.2
+2025 Q2,Ukraine,AMD,223.29999999999998
+2025 Q2,Ukraine,Nvidia,1543.3000000000002
+2025 Q2,United Arab Emirates,AMD,5125.3
+2025 Q2,United Arab Emirates,Nvidia,50038.799999999996
+2025 Q2,United Kingdom,AMD,24845.0
+2025 Q2,United Kingdom,Nvidia,168765.3
+2025 Q2,United States,AMD,522744.9
+2025 Q2,United States,Amazon,491588.3
+2025 Q2,United States,Google,1403089.0
+2025 Q2,United States,Nvidia,4074416.4000000004
+2025 Q2,Unspecified,AMD,3.8
+2025 Q2,Unspecified,Nvidia,38.4
+2025 Q2,Uruguay,AMD,67.7
+2025 Q2,Uruguay,Nvidia,619.2
+2025 Q2,Uzbekistan,AMD,20.5
+2025 Q2,Uzbekistan,Nvidia,2914.7
+2025 Q2,Vanuatu,AMD,3.3
+2025 Q2,Vanuatu,Nvidia,22.4
+2025 Q2,Vatican City,Nvidia,5.3
+2025 Q2,Venezuela,AMD,38.3
+2025 Q2,Venezuela,Nvidia,378.6
+2025 Q2,Wallis and Futuna,Nvidia,5.8
+2025 Q2,Yemen,Nvidia,2.5
+2025 Q2,Zambia,AMD,15.3
+2025 Q2,Zambia,Nvidia,201.60000000000002
+2025 Q2,Zimbabwe,AMD,37.6
+2025 Q2,Zimbabwe,Nvidia,305.6
+2025 Q3,Afghanistan,AMD,5.1000000000000005
+2025 Q3,Afghanistan,Nvidia,273.3
+2025 Q3,Albania,AMD,0.4
+2025 Q3,Albania,Nvidia,37.5
+2025 Q3,Algeria,AMD,278.6
+2025 Q3,Algeria,Nvidia,1689.8
+2025 Q3,Andorra,AMD,6.9
+2025 Q3,Andorra,Nvidia,84.1
+2025 Q3,Angola,AMD,259.5
+2025 Q3,Angola,Nvidia,2111.0
+2025 Q3,Antigua and Barbuda,AMD,0.5
+2025 Q3,Antigua and Barbuda,Nvidia,7.199999999999999
+2025 Q3,Argentina,AMD,29.3
+2025 Q3,Argentina,Nvidia,3547.2
+2025 Q3,Armenia,AMD,112.5
+2025 Q3,Armenia,Nvidia,768.7
+2025 Q3,Aruba,AMD,6.9
+2025 Q3,Aruba,Nvidia,137.4
+2025 Q3,Australia,AMD,17898.9
+2025 Q3,Australia,Nvidia,167549.1
+2025 Q3,Azerbaijan,AMD,48.099999999999994
+2025 Q3,Azerbaijan,Nvidia,552.3
+2025 Q3,Bahamas,AMD,17.3
+2025 Q3,Bahamas,Nvidia,192.79999999999998
+2025 Q3,Bahrain,AMD,23.6
+2025 Q3,Bahrain,Nvidia,971.9000000000001
+2025 Q3,Bangladesh,AMD,21.8
+2025 Q3,Bangladesh,Nvidia,1576.8
+2025 Q3,Barbados,AMD,4.4
+2025 Q3,Barbados,Nvidia,84.0
+2025 Q3,Belarus,Nvidia,1404.4
+2025 Q3,Belize,AMD,10.8
+2025 Q3,Belize,Nvidia,59.0
+2025 Q3,Benin,AMD,15.600000000000001
+2025 Q3,Benin,Nvidia,194.29999999999998
+2025 Q3,Bermuda,AMD,2.3
+2025 Q3,Bermuda,Nvidia,48.1
+2025 Q3,Bhutan,AMD,8.1
+2025 Q3,Bhutan,Nvidia,66.9
+2025 Q3,Bolivia,AMD,4.8999999999999995
+2025 Q3,Bolivia,Nvidia,330.7
+2025 Q3,Bonaire,AMD,0.5
+2025 Q3,Bonaire,Nvidia,7.3
+2025 Q3,Bosnia and Herzegovina,AMD,24.1
+2025 Q3,Bosnia and Herzegovina,Nvidia,194.70000000000002
+2025 Q3,Botswana,AMD,0.30000000000000004
+2025 Q3,Botswana,Nvidia,21.4
+2025 Q3,Bouvet Island,Nvidia,3.2
+2025 Q3,Brazil,AMD,1879.4
+2025 Q3,Brazil,Google,3453.8
+2025 Q3,Brazil,Nvidia,14285.7
+2025 Q3,British Indian Ocean Territory,AMD,0.2
+2025 Q3,British Indian Ocean Territory,Nvidia,1.8
+2025 Q3,British Virgin Islands,AMD,7.6
+2025 Q3,British Virgin Islands,Nvidia,106.60000000000001
+2025 Q3,Brunei,AMD,0.1
+2025 Q3,Brunei,Nvidia,54.6
+2025 Q3,Burkina Faso,AMD,9.3
+2025 Q3,Burkina Faso,Nvidia,148.29999999999998
+2025 Q3,Cabo Verde,AMD,1.2
+2025 Q3,Cabo Verde,Nvidia,55.099999999999994
+2025 Q3,Cambodia,AMD,29.200000000000003
+2025 Q3,Cambodia,Nvidia,549.5999999999999
+2025 Q3,Cameroon,AMD,7.9
+2025 Q3,Cameroon,Nvidia,66.5
+2025 Q3,Canada,AMD,6586.0
+2025 Q3,Canada,Google,4803.3
+2025 Q3,Canada,Nvidia,51442.4
+2025 Q3,Cayman Islands,AMD,138.8
+2025 Q3,Cayman Islands,Nvidia,1018.0
+2025 Q3,Central African Republic,AMD,2.4
+2025 Q3,Central African Republic,Nvidia,56.5
+2025 Q3,Chad,AMD,1.3
+2025 Q3,Chad,Nvidia,22.0
+2025 Q3,Chile,AMD,1666.0
+2025 Q3,Chile,Google,1956.2
+2025 Q3,Chile,Nvidia,8025.0
+2025 Q3,China,Cambricon,21607.0
+2025 Q3,China,Huawei,488026.4
+2025 Q3,China,Nvidia,1316756.6
+2025 Q3,Colombia,AMD,51.599999999999994
+2025 Q3,Colombia,Nvidia,3510.3999999999996
+2025 Q3,Comoros,AMD,0.30000000000000004
+2025 Q3,Comoros,Nvidia,2.7
+2025 Q3,Cook Islands,AMD,43.8
+2025 Q3,Cook Islands,Nvidia,278.1
+2025 Q3,Costa Rica,AMD,11.399999999999999
+2025 Q3,Costa Rica,Nvidia,285.4
+2025 Q3,Cuba,AMD,0.2
+2025 Q3,Cuba,Nvidia,79.8
+2025 Q3,Curaçao,AMD,15.8
+2025 Q3,Curaçao,Nvidia,184.5
+2025 Q3,Democratic Republic of the Congo,AMD,28.3
+2025 Q3,Democratic Republic of the Congo,Nvidia,363.20000000000005
+2025 Q3,Djibouti,AMD,191.7
+2025 Q3,Djibouti,Nvidia,1006.0
+2025 Q3,Dominica,Nvidia,42.3
+2025 Q3,Dominican Republic,AMD,19.7
+2025 Q3,Dominican Republic,Nvidia,367.4
+2025 Q3,Ecuador,AMD,8.1
+2025 Q3,Ecuador,Nvidia,931.3
+2025 Q3,Egypt,AMD,6.6000000000000005
+2025 Q3,Egypt,Nvidia,676.1
+2025 Q3,El Salvador,AMD,2.9000000000000004
+2025 Q3,El Salvador,Nvidia,58.699999999999996
+2025 Q3,Equatorial Guinea,AMD,9.5
+2025 Q3,Equatorial Guinea,Nvidia,67.7
+2025 Q3,Eritrea,Nvidia,2.7
+2025 Q3,Eswatini,AMD,2.8
+2025 Q3,Eswatini,Nvidia,48.9
+2025 Q3,Ethiopia,AMD,286.4
+2025 Q3,Ethiopia,Nvidia,3320.6
+2025 Q3,European Union,AMD,42290.2
+2025 Q3,European Union,Google,142732.0
+2025 Q3,European Union,Nvidia,439691.5
+2025 Q3,Faroe Islands,AMD,47.2
+2025 Q3,Faroe Islands,Nvidia,309.6
+2025 Q3,Fiji,AMD,2.0
+2025 Q3,Fiji,Nvidia,77.5
+2025 Q3,French Guiana,Nvidia,9.0
+2025 Q3,French Polynesia,AMD,4.9
+2025 Q3,French Polynesia,Nvidia,89.4
+2025 Q3,French Southern Territories,Nvidia,4.8
+2025 Q3,Gabon,AMD,3.2
+2025 Q3,Gabon,Nvidia,96.6
+2025 Q3,Gambia,Nvidia,2.4
+2025 Q3,Georgia,AMD,11.7
+2025 Q3,Georgia,Nvidia,246.10000000000002
+2025 Q3,Ghana,AMD,89.7
+2025 Q3,Ghana,Nvidia,443.5
+2025 Q3,Gibraltar,AMD,6.4
+2025 Q3,Gibraltar,Nvidia,106.8
+2025 Q3,Greenland,AMD,1.8
+2025 Q3,Greenland,Nvidia,46.199999999999996
+2025 Q3,Grenada,AMD,0.5
+2025 Q3,Grenada,Nvidia,4.9
+2025 Q3,Guadeloupe,AMD,1.7
+2025 Q3,Guadeloupe,Nvidia,22.9
+2025 Q3,Guam,AMD,1.2
+2025 Q3,Guam,Nvidia,7.5
+2025 Q3,Guatemala,AMD,19.1
+2025 Q3,Guatemala,Nvidia,419.9
+2025 Q3,Guinea,AMD,5.4
+2025 Q3,Guinea,Nvidia,118.30000000000001
+2025 Q3,Guinea-Bissau,AMD,4.0
+2025 Q3,Guinea-Bissau,Nvidia,33.7
+2025 Q3,Guyana,AMD,7.0
+2025 Q3,Guyana,Nvidia,74.9
+2025 Q3,Haiti,AMD,9.0
+2025 Q3,Haiti,Nvidia,109.2
+2025 Q3,Honduras,AMD,10.1
+2025 Q3,Honduras,Nvidia,148.9
+2025 Q3,Iceland,AMD,8071.6
+2025 Q3,Iceland,Nvidia,62405.3
+2025 Q3,India,AMD,14060.0
+2025 Q3,India,Google,22923.0
+2025 Q3,India,Nvidia,113722.5
+2025 Q3,Indonesia,AMD,6204.9
+2025 Q3,Indonesia,Nvidia,73220.3
+2025 Q3,Iran,AMD,0.30000000000000004
+2025 Q3,Iran,Nvidia,8.2
+2025 Q3,Iraq,AMD,122.19999999999999
+2025 Q3,Iraq,Nvidia,1453.1
+2025 Q3,Israel,AMD,2690.9
+2025 Q3,Israel,Nvidia,28691.6
+2025 Q3,Ivory Coast,AMD,11.2
+2025 Q3,Ivory Coast,Nvidia,409.79999999999995
+2025 Q3,Jamaica,AMD,0.5
+2025 Q3,Jamaica,Nvidia,21.7
+2025 Q3,Japan,AMD,27610.9
+2025 Q3,Japan,Google,64536.799999999996
+2025 Q3,Japan,Nvidia,227682.5
+2025 Q3,Jordan,AMD,50.300000000000004
+2025 Q3,Jordan,Nvidia,563.9
+2025 Q3,Kazakhstan,AMD,267.1
+2025 Q3,Kazakhstan,Nvidia,4417.2
+2025 Q3,Kenya,AMD,124.30000000000001
+2025 Q3,Kenya,Nvidia,924.8
+2025 Q3,Kosovo,AMD,7.5
+2025 Q3,Kosovo,Nvidia,71.0
+2025 Q3,Kuwait,AMD,18.4
+2025 Q3,Kuwait,Nvidia,214.60000000000002
+2025 Q3,Kyrgyzstan,AMD,23.8
+2025 Q3,Kyrgyzstan,Nvidia,497.3
+2025 Q3,Laos,AMD,10.5
+2025 Q3,Laos,Nvidia,127.9
+2025 Q3,Lebanon,AMD,14.0
+2025 Q3,Lebanon,Nvidia,205.5
+2025 Q3,Lesotho,AMD,0.30000000000000004
+2025 Q3,Lesotho,Nvidia,7.1000000000000005
+2025 Q3,Liberia,AMD,1.6
+2025 Q3,Liberia,Nvidia,30.0
+2025 Q3,Libya,AMD,40.5
+2025 Q3,Libya,Nvidia,424.5
+2025 Q3,Liechtenstein,AMD,7.1
+2025 Q3,Liechtenstein,Nvidia,45.1
+2025 Q3,Madagascar,AMD,10.8
+2025 Q3,Madagascar,Nvidia,190.8
+2025 Q3,Malawi,AMD,9.2
+2025 Q3,Malawi,Nvidia,79.8
+2025 Q3,Malaysia,AMD,42423.9
+2025 Q3,Malaysia,Nvidia,384984.4
+2025 Q3,Maldives,AMD,26.0
+2025 Q3,Maldives,Nvidia,230.0
+2025 Q3,Mali,Nvidia,20.6
+2025 Q3,Marshall Islands,AMD,2.0
+2025 Q3,Marshall Islands,Nvidia,14.100000000000001
+2025 Q3,Martinique,AMD,5.699999999999999
+2025 Q3,Martinique,Nvidia,60.5
+2025 Q3,Mauritania,AMD,1.7000000000000002
+2025 Q3,Mauritania,Nvidia,123.5
+2025 Q3,Mauritius,AMD,5.3
+2025 Q3,Mauritius,Nvidia,115.7
+2025 Q3,Melilla,AMD,0.5
+2025 Q3,Melilla,Nvidia,4.6
+2025 Q3,Mexico,Nvidia,15407.1
+2025 Q3,Micronesia,Nvidia,3.9000000000000004
+2025 Q3,Micronesia and Palau,Nvidia,8.0
+2025 Q3,Moldova,AMD,6.5
+2025 Q3,Moldova,Nvidia,94.4
+2025 Q3,Monaco,AMD,4.6
+2025 Q3,Monaco,Nvidia,26.5
+2025 Q3,Mongolia,AMD,56.400000000000006
+2025 Q3,Mongolia,Nvidia,666.2
+2025 Q3,Montenegro,AMD,9.9
+2025 Q3,Montenegro,Nvidia,160.6
+2025 Q3,Montserrat,Nvidia,0.4
+2025 Q3,Morocco,AMD,110.6
+2025 Q3,Morocco,Nvidia,1286.5
+2025 Q3,Mozambique,AMD,1.8
+2025 Q3,Mozambique,Nvidia,160.3
+2025 Q3,Myanmar,AMD,0.2
+2025 Q3,Myanmar,Nvidia,5.1
+2025 Q3,Namibia,AMD,4.2
+2025 Q3,Namibia,Nvidia,48.0
+2025 Q3,Nauru,AMD,0.3
+2025 Q3,Nauru,Nvidia,7.2
+2025 Q3,Nepal,AMD,27.799999999999997
+2025 Q3,Nepal,Nvidia,145.2
+2025 Q3,New Caledonia,AMD,3.5999999999999996
+2025 Q3,New Caledonia,Nvidia,135.3
+2025 Q3,New Zealand,AMD,1382.8
+2025 Q3,New Zealand,Nvidia,12686.2
+2025 Q3,Nicaragua,AMD,2.0
+2025 Q3,Nicaragua,Nvidia,18.799999999999997
+2025 Q3,Niger,AMD,6.0
+2025 Q3,Niger,Nvidia,29.700000000000003
+2025 Q3,Nigeria,AMD,36.7
+2025 Q3,Nigeria,Nvidia,414.3
+2025 Q3,North Macedonia,AMD,19.6
+2025 Q3,North Macedonia,Nvidia,263.0
+2025 Q3,Norway,AMD,7888.200000000001
+2025 Q3,Norway,Nvidia,54202.9
+2025 Q3,Oman,AMD,448.4
+2025 Q3,Oman,Nvidia,5038.5
+2025 Q3,Pakistan,AMD,19.2
+2025 Q3,Pakistan,Nvidia,147.0
+2025 Q3,Palau,AMD,2.0
+2025 Q3,Palau,Nvidia,13.1
+2025 Q3,Palestine,AMD,5.0
+2025 Q3,Palestine,Nvidia,73.0
+2025 Q3,Panama,AMD,17.2
+2025 Q3,Panama,Nvidia,197.3
+2025 Q3,Papua New Guinea,AMD,8.9
+2025 Q3,Papua New Guinea,Nvidia,165.4
+2025 Q3,Paraguay,AMD,369.8
+2025 Q3,Paraguay,Nvidia,4123.6
+2025 Q3,Peru,AMD,80.3
+2025 Q3,Peru,Nvidia,1345.6
+2025 Q3,Philippines,AMD,166.0
+2025 Q3,Philippines,Nvidia,1302.1999999999998
+2025 Q3,Puerto Rico,AMD,0.8999999999999999
+2025 Q3,Puerto Rico,Nvidia,19.7
+2025 Q3,Qatar,AMD,364.0
+2025 Q3,Qatar,Nvidia,5080.2
+2025 Q3,Republic of the Congo,AMD,8.0
+2025 Q3,Republic of the Congo,Nvidia,313.2
+2025 Q3,Rwanda,AMD,13.2
+2025 Q3,Rwanda,Nvidia,280.7
+2025 Q3,Réunion,AMD,1.3
+2025 Q3,Réunion,Nvidia,14.2
+2025 Q3,Saint Helena,AMD,4.2
+2025 Q3,Saint Helena,Nvidia,30.8
+2025 Q3,Saint Kitts and Nevis,AMD,1.5
+2025 Q3,Saint Kitts and Nevis,Nvidia,27.1
+2025 Q3,Saint Lucia,AMD,5.6
+2025 Q3,Saint Lucia,Nvidia,203.6
+2025 Q3,Saint Pierre and Miquelon,AMD,1.8
+2025 Q3,Saint Pierre and Miquelon,Nvidia,19.1
+2025 Q3,Saint Vincent and the Grenadines,AMD,2.4
+2025 Q3,Saint Vincent and the Grenadines,Nvidia,19.5
+2025 Q3,Samoa,AMD,1.9
+2025 Q3,Samoa,Nvidia,15.200000000000001
+2025 Q3,Saudi Arabia,AMD,469.1
+2025 Q3,Saudi Arabia,Nvidia,5462.3
+2025 Q3,Senegal,AMD,0.6
+2025 Q3,Senegal,Nvidia,26.8
+2025 Q3,Serbia,AMD,34.5
+2025 Q3,Serbia,Nvidia,350.9
+2025 Q3,Seychelles,AMD,30.4
+2025 Q3,Seychelles,Nvidia,376.7
+2025 Q3,Sierra Leone,AMD,4.2
+2025 Q3,Sierra Leone,Nvidia,35.7
+2025 Q3,Singapore,AMD,7151.299999999999
+2025 Q3,Singapore,Google,7234.7
+2025 Q3,Singapore,Nvidia,37384.3
+2025 Q3,Sint Maarten,AMD,2.0999999999999996
+2025 Q3,Sint Maarten,Nvidia,62.2
+2025 Q3,Solomon Islands,Nvidia,0.9
+2025 Q3,Somalia,AMD,1.8
+2025 Q3,Somalia,Nvidia,72.1
+2025 Q3,South Africa,AMD,3117.6000000000004
+2025 Q3,South Africa,Nvidia,26814.8
+2025 Q3,South Korea,AMD,4939.4
+2025 Q3,South Korea,Nvidia,41911.3
+2025 Q3,South Sudan,Nvidia,30.7
+2025 Q3,Sri Lanka,AMD,47.5
+2025 Q3,Sri Lanka,Nvidia,383.5
+2025 Q3,Sudan,Nvidia,1.7999999999999998
+2025 Q3,Suriname,AMD,9.6
+2025 Q3,Suriname,Nvidia,80.3
+2025 Q3,Switzerland,AMD,1861.4
+2025 Q3,Switzerland,Nvidia,19295.8
+2025 Q3,São Tomé and Príncipe,AMD,1.2
+2025 Q3,São Tomé and Príncipe,Nvidia,8.5
+2025 Q3,Tajikistan,AMD,0.5
+2025 Q3,Tajikistan,Nvidia,99.6
+2025 Q3,Tanzania,AMD,31.299999999999997
+2025 Q3,Tanzania,Nvidia,275.0
+2025 Q3,Thailand,AMD,13112.1
+2025 Q3,Thailand,Nvidia,66819.3
+2025 Q3,Timor-Leste,AMD,10.3
+2025 Q3,Timor-Leste,Nvidia,92.6
+2025 Q3,Togo,AMD,0.30000000000000004
+2025 Q3,Togo,Nvidia,19.7
+2025 Q3,Tokelau,Nvidia,2.1
+2025 Q3,Tonga,AMD,0.4
+2025 Q3,Tonga,Nvidia,10.6
+2025 Q3,Trinidad and Tobago,AMD,22.8
+2025 Q3,Trinidad and Tobago,Nvidia,329.4
+2025 Q3,Tunisia,AMD,5.5
+2025 Q3,Tunisia,Nvidia,130.5
+2025 Q3,Turkey,AMD,375.20000000000005
+2025 Q3,Turkey,Nvidia,4400.7
+2025 Q3,Turkmenistan,AMD,1.7
+2025 Q3,Turkmenistan,Nvidia,28.1
+2025 Q3,Turks and Caicos Islands,AMD,0.1
+2025 Q3,Turks and Caicos Islands,Nvidia,8.5
+2025 Q3,Tuvalu,AMD,0.4
+2025 Q3,Tuvalu,Nvidia,1.6
+2025 Q3,U.S. Virgin Islands,AMD,0.2
+2025 Q3,U.S. Virgin Islands,Nvidia,2.5
+2025 Q3,Uganda,AMD,1.2
+2025 Q3,Uganda,Nvidia,52.1
+2025 Q3,Ukraine,AMD,228.0
+2025 Q3,Ukraine,Nvidia,1610.1999999999998
+2025 Q3,United Arab Emirates,AMD,5528.5
+2025 Q3,United Arab Emirates,Nvidia,55683.1
+2025 Q3,United Kingdom,AMD,28433.600000000002
+2025 Q3,United Kingdom,Nvidia,219012.7
+2025 Q3,United States,AMD,630240.4
+2025 Q3,United States,Amazon,661156.0
+2025 Q3,United States,Google,2025769.9000000001
+2025 Q3,United States,Nvidia,5579591.6
+2025 Q3,Unspecified,AMD,3.8
+2025 Q3,Unspecified,Nvidia,38.4
+2025 Q3,Uruguay,AMD,68.6
+2025 Q3,Uruguay,Nvidia,632.4
+2025 Q3,Uzbekistan,AMD,25.5
+2025 Q3,Uzbekistan,Nvidia,2985.8
+2025 Q3,Vanuatu,AMD,3.3
+2025 Q3,Vanuatu,Nvidia,22.4
+2025 Q3,Vatican City,Nvidia,5.3
+2025 Q3,Venezuela,AMD,40.1
+2025 Q3,Venezuela,Nvidia,403.9
+2025 Q3,Wallis and Futuna,Nvidia,5.8
+2025 Q3,Yemen,AMD,0.2
+2025 Q3,Yemen,Nvidia,5.0
+2025 Q3,Zambia,AMD,15.8
+2025 Q3,Zambia,Nvidia,209.2
+2025 Q3,Zimbabwe,AMD,37.6
+2025 Q3,Zimbabwe,Nvidia,305.6
+2025 Q4,Afghanistan,AMD,5.1000000000000005
+2025 Q4,Afghanistan,Nvidia,273.3
+2025 Q4,Albania,AMD,2.3
+2025 Q4,Albania,Nvidia,59.7
+2025 Q4,Algeria,AMD,281.79999999999995
+2025 Q4,Algeria,Nvidia,1728.1
+2025 Q4,Andorra,AMD,7.4
+2025 Q4,Andorra,Nvidia,89.4
+2025 Q4,Angola,AMD,265.1
+2025 Q4,Angola,Nvidia,2178.7
+2025 Q4,Antigua and Barbuda,AMD,0.5
+2025 Q4,Antigua and Barbuda,Nvidia,7.199999999999999
+2025 Q4,Argentina,AMD,29.599999999999998
+2025 Q4,Argentina,Nvidia,3549.7
+2025 Q4,Armenia,AMD,114.0
+2025 Q4,Armenia,Nvidia,785.3000000000001
+2025 Q4,Aruba,AMD,6.9
+2025 Q4,Aruba,Nvidia,137.4
+2025 Q4,Australia,AMD,20695.0
+2025 Q4,Australia,Nvidia,200997.0
+2025 Q4,Azerbaijan,AMD,52.599999999999994
+2025 Q4,Azerbaijan,Nvidia,606.3
+2025 Q4,Bahamas,AMD,21.6
+2025 Q4,Bahamas,Nvidia,244.1
+2025 Q4,Bahrain,AMD,35.5
+2025 Q4,Bahrain,Nvidia,1114.6
+2025 Q4,Bangladesh,AMD,21.8
+2025 Q4,Bangladesh,Nvidia,1576.8
+2025 Q4,Barbados,AMD,4.4
+2025 Q4,Barbados,Nvidia,84.0
+2025 Q4,Belarus,Nvidia,1404.4
+2025 Q4,Belize,AMD,10.8
+2025 Q4,Belize,Nvidia,59.0
+2025 Q4,Benin,AMD,19.8
+2025 Q4,Benin,Nvidia,244.4
+2025 Q4,Bermuda,AMD,12.4
+2025 Q4,Bermuda,Nvidia,168.39999999999998
+2025 Q4,Bhutan,AMD,8.1
+2025 Q4,Bhutan,Nvidia,66.9
+2025 Q4,Bolivia,AMD,4.8999999999999995
+2025 Q4,Bolivia,Nvidia,330.7
+2025 Q4,Bonaire,AMD,0.9
+2025 Q4,Bonaire,Nvidia,11.9
+2025 Q4,Bosnia and Herzegovina,AMD,26.3
+2025 Q4,Bosnia and Herzegovina,Nvidia,221.7
+2025 Q4,Botswana,AMD,0.30000000000000004
+2025 Q4,Botswana,Nvidia,21.4
+2025 Q4,Bouvet Island,Nvidia,3.2
+2025 Q4,Brazil,AMD,2275.4
+2025 Q4,Brazil,Google,4707.7
+2025 Q4,Brazil,Nvidia,19023.1
+2025 Q4,British Indian Ocean Territory,AMD,0.2
+2025 Q4,British Indian Ocean Territory,Nvidia,1.8
+2025 Q4,British Virgin Islands,AMD,7.6
+2025 Q4,British Virgin Islands,Nvidia,106.60000000000001
+2025 Q4,Brunei,AMD,11.299999999999999
+2025 Q4,Brunei,Nvidia,187.5
+2025 Q4,Burkina Faso,AMD,11.0
+2025 Q4,Burkina Faso,Nvidia,168.0
+2025 Q4,Cabo Verde,AMD,1.2
+2025 Q4,Cabo Verde,Nvidia,55.099999999999994
+2025 Q4,Cambodia,AMD,31.200000000000003
+2025 Q4,Cambodia,Nvidia,572.0999999999999
+2025 Q4,Cameroon,AMD,9.3
+2025 Q4,Cameroon,Nvidia,84.4
+2025 Q4,Canada,AMD,8564.599999999999
+2025 Q4,Canada,Google,4803.3
+2025 Q4,Canada,Nvidia,75111.3
+2025 Q4,Cayman Islands,AMD,139.2
+2025 Q4,Cayman Islands,Nvidia,1022.0
+2025 Q4,Central African Republic,AMD,2.4
+2025 Q4,Central African Republic,Nvidia,56.5
+2025 Q4,Chad,AMD,1.3
+2025 Q4,Chad,Nvidia,22.0
+2025 Q4,Chile,AMD,1758.8
+2025 Q4,Chile,Google,2250.2
+2025 Q4,Chile,Nvidia,9135.6
+2025 Q4,China,AMD,3499.3
+2025 Q4,China,Cambricon,29408.0
+2025 Q4,China,Huawei,619990.2
+2025 Q4,China,Nvidia,1439476.5
+2025 Q4,Colombia,AMD,51.599999999999994
+2025 Q4,Colombia,Nvidia,3510.3999999999996
+2025 Q4,Comoros,AMD,0.30000000000000004
+2025 Q4,Comoros,Nvidia,2.7
+2025 Q4,Cook Islands,AMD,43.8
+2025 Q4,Cook Islands,Nvidia,278.1
+2025 Q4,Costa Rica,AMD,12.600000000000001
+2025 Q4,Costa Rica,Nvidia,301.4
+2025 Q4,Cuba,AMD,0.2
+2025 Q4,Cuba,Nvidia,79.8
+2025 Q4,Curaçao,AMD,16.0
+2025 Q4,Curaçao,Nvidia,187.7
+2025 Q4,Democratic Republic of the Congo,AMD,28.3
+2025 Q4,Democratic Republic of the Congo,Nvidia,363.20000000000005
+2025 Q4,Djibouti,AMD,194.8
+2025 Q4,Djibouti,Nvidia,1042.7
+2025 Q4,Dominica,Nvidia,42.3
+2025 Q4,Dominican Republic,AMD,23.0
+2025 Q4,Dominican Republic,Nvidia,407.2
+2025 Q4,Ecuador,AMD,9.4
+2025 Q4,Ecuador,Nvidia,946.0999999999999
+2025 Q4,Egypt,AMD,6.6000000000000005
+2025 Q4,Egypt,Nvidia,676.1
+2025 Q4,El Salvador,AMD,2.9000000000000004
+2025 Q4,El Salvador,Nvidia,58.699999999999996
+2025 Q4,Equatorial Guinea,AMD,9.5
+2025 Q4,Equatorial Guinea,Nvidia,67.7
+2025 Q4,Eritrea,Nvidia,2.7
+2025 Q4,Eswatini,AMD,2.8
+2025 Q4,Eswatini,Nvidia,48.9
+2025 Q4,Ethiopia,AMD,286.4
+2025 Q4,Ethiopia,Nvidia,3320.6
+2025 Q4,European Union,AMD,61023.2
+2025 Q4,European Union,Google,202044.5
+2025 Q4,European Union,Nvidia,663787.4
+2025 Q4,Faroe Islands,AMD,50.900000000000006
+2025 Q4,Faroe Islands,Nvidia,354.40000000000003
+2025 Q4,Fiji,AMD,4.2
+2025 Q4,Fiji,Nvidia,104.6
+2025 Q4,French Guiana,Nvidia,9.0
+2025 Q4,French Polynesia,AMD,5.2
+2025 Q4,French Polynesia,Nvidia,91.9
+2025 Q4,French Southern Territories,Nvidia,4.8
+2025 Q4,Gabon,AMD,3.2
+2025 Q4,Gabon,Nvidia,96.6
+2025 Q4,Gambia,AMD,0.30000000000000004
+2025 Q4,Gambia,Nvidia,5.4
+2025 Q4,Georgia,AMD,13.7
+2025 Q4,Georgia,Nvidia,269.0
+2025 Q4,Ghana,AMD,89.7
+2025 Q4,Ghana,Nvidia,443.5
+2025 Q4,Gibraltar,AMD,7.5
+2025 Q4,Gibraltar,Nvidia,120.19999999999999
+2025 Q4,Greenland,AMD,1.8
+2025 Q4,Greenland,Nvidia,46.199999999999996
+2025 Q4,Grenada,AMD,0.5
+2025 Q4,Grenada,Nvidia,4.9
+2025 Q4,Guadeloupe,AMD,1.9
+2025 Q4,Guadeloupe,Nvidia,25.700000000000003
+2025 Q4,Guam,AMD,1.2
+2025 Q4,Guam,Nvidia,7.5
+2025 Q4,Guatemala,AMD,21.2
+2025 Q4,Guatemala,Nvidia,444.0
+2025 Q4,Guinea,AMD,5.7
+2025 Q4,Guinea,Nvidia,122.4
+2025 Q4,Guinea-Bissau,AMD,4.0
+2025 Q4,Guinea-Bissau,Nvidia,33.7
+2025 Q4,Guyana,AMD,7.4
+2025 Q4,Guyana,Nvidia,78.8
+2025 Q4,Haiti,AMD,9.0
+2025 Q4,Haiti,Nvidia,109.2
+2025 Q4,Honduras,AMD,10.4
+2025 Q4,Honduras,Nvidia,152.1
+2025 Q4,Iceland,AMD,8282.5
+2025 Q4,Iceland,Nvidia,64927.8
+2025 Q4,India,AMD,17374.4
+2025 Q4,India,Google,33417.0
+2025 Q4,India,Nvidia,153371.4
+2025 Q4,Indonesia,AMD,8256.3
+2025 Q4,Indonesia,Nvidia,97759.8
+2025 Q4,Iran,AMD,0.30000000000000004
+2025 Q4,Iran,Nvidia,8.2
+2025 Q4,Iraq,AMD,125.5
+2025 Q4,Iraq,Nvidia,1493.2
+2025 Q4,Israel,AMD,2851.0
+2025 Q4,Israel,Nvidia,30607.2
+2025 Q4,Ivory Coast,AMD,11.8
+2025 Q4,Ivory Coast,Nvidia,416.8
+2025 Q4,Jamaica,AMD,0.5
+2025 Q4,Jamaica,Nvidia,21.7
+2025 Q4,Japan,AMD,28587.9
+2025 Q4,Japan,Google,67630.1
+2025 Q4,Japan,Nvidia,239370.0
+2025 Q4,Jordan,AMD,51.7
+2025 Q4,Jordan,Nvidia,580.5
+2025 Q4,Kazakhstan,AMD,308.6
+2025 Q4,Kazakhstan,Nvidia,4913.1
+2025 Q4,Kenya,AMD,138.4
+2025 Q4,Kenya,Nvidia,1093.4
+2025 Q4,Kosovo,AMD,7.9
+2025 Q4,Kosovo,Nvidia,75.9
+2025 Q4,Kuwait,AMD,21.1
+2025 Q4,Kuwait,Nvidia,247.6
+2025 Q4,Kyrgyzstan,AMD,46.5
+2025 Q4,Kyrgyzstan,Nvidia,769.6
+2025 Q4,Laos,AMD,11.8
+2025 Q4,Laos,Nvidia,143.8
+2025 Q4,Lebanon,AMD,15.2
+2025 Q4,Lebanon,Nvidia,219.89999999999998
+2025 Q4,Lesotho,AMD,0.30000000000000004
+2025 Q4,Lesotho,Nvidia,7.1000000000000005
+2025 Q4,Liberia,AMD,6.0
+2025 Q4,Liberia,Nvidia,83.0
+2025 Q4,Libya,AMD,53.2
+2025 Q4,Libya,Nvidia,576.8
+2025 Q4,Liechtenstein,AMD,7.5
+2025 Q4,Liechtenstein,Nvidia,49.0
+2025 Q4,Madagascar,AMD,11.7
+2025 Q4,Madagascar,Nvidia,200.4
+2025 Q4,Malawi,AMD,10.6
+2025 Q4,Malawi,Nvidia,97.5
+2025 Q4,Malaysia,AMD,47926.7
+2025 Q4,Malaysia,Nvidia,450812.80000000005
+2025 Q4,Maldives,AMD,29.5
+2025 Q4,Maldives,Nvidia,272.1
+2025 Q4,Mali,Nvidia,20.6
+2025 Q4,Marshall Islands,AMD,2.0
+2025 Q4,Marshall Islands,Nvidia,14.100000000000001
+2025 Q4,Martinique,AMD,5.699999999999999
+2025 Q4,Martinique,Nvidia,60.5
+2025 Q4,Mauritania,AMD,1.7000000000000002
+2025 Q4,Mauritania,Nvidia,123.5
+2025 Q4,Mauritius,AMD,7.3999999999999995
+2025 Q4,Mauritius,Nvidia,140.2
+2025 Q4,Melilla,AMD,0.5
+2025 Q4,Melilla,Nvidia,4.6
+2025 Q4,Mexico,Nvidia,15407.1
+2025 Q4,Micronesia,Nvidia,3.9000000000000004
+2025 Q4,Micronesia and Palau,AMD,0.7
+2025 Q4,Micronesia and Palau,Nvidia,16.5
+2025 Q4,Moldova,AMD,8.8
+2025 Q4,Moldova,Nvidia,121.9
+2025 Q4,Monaco,AMD,4.6
+2025 Q4,Monaco,Nvidia,26.5
+2025 Q4,Mongolia,AMD,62.7
+2025 Q4,Mongolia,Nvidia,740.4
+2025 Q4,Montenegro,AMD,12.7
+2025 Q4,Montenegro,Nvidia,195.7
+2025 Q4,Montserrat,Nvidia,0.4
+2025 Q4,Morocco,AMD,130.0
+2025 Q4,Morocco,Nvidia,1518.0
+2025 Q4,Mozambique,AMD,1.8
+2025 Q4,Mozambique,Nvidia,160.3
+2025 Q4,Myanmar,AMD,0.2
+2025 Q4,Myanmar,Nvidia,5.1
+2025 Q4,Namibia,AMD,9.5
+2025 Q4,Namibia,Nvidia,112.2
+2025 Q4,Nauru,AMD,0.3
+2025 Q4,Nauru,Nvidia,7.2
+2025 Q4,Nepal,AMD,27.799999999999997
+2025 Q4,Nepal,Nvidia,145.2
+2025 Q4,New Caledonia,AMD,3.5999999999999996
+2025 Q4,New Caledonia,Nvidia,135.3
+2025 Q4,New Zealand,AMD,1492.8
+2025 Q4,New Zealand,Nvidia,14003.2
+2025 Q4,Nicaragua,AMD,2.0
+2025 Q4,Nicaragua,Nvidia,18.799999999999997
+2025 Q4,Niger,AMD,6.3999999999999995
+2025 Q4,Niger,Nvidia,34.4
+2025 Q4,Nigeria,AMD,36.7
+2025 Q4,Nigeria,Nvidia,414.3
+2025 Q4,North Macedonia,AMD,23.5
+2025 Q4,North Macedonia,Nvidia,308.3
+2025 Q4,Norway,AMD,8728.0
+2025 Q4,Norway,Nvidia,64248.5
+2025 Q4,Oman,AMD,460.90000000000003
+2025 Q4,Oman,Nvidia,5188.1
+2025 Q4,Pakistan,AMD,30.8
+2025 Q4,Pakistan,Nvidia,286.2
+2025 Q4,Palau,AMD,7.7
+2025 Q4,Palau,Nvidia,81.99999999999999
+2025 Q4,Palestine,AMD,5.0
+2025 Q4,Palestine,Nvidia,73.0
+2025 Q4,Panama,AMD,17.2
+2025 Q4,Panama,Nvidia,197.3
+2025 Q4,Papua New Guinea,AMD,8.9
+2025 Q4,Papua New Guinea,Nvidia,165.4
+2025 Q4,Paraguay,AMD,371.1
+2025 Q4,Paraguay,Nvidia,4138.4
+2025 Q4,Peru,AMD,94.7
+2025 Q4,Peru,Nvidia,1517.9
+2025 Q4,Philippines,AMD,252.6
+2025 Q4,Philippines,Nvidia,2338.8999999999996
+2025 Q4,Puerto Rico,AMD,0.8999999999999999
+2025 Q4,Puerto Rico,Nvidia,19.7
+2025 Q4,Qatar,AMD,446.79999999999995
+2025 Q4,Qatar,Nvidia,6071.3
+2025 Q4,Republic of the Congo,AMD,8.8
+2025 Q4,Republic of the Congo,Nvidia,323.7
+2025 Q4,Rwanda,AMD,15.600000000000001
+2025 Q4,Rwanda,Nvidia,308.6
+2025 Q4,Réunion,AMD,1.3
+2025 Q4,Réunion,Nvidia,14.2
+2025 Q4,Saint Helena,AMD,4.2
+2025 Q4,Saint Helena,Nvidia,30.8
+2025 Q4,Saint Kitts and Nevis,AMD,2.1
+2025 Q4,Saint Kitts and Nevis,Nvidia,34.099999999999994
+2025 Q4,Saint Lucia,AMD,5.6
+2025 Q4,Saint Lucia,Nvidia,203.6
+2025 Q4,Saint Pierre and Miquelon,AMD,1.8
+2025 Q4,Saint Pierre and Miquelon,Nvidia,19.1
+2025 Q4,Saint Vincent and the Grenadines,AMD,2.4
+2025 Q4,Saint Vincent and the Grenadines,Nvidia,19.5
+2025 Q4,Samoa,AMD,1.9
+2025 Q4,Samoa,Nvidia,15.200000000000001
+2025 Q4,Saudi Arabia,AMD,666.0
+2025 Q4,Saudi Arabia,Nvidia,7818.2
+2025 Q4,Senegal,AMD,0.6
+2025 Q4,Senegal,Nvidia,26.8
+2025 Q4,Serbia,AMD,52.2
+2025 Q4,Serbia,Nvidia,563.1
+2025 Q4,Seychelles,AMD,39.2
+2025 Q4,Seychelles,Nvidia,481.6
+2025 Q4,Sierra Leone,AMD,4.4
+2025 Q4,Sierra Leone,Nvidia,38.1
+2025 Q4,Singapore,AMD,7151.299999999999
+2025 Q4,Singapore,Google,7234.7
+2025 Q4,Singapore,Nvidia,37384.3
+2025 Q4,Sint Maarten,AMD,2.0999999999999996
+2025 Q4,Sint Maarten,Nvidia,62.2
+2025 Q4,Solomon Islands,Nvidia,0.9
+2025 Q4,Somalia,AMD,1.8
+2025 Q4,Somalia,Nvidia,72.1
+2025 Q4,South Africa,AMD,4186.3
+2025 Q4,South Africa,Nvidia,39599.8
+2025 Q4,South Korea,AMD,6043.6
+2025 Q4,South Korea,Nvidia,55120.100000000006
+2025 Q4,South Sudan,Nvidia,30.7
+2025 Q4,Sri Lanka,AMD,52.6
+2025 Q4,Sri Lanka,Nvidia,446.2
+2025 Q4,Sudan,Nvidia,1.7999999999999998
+2025 Q4,Suriname,AMD,9.9
+2025 Q4,Suriname,Nvidia,84.4
+2025 Q4,Switzerland,AMD,2074.7
+2025 Q4,Switzerland,Nvidia,21847.4
+2025 Q4,São Tomé and Príncipe,AMD,1.2
+2025 Q4,São Tomé and Príncipe,Nvidia,8.5
+2025 Q4,Tajikistan,AMD,0.5
+2025 Q4,Tajikistan,Nvidia,99.6
+2025 Q4,Tanzania,AMD,34.0
+2025 Q4,Tanzania,Nvidia,307.3
+2025 Q4,Thailand,AMD,13255.0
+2025 Q4,Thailand,Nvidia,68528.3
+2025 Q4,Timor-Leste,AMD,10.3
+2025 Q4,Timor-Leste,Nvidia,92.6
+2025 Q4,Togo,AMD,0.30000000000000004
+2025 Q4,Togo,Nvidia,19.7
+2025 Q4,Tokelau,Nvidia,2.1
+2025 Q4,Tonga,AMD,0.4
+2025 Q4,Tonga,Nvidia,10.6
+2025 Q4,Trinidad and Tobago,AMD,23.4
+2025 Q4,Trinidad and Tobago,Nvidia,337.3
+2025 Q4,Tunisia,AMD,6.8
+2025 Q4,Tunisia,Nvidia,146.1
+2025 Q4,Turkey,AMD,637.8
+2025 Q4,Turkey,Nvidia,7542.5
+2025 Q4,Turkmenistan,AMD,1.7
+2025 Q4,Turkmenistan,Nvidia,28.1
+2025 Q4,Turks and Caicos Islands,AMD,0.1
+2025 Q4,Turks and Caicos Islands,Nvidia,8.5
+2025 Q4,Tuvalu,AMD,0.4
+2025 Q4,Tuvalu,Nvidia,1.6
+2025 Q4,U.S. Virgin Islands,AMD,0.2
+2025 Q4,U.S. Virgin Islands,Nvidia,2.5
+2025 Q4,Uganda,AMD,1.5
+2025 Q4,Uganda,Nvidia,55.1
+2025 Q4,Ukraine,AMD,236.0
+2025 Q4,Ukraine,Nvidia,1704.5
+2025 Q4,United Arab Emirates,AMD,7078.200000000001
+2025 Q4,United Arab Emirates,Nvidia,74222.4
+2025 Q4,United Kingdom,AMD,30625.8
+2025 Q4,United Kingdom,Nvidia,245237.5
+2025 Q4,United States,AMD,790052.0
+2025 Q4,United States,Amazon,859167.0
+2025 Q4,United States,Google,2776882.5
+2025 Q4,United States,Nvidia,7491357.399999999
+2025 Q4,Unspecified,AMD,3.8
+2025 Q4,Unspecified,Nvidia,38.4
+2025 Q4,Uruguay,AMD,99.6
+2025 Q4,Uruguay,Nvidia,1002.3
+2025 Q4,Uzbekistan,AMD,37.900000000000006
+2025 Q4,Uzbekistan,Nvidia,3133.3
+2025 Q4,Vanuatu,AMD,3.3
+2025 Q4,Vanuatu,Nvidia,22.4
+2025 Q4,Vatican City,Nvidia,5.3
+2025 Q4,Venezuela,AMD,40.1
+2025 Q4,Venezuela,Nvidia,403.9
+2025 Q4,Wallis and Futuna,Nvidia,5.8
+2025 Q4,Yemen,AMD,0.2
+2025 Q4,Yemen,Nvidia,5.0
+2025 Q4,Zambia,AMD,18.299999999999997
+2025 Q4,Zambia,Nvidia,238.3
+2025 Q4,Zimbabwe,AMD,37.6
+2025 Q4,Zimbabwe,Nvidia,305.6
+2026 Q1,Afghanistan,AMD,5.1000000000000005
+2026 Q1,Afghanistan,Nvidia,273.3
+2026 Q1,Albania,AMD,2.3
+2026 Q1,Albania,Nvidia,59.7
+2026 Q1,Algeria,AMD,297.2
+2026 Q1,Algeria,Nvidia,1937.6
+2026 Q1,Andorra,AMD,7.4
+2026 Q1,Andorra,Nvidia,89.4
+2026 Q1,Angola,AMD,279.7
+2026 Q1,Angola,Nvidia,2378.8
+2026 Q1,Antigua and Barbuda,AMD,0.5
+2026 Q1,Antigua and Barbuda,Nvidia,7.199999999999999
+2026 Q1,Argentina,AMD,41.0
+2026 Q1,Argentina,Nvidia,3705.0
+2026 Q1,Armenia,AMD,202.89999999999998
+2026 Q1,Armenia,Nvidia,1999.1999999999998
+2026 Q1,Aruba,AMD,6.9
+2026 Q1,Aruba,Nvidia,137.4
+2026 Q1,Australia,AMD,26806.6
+2026 Q1,Australia,Nvidia,284439.3
+2026 Q1,Azerbaijan,AMD,57.4
+2026 Q1,Azerbaijan,Nvidia,670.2
+2026 Q1,Bahamas,AMD,22.0
+2026 Q1,Bahamas,Nvidia,249.5
+2026 Q1,Bahrain,AMD,40.4
+2026 Q1,Bahrain,Nvidia,1181.8000000000002
+2026 Q1,Bangladesh,AMD,31.7
+2026 Q1,Bangladesh,Nvidia,1712.8
+2026 Q1,Barbados,AMD,4.4
+2026 Q1,Barbados,Nvidia,84.0
+2026 Q1,Belarus,Nvidia,1404.4
+2026 Q1,Belize,AMD,10.8
+2026 Q1,Belize,Nvidia,59.0
+2026 Q1,Benin,AMD,20.8
+2026 Q1,Benin,Nvidia,258.4
+2026 Q1,Bermuda,AMD,12.799999999999999
+2026 Q1,Bermuda,Nvidia,174.1
+2026 Q1,Bhutan,AMD,8.1
+2026 Q1,Bhutan,Nvidia,66.9
+2026 Q1,Bolivia,AMD,5.199999999999999
+2026 Q1,Bolivia,Nvidia,335.1
+2026 Q1,Bonaire,AMD,0.9
+2026 Q1,Bonaire,Nvidia,11.9
+2026 Q1,Bosnia and Herzegovina,AMD,28.6
+2026 Q1,Bosnia and Herzegovina,Nvidia,254.0
+2026 Q1,Botswana,AMD,0.30000000000000004
+2026 Q1,Botswana,Nvidia,21.4
+2026 Q1,Bouvet Island,Nvidia,3.2
+2026 Q1,Brazil,AMD,2864.2
+2026 Q1,Brazil,Google,5623.1
+2026 Q1,Brazil,Nvidia,27061.2
+2026 Q1,British Indian Ocean Territory,AMD,0.2
+2026 Q1,British Indian Ocean Territory,Nvidia,1.8
+2026 Q1,British Virgin Islands,AMD,7.6
+2026 Q1,British Virgin Islands,Nvidia,106.60000000000001
+2026 Q1,Brunei,AMD,11.799999999999999
+2026 Q1,Brunei,Nvidia,196.20000000000002
+2026 Q1,Burkina Faso,AMD,11.0
+2026 Q1,Burkina Faso,Nvidia,168.0
+2026 Q1,Cabo Verde,AMD,1.2
+2026 Q1,Cabo Verde,Nvidia,55.099999999999994
+2026 Q1,Cambodia,AMD,35.7
+2026 Q1,Cambodia,Nvidia,635.2
+2026 Q1,Cameroon,AMD,10.7
+2026 Q1,Cameroon,Nvidia,103.5
+2026 Q1,Canada,AMD,10191.0
+2026 Q1,Canada,Google,4803.3
+2026 Q1,Canada,Nvidia,97316.1
+2026 Q1,Cayman Islands,AMD,139.6
+2026 Q1,Cayman Islands,Nvidia,1028.5
+2026 Q1,Central African Republic,AMD,2.4
+2026 Q1,Central African Republic,Nvidia,56.5
+2026 Q1,Ceuta,AMD,0.9
+2026 Q1,Ceuta,Nvidia,12.1
+2026 Q1,Chad,AMD,1.3
+2026 Q1,Chad,Nvidia,22.0
+2026 Q1,Chile,AMD,2033.2
+2026 Q1,Chile,Google,2676.8
+2026 Q1,Chile,Nvidia,12881.7
+2026 Q1,China,AMD,10498.0
+2026 Q1,China,Cambricon,39058.7
+2026 Q1,China,Huawei,775438.0
+2026 Q1,China,Nvidia,1603127.5999999999
+2026 Q1,Colombia,AMD,56.300000000000004
+2026 Q1,Colombia,Nvidia,3573.9
+2026 Q1,Comoros,AMD,0.30000000000000004
+2026 Q1,Comoros,Nvidia,2.7
+2026 Q1,Cook Islands,AMD,43.8
+2026 Q1,Cook Islands,Nvidia,278.1
+2026 Q1,Costa Rica,AMD,13.5
+2026 Q1,Costa Rica,Nvidia,313.0
+2026 Q1,Cuba,AMD,0.2
+2026 Q1,Cuba,Nvidia,79.8
+2026 Q1,Curaçao,AMD,16.799999999999997
+2026 Q1,Curaçao,Nvidia,198.7
+2026 Q1,Democratic Republic of the Congo,AMD,28.799999999999997
+2026 Q1,Democratic Republic of the Congo,Nvidia,368.8
+2026 Q1,Djibouti,AMD,194.8
+2026 Q1,Djibouti,Nvidia,1042.7
+2026 Q1,Dominica,Nvidia,42.3
+2026 Q1,Dominican Republic,AMD,25.6
+2026 Q1,Dominican Republic,Nvidia,442.0
+2026 Q1,Ecuador,AMD,11.100000000000001
+2026 Q1,Ecuador,Nvidia,970.0
+2026 Q1,Egypt,AMD,6.6000000000000005
+2026 Q1,Egypt,Nvidia,676.1
+2026 Q1,El Salvador,AMD,4.4
+2026 Q1,El Salvador,Nvidia,80.1
+2026 Q1,Equatorial Guinea,AMD,9.5
+2026 Q1,Equatorial Guinea,Nvidia,67.7
+2026 Q1,Eritrea,Nvidia,2.7
+2026 Q1,Eswatini,AMD,2.8
+2026 Q1,Eswatini,Nvidia,48.9
+2026 Q1,Ethiopia,AMD,295.8
+2026 Q1,Ethiopia,Nvidia,3450.4
+2026 Q1,European Union,AMD,76181.2
+2026 Q1,European Union,Google,225613.09999999998
+2026 Q1,European Union,Nvidia,870738.9
+2026 Q1,Faroe Islands,AMD,50.900000000000006
+2026 Q1,Faroe Islands,Nvidia,354.40000000000003
+2026 Q1,Fiji,AMD,4.2
+2026 Q1,Fiji,Nvidia,104.6
+2026 Q1,French Guiana,Nvidia,9.0
+2026 Q1,French Polynesia,AMD,5.5
+2026 Q1,French Polynesia,Nvidia,96.7
+2026 Q1,French Southern Territories,Nvidia,4.8
+2026 Q1,Gabon,AMD,4.1
+2026 Q1,Gabon,Nvidia,108.8
+2026 Q1,Gambia,AMD,1.1
+2026 Q1,Gambia,Nvidia,17.3
+2026 Q1,Georgia,AMD,14.3
+2026 Q1,Georgia,Nvidia,278.1
+2026 Q1,Ghana,AMD,94.3
+2026 Q1,Ghana,Nvidia,507.9
+2026 Q1,Gibraltar,AMD,7.5
+2026 Q1,Gibraltar,Nvidia,120.19999999999999
+2026 Q1,Greenland,AMD,1.8
+2026 Q1,Greenland,Nvidia,46.199999999999996
+2026 Q1,Grenada,AMD,0.5
+2026 Q1,Grenada,Nvidia,4.9
+2026 Q1,Guadeloupe,AMD,2.3
+2026 Q1,Guadeloupe,Nvidia,31.3
+2026 Q1,Guam,AMD,1.2
+2026 Q1,Guam,Nvidia,7.5
+2026 Q1,Guatemala,AMD,22.6
+2026 Q1,Guatemala,Nvidia,463.6
+2026 Q1,Guinea,AMD,5.7
+2026 Q1,Guinea,Nvidia,122.4
+2026 Q1,Guinea-Bissau,AMD,4.0
+2026 Q1,Guinea-Bissau,Nvidia,33.7
+2026 Q1,Guyana,AMD,7.6000000000000005
+2026 Q1,Guyana,Nvidia,82.19999999999999
+2026 Q1,Haiti,AMD,9.0
+2026 Q1,Haiti,Nvidia,109.2
+2026 Q1,Honduras,AMD,11.1
+2026 Q1,Honduras,Nvidia,161.7
+2026 Q1,Iceland,AMD,8844.9
+2026 Q1,Iceland,Nvidia,72606.0
+2026 Q1,India,AMD,21142.699999999997
+2026 Q1,India,Google,39276.3
+2026 Q1,India,Nvidia,204820.7
+2026 Q1,Indonesia,AMD,11916.2
+2026 Q1,Indonesia,Nvidia,147726.8
+2026 Q1,Iran,AMD,0.30000000000000004
+2026 Q1,Iran,Nvidia,8.2
+2026 Q1,Iraq,AMD,125.5
+2026 Q1,Iraq,Nvidia,1493.2
+2026 Q1,Israel,AMD,3168.9
+2026 Q1,Israel,Nvidia,34947.6
+2026 Q1,Ivory Coast,AMD,15.3
+2026 Q1,Ivory Coast,Nvidia,463.6
+2026 Q1,Jamaica,AMD,0.8
+2026 Q1,Jamaica,Nvidia,27.299999999999997
+2026 Q1,Japan,AMD,30813.6
+2026 Q1,Japan,Google,71090.79999999999
+2026 Q1,Japan,Nvidia,269757.2
+2026 Q1,Jordan,AMD,57.9
+2026 Q1,Jordan,Nvidia,665.4
+2026 Q1,Kazakhstan,AMD,311.0
+2026 Q1,Kazakhstan,Nvidia,4947.4
+2026 Q1,Kenya,AMD,138.60000000000002
+2026 Q1,Kenya,Nvidia,1096.1999999999998
+2026 Q1,Kosovo,AMD,10.8
+2026 Q1,Kosovo,Nvidia,115.2
+2026 Q1,Kuwait,AMD,23.2
+2026 Q1,Kuwait,Nvidia,277.0
+2026 Q1,Kyrgyzstan,AMD,54.3
+2026 Q1,Kyrgyzstan,Nvidia,876.2
+2026 Q1,Laos,AMD,12.200000000000001
+2026 Q1,Laos,Nvidia,149.8
+2026 Q1,Lebanon,AMD,21.4
+2026 Q1,Lebanon,Nvidia,304.8
+2026 Q1,Lesotho,AMD,0.30000000000000004
+2026 Q1,Lesotho,Nvidia,7.1000000000000005
+2026 Q1,Liberia,AMD,6.4
+2026 Q1,Liberia,Nvidia,88.89999999999999
+2026 Q1,Libya,AMD,56.6
+2026 Q1,Libya,Nvidia,622.5
+2026 Q1,Liechtenstein,AMD,8.1
+2026 Q1,Liechtenstein,Nvidia,56.599999999999994
+2026 Q1,Madagascar,AMD,11.7
+2026 Q1,Madagascar,Nvidia,200.4
+2026 Q1,Malawi,AMD,10.6
+2026 Q1,Malawi,Nvidia,97.5
+2026 Q1,Malaysia,AMD,50410.2
+2026 Q1,Malaysia,Nvidia,484719.0
+2026 Q1,Maldives,AMD,48.0
+2026 Q1,Maldives,Nvidia,525.1
+2026 Q1,Mali,Nvidia,20.6
+2026 Q1,Marshall Islands,AMD,2.0
+2026 Q1,Marshall Islands,Nvidia,14.100000000000001
+2026 Q1,Martinique,AMD,5.699999999999999
+2026 Q1,Martinique,Nvidia,60.5
+2026 Q1,Mauritania,AMD,1.7000000000000002
+2026 Q1,Mauritania,Nvidia,123.5
+2026 Q1,Mauritius,AMD,7.6
+2026 Q1,Mauritius,Nvidia,143.6
+2026 Q1,Melilla,AMD,0.5
+2026 Q1,Melilla,Nvidia,4.6
+2026 Q1,Mexico,Nvidia,15407.1
+2026 Q1,Micronesia,Nvidia,3.9000000000000004
+2026 Q1,Micronesia and Palau,AMD,0.7
+2026 Q1,Micronesia and Palau,Nvidia,16.5
+2026 Q1,Moldova,AMD,10.399999999999999
+2026 Q1,Moldova,Nvidia,142.5
+2026 Q1,Monaco,AMD,4.6
+2026 Q1,Monaco,Nvidia,26.5
+2026 Q1,Mongolia,AMD,65.19999999999999
+2026 Q1,Mongolia,Nvidia,774.9
+2026 Q1,Montenegro,AMD,14.6
+2026 Q1,Montenegro,Nvidia,220.8
+2026 Q1,Montserrat,Nvidia,0.4
+2026 Q1,Morocco,AMD,160.9
+2026 Q1,Morocco,Nvidia,1940.7
+2026 Q1,Mozambique,AMD,1.8
+2026 Q1,Mozambique,Nvidia,160.3
+2026 Q1,Myanmar,AMD,0.6
+2026 Q1,Myanmar,Nvidia,10.5
+2026 Q1,Namibia,AMD,10.5
+2026 Q1,Namibia,Nvidia,124.5
+2026 Q1,Nauru,AMD,0.3
+2026 Q1,Nauru,Nvidia,7.2
+2026 Q1,Nepal,AMD,35.1
+2026 Q1,Nepal,Nvidia,243.9
+2026 Q1,New Caledonia,AMD,3.5999999999999996
+2026 Q1,New Caledonia,Nvidia,135.3
+2026 Q1,New Zealand,AMD,1666.5
+2026 Q1,New Zealand,Nvidia,16373.9
+2026 Q1,Nicaragua,AMD,2.0
+2026 Q1,Nicaragua,Nvidia,18.799999999999997
+2026 Q1,Niger,AMD,6.6
+2026 Q1,Niger,Nvidia,37.4
+2026 Q1,Nigeria,AMD,41.8
+2026 Q1,Nigeria,Nvidia,484.70000000000005
+2026 Q1,North Macedonia,AMD,28.6
+2026 Q1,North Macedonia,Nvidia,378.0
+2026 Q1,Norway,AMD,10600.400000000001
+2026 Q1,Norway,Nvidia,89813.0
+2026 Q1,Oman,AMD,466.90000000000003
+2026 Q1,Oman,Nvidia,5268.9
+2026 Q1,Pakistan,AMD,35.6
+2026 Q1,Pakistan,Nvidia,352.79999999999995
+2026 Q1,Palau,AMD,7.7
+2026 Q1,Palau,Nvidia,81.99999999999999
+2026 Q1,Palestine,AMD,5.0
+2026 Q1,Palestine,Nvidia,73.0
+2026 Q1,Panama,AMD,17.2
+2026 Q1,Panama,Nvidia,197.3
+2026 Q1,Papua New Guinea,AMD,9.100000000000001
+2026 Q1,Papua New Guinea,Nvidia,168.0
+2026 Q1,Paraguay,AMD,372.7
+2026 Q1,Paraguay,Nvidia,4161.1
+2026 Q1,Peru,AMD,94.7
+2026 Q1,Peru,Nvidia,1517.9
+2026 Q1,Philippines,AMD,286.6
+2026 Q1,Philippines,Nvidia,2802.5
+2026 Q1,Puerto Rico,AMD,0.8999999999999999
+2026 Q1,Puerto Rico,Nvidia,19.7
+2026 Q1,Qatar,AMD,456.5
+2026 Q1,Qatar,Nvidia,6204.6
+2026 Q1,Republic of the Congo,AMD,9.1
+2026 Q1,Republic of the Congo,Nvidia,327.29999999999995
+2026 Q1,Rwanda,AMD,16.700000000000003
+2026 Q1,Rwanda,Nvidia,324.6
+2026 Q1,Réunion,AMD,1.3
+2026 Q1,Réunion,Nvidia,14.2
+2026 Q1,Saint Helena,AMD,4.2
+2026 Q1,Saint Helena,Nvidia,30.8
+2026 Q1,Saint Kitts and Nevis,AMD,2.1
+2026 Q1,Saint Kitts and Nevis,Nvidia,34.099999999999994
+2026 Q1,Saint Lucia,AMD,6.4
+2026 Q1,Saint Lucia,Nvidia,215.39999999999998
+2026 Q1,Saint Pierre and Miquelon,AMD,1.8
+2026 Q1,Saint Pierre and Miquelon,Nvidia,19.1
+2026 Q1,Saint Vincent and the Grenadines,AMD,2.4
+2026 Q1,Saint Vincent and the Grenadines,Nvidia,19.5
+2026 Q1,Samoa,AMD,1.9
+2026 Q1,Samoa,Nvidia,15.200000000000001
+2026 Q1,Saudi Arabia,AMD,824.7
+2026 Q1,Saudi Arabia,Nvidia,9984.5
+2026 Q1,Senegal,AMD,0.6
+2026 Q1,Senegal,Nvidia,26.8
+2026 Q1,Serbia,AMD,95.0
+2026 Q1,Serbia,Nvidia,1146.9
+2026 Q1,Seychelles,AMD,39.6
+2026 Q1,Seychelles,Nvidia,487.4
+2026 Q1,Sierra Leone,AMD,5.1
+2026 Q1,Sierra Leone,Nvidia,46.8
+2026 Q1,Singapore,AMD,7151.299999999999
+2026 Q1,Singapore,Google,7234.7
+2026 Q1,Singapore,Nvidia,37384.3
+2026 Q1,Sint Maarten,AMD,2.0999999999999996
+2026 Q1,Sint Maarten,Nvidia,62.2
+2026 Q1,Solomon Islands,Nvidia,0.9
+2026 Q1,Somalia,AMD,2.5
+2026 Q1,Somalia,Nvidia,83.1
+2026 Q1,South Africa,AMD,4384.3
+2026 Q1,South Africa,Nvidia,42303.8
+2026 Q1,South Georgia,AMD,0.2
+2026 Q1,South Georgia,Nvidia,2.8
+2026 Q1,South Korea,AMD,7505.200000000001
+2026 Q1,South Korea,Nvidia,75075.0
+2026 Q1,South Sudan,Nvidia,30.7
+2026 Q1,Sri Lanka,AMD,58.6
+2026 Q1,Sri Lanka,Nvidia,527.0
+2026 Q1,Sudan,Nvidia,1.7999999999999998
+2026 Q1,Suriname,AMD,10.4
+2026 Q1,Suriname,Nvidia,90.7
+2026 Q1,Switzerland,AMD,2452.8999999999996
+2026 Q1,Switzerland,Nvidia,27010.2
+2026 Q1,São Tomé and Príncipe,AMD,1.2
+2026 Q1,São Tomé and Príncipe,Nvidia,8.5
+2026 Q1,Tajikistan,AMD,0.5
+2026 Q1,Tajikistan,Nvidia,99.6
+2026 Q1,Tanzania,AMD,35.8
+2026 Q1,Tanzania,Nvidia,331.4
+2026 Q1,Thailand,AMD,14536.599999999999
+2026 Q1,Thailand,Nvidia,86027.0
+2026 Q1,Timor-Leste,AMD,11.3
+2026 Q1,Timor-Leste,Nvidia,108.30000000000001
+2026 Q1,Togo,AMD,0.30000000000000004
+2026 Q1,Togo,Nvidia,19.7
+2026 Q1,Tokelau,Nvidia,2.1
+2026 Q1,Tonga,AMD,0.4
+2026 Q1,Tonga,Nvidia,10.6
+2026 Q1,Trinidad and Tobago,AMD,24.4
+2026 Q1,Trinidad and Tobago,Nvidia,349.70000000000005
+2026 Q1,Tunisia,AMD,7.6
+2026 Q1,Tunisia,Nvidia,157.9
+2026 Q1,Turkey,AMD,805.4
+2026 Q1,Turkey,Nvidia,9830.2
+2026 Q1,Turkmenistan,AMD,1.7
+2026 Q1,Turkmenistan,Nvidia,28.1
+2026 Q1,Turks and Caicos Islands,AMD,0.1
+2026 Q1,Turks and Caicos Islands,Nvidia,8.5
+2026 Q1,Tuvalu,AMD,0.4
+2026 Q1,Tuvalu,Nvidia,1.6
+2026 Q1,U.S. Virgin Islands,AMD,0.2
+2026 Q1,U.S. Virgin Islands,Nvidia,2.5
+2026 Q1,Uganda,AMD,9.5
+2026 Q1,Uganda,Nvidia,164.4
+2026 Q1,Ukraine,AMD,241.7
+2026 Q1,Ukraine,Nvidia,1782.7
+2026 Q1,United Arab Emirates,AMD,7299.299999999999
+2026 Q1,United Arab Emirates,Nvidia,77241.2
+2026 Q1,United Kingdom,AMD,31320.3
+2026 Q1,United Kingdom,Nvidia,254719.8
+2026 Q1,United States,AMD,961312.6
+2026 Q1,United States,Amazon,1081246.0
+2026 Q1,United States,Google,3633813.2
+2026 Q1,United States,Nvidia,9829560.4
+2026 Q1,Unspecified,AMD,3.8
+2026 Q1,Unspecified,Nvidia,38.4
+2026 Q1,Uruguay,AMD,100.3
+2026 Q1,Uruguay,Nvidia,1013.5
+2026 Q1,Uzbekistan,AMD,49.9
+2026 Q1,Uzbekistan,Nvidia,3297.2
+2026 Q1,Vanuatu,AMD,3.3
+2026 Q1,Vanuatu,Nvidia,22.4
+2026 Q1,Vatican City,AMD,0.30000000000000004
+2026 Q1,Vatican City,Nvidia,8.399999999999999
+2026 Q1,Venezuela,AMD,40.8
+2026 Q1,Venezuela,Nvidia,413.7
+2026 Q1,Wallis and Futuna,Nvidia,5.8
+2026 Q1,Yemen,AMD,0.2
+2026 Q1,Yemen,Nvidia,5.0
+2026 Q1,Zambia,AMD,23.0
+2026 Q1,Zambia,Nvidia,302.5
+2026 Q1,Zimbabwe,AMD,37.6
+2026 Q1,Zimbabwe,Nvidia,305.6
+2026 Q2,Afghanistan,AMD,5.1000000000000005
+2026 Q2,Afghanistan,Nvidia,273.3
+2026 Q2,Albania,AMD,7.800000000000001
+2026 Q2,Albania,Nvidia,140.0
+2026 Q2,Algeria,AMD,311.4
+2026 Q2,Algeria,Nvidia,2145.7
+2026 Q2,Andorra,AMD,8.2
+2026 Q2,Andorra,Nvidia,101.0
+2026 Q2,Angola,AMD,287.6
+2026 Q2,Angola,Nvidia,2493.5
+2026 Q2,Antigua and Barbuda,AMD,0.5
+2026 Q2,Antigua and Barbuda,Nvidia,7.199999999999999
+2026 Q2,Argentina,AMD,41.7
+2026 Q2,Argentina,Nvidia,3716.3999999999996
+2026 Q2,Armenia,AMD,267.8
+2026 Q2,Armenia,Nvidia,2949.8
+2026 Q2,Aruba,AMD,6.9
+2026 Q2,Aruba,Nvidia,137.4
+2026 Q2,Australia,AMD,31407.0
+2026 Q2,Australia,Nvidia,351760.0
+2026 Q2,Azerbaijan,AMD,62.7
+2026 Q2,Azerbaijan,Nvidia,748.9
+2026 Q2,Bahamas,AMD,23.5
+2026 Q2,Bahamas,Nvidia,271.8
+2026 Q2,Bahrain,AMD,40.7
+2026 Q2,Bahrain,Nvidia,1186.6
+2026 Q2,Bangladesh,AMD,32.8
+2026 Q2,Bangladesh,Nvidia,1728.5
+2026 Q2,Barbados,AMD,4.4
+2026 Q2,Barbados,Nvidia,84.0
+2026 Q2,Belarus,Nvidia,1404.4
+2026 Q2,Belize,AMD,10.8
+2026 Q2,Belize,Nvidia,59.0
+2026 Q2,Benin,AMD,21.5
+2026 Q2,Benin,Nvidia,267.7
+2026 Q2,Bermuda,AMD,13.100000000000001
+2026 Q2,Bermuda,Nvidia,178.89999999999998
+2026 Q2,Bhutan,AMD,12.7
+2026 Q2,Bhutan,Nvidia,134.0
+2026 Q2,Bolivia,AMD,5.199999999999999
+2026 Q2,Bolivia,Nvidia,335.1
+2026 Q2,Bonaire,AMD,1.1
+2026 Q2,Bonaire,Nvidia,14.6
+2026 Q2,Bosnia and Herzegovina,AMD,32.8
+2026 Q2,Bosnia and Herzegovina,Nvidia,314.59999999999997
+2026 Q2,Botswana,AMD,0.30000000000000004
+2026 Q2,Botswana,Nvidia,21.4
+2026 Q2,Bouvet Island,Nvidia,3.2
+2026 Q2,Brazil,AMD,3563.8
+2026 Q2,Brazil,Google,5987.3
+2026 Q2,Brazil,Nvidia,37299.1
+2026 Q2,British Indian Ocean Territory,AMD,0.2
+2026 Q2,British Indian Ocean Territory,Nvidia,1.8
+2026 Q2,British Virgin Islands,AMD,7.6
+2026 Q2,British Virgin Islands,Nvidia,106.60000000000001
+2026 Q2,Brunei,AMD,11.799999999999999
+2026 Q2,Brunei,Nvidia,196.20000000000002
+2026 Q2,Burkina Faso,AMD,11.2
+2026 Q2,Burkina Faso,Nvidia,171.4
+2026 Q2,Cabo Verde,AMD,1.2
+2026 Q2,Cabo Verde,Nvidia,55.099999999999994
+2026 Q2,Cambodia,AMD,42.0
+2026 Q2,Cambodia,Nvidia,726.4
+2026 Q2,Cameroon,AMD,10.9
+2026 Q2,Cameroon,Nvidia,107.0
+2026 Q2,Canada,AMD,12356.900000000001
+2026 Q2,Canada,Google,4803.3
+2026 Q2,Canada,Nvidia,129012.6
+2026 Q2,Cayman Islands,AMD,139.6
+2026 Q2,Cayman Islands,Nvidia,1028.5
+2026 Q2,Central African Republic,AMD,2.6
+2026 Q2,Central African Republic,Nvidia,59.1
+2026 Q2,Ceuta,AMD,0.9
+2026 Q2,Ceuta,Nvidia,12.1
+2026 Q2,Chad,AMD,2.5
+2026 Q2,Chad,Nvidia,40.3
+2026 Q2,Chile,AMD,2120.3
+2026 Q2,Chile,Google,2722.2
+2026 Q2,Chile,Nvidia,14156.9
+2026 Q2,China,AMD,10498.0
+2026 Q2,China,Cambricon,51445.7
+2026 Q2,China,Huawei,978607.3
+2026 Q2,China,Nvidia,1666240.1
+2026 Q2,Colombia,AMD,76.7
+2026 Q2,Colombia,Nvidia,3871.6
+2026 Q2,Comoros,AMD,0.30000000000000004
+2026 Q2,Comoros,Nvidia,2.7
+2026 Q2,Cook Islands,AMD,43.8
+2026 Q2,Cook Islands,Nvidia,278.1
+2026 Q2,Costa Rica,AMD,18.0
+2026 Q2,Costa Rica,Nvidia,378.8
+2026 Q2,Cuba,AMD,0.2
+2026 Q2,Cuba,Nvidia,79.8
+2026 Q2,Curaçao,AMD,16.799999999999997
+2026 Q2,Curaçao,Nvidia,198.7
+2026 Q2,Democratic Republic of the Congo,AMD,29.4
+2026 Q2,Democratic Republic of the Congo,Nvidia,379.3
+2026 Q2,Djibouti,AMD,196.5
+2026 Q2,Djibouti,Nvidia,1069.6000000000001
+2026 Q2,Dominica,Nvidia,42.3
+2026 Q2,Dominican Republic,AMD,27.3
+2026 Q2,Dominican Republic,Nvidia,466.1
+2026 Q2,Ecuador,AMD,13.1
+2026 Q2,Ecuador,Nvidia,998.1
+2026 Q2,Egypt,AMD,8.7
+2026 Q2,Egypt,Nvidia,706.7
+2026 Q2,El Salvador,AMD,6.4
+2026 Q2,El Salvador,Nvidia,109.49999999999999
+2026 Q2,Equatorial Guinea,AMD,9.5
+2026 Q2,Equatorial Guinea,Nvidia,67.7
+2026 Q2,Eritrea,Nvidia,2.7
+2026 Q2,Eswatini,AMD,4.6
+2026 Q2,Eswatini,Nvidia,74.8
+2026 Q2,Ethiopia,AMD,296.2
+2026 Q2,Ethiopia,Nvidia,3455.0
+2026 Q2,European Union,AMD,89359.0
+2026 Q2,European Union,Google,232473.3
+2026 Q2,European Union,Nvidia,1063576.4
+2026 Q2,Falkland Islands,AMD,1.4000000000000001
+2026 Q2,Falkland Islands,Nvidia,20.200000000000003
+2026 Q2,Faroe Islands,AMD,50.900000000000006
+2026 Q2,Faroe Islands,Nvidia,354.40000000000003
+2026 Q2,Fiji,AMD,5.0
+2026 Q2,Fiji,Nvidia,117.5
+2026 Q2,French Guiana,Nvidia,9.0
+2026 Q2,French Polynesia,AMD,5.5
+2026 Q2,French Polynesia,Nvidia,96.7
+2026 Q2,French Southern Territories,Nvidia,4.8
+2026 Q2,Gabon,AMD,7.0
+2026 Q2,Gabon,Nvidia,150.7
+2026 Q2,Gambia,AMD,6.5
+2026 Q2,Gambia,Nvidia,96.5
+2026 Q2,Georgia,AMD,15.1
+2026 Q2,Georgia,Nvidia,290.0
+2026 Q2,Ghana,AMD,95.7
+2026 Q2,Ghana,Nvidia,528.6
+2026 Q2,Gibraltar,AMD,8.0
+2026 Q2,Gibraltar,Nvidia,127.19999999999999
+2026 Q2,Greenland,AMD,1.8
+2026 Q2,Greenland,Nvidia,46.199999999999996
+2026 Q2,Grenada,AMD,0.5
+2026 Q2,Grenada,Nvidia,4.9
+2026 Q2,Guadeloupe,AMD,2.3
+2026 Q2,Guadeloupe,Nvidia,31.3
+2026 Q2,Guam,AMD,1.2
+2026 Q2,Guam,Nvidia,7.5
+2026 Q2,Guatemala,AMD,24.5
+2026 Q2,Guatemala,Nvidia,490.6
+2026 Q2,Guinea,AMD,5.7
+2026 Q2,Guinea,Nvidia,122.4
+2026 Q2,Guinea-Bissau,AMD,4.0
+2026 Q2,Guinea-Bissau,Nvidia,33.7
+2026 Q2,Guyana,AMD,9.1
+2026 Q2,Guyana,Nvidia,103.5
+2026 Q2,Haiti,AMD,9.5
+2026 Q2,Haiti,Nvidia,118.0
+2026 Q2,Honduras,AMD,11.1
+2026 Q2,Honduras,Nvidia,161.7
+2026 Q2,Iceland,AMD,9757.6
+2026 Q2,Iceland,Nvidia,85962.1
+2026 Q2,India,AMD,32071.0
+2026 Q2,India,Google,44965.4
+2026 Q2,India,Nvidia,364739.9
+2026 Q2,Indonesia,AMD,15645.5
+2026 Q2,Indonesia,Nvidia,202300.7
+2026 Q2,Iran,AMD,0.30000000000000004
+2026 Q2,Iran,Nvidia,8.2
+2026 Q2,Iraq,AMD,130.1
+2026 Q2,Iraq,Nvidia,1560.0
+2026 Q2,Isle of Man,AMD,1.0
+2026 Q2,Isle of Man,Nvidia,14.7
+2026 Q2,Israel,AMD,3454.6000000000004
+2026 Q2,Israel,Nvidia,39129.0
+2026 Q2,Ivory Coast,AMD,15.8
+2026 Q2,Ivory Coast,Nvidia,472.6
+2026 Q2,Jamaica,AMD,1.3
+2026 Q2,Jamaica,Nvidia,35.3
+2026 Q2,Japan,AMD,34480.2
+2026 Q2,Japan,Google,72999.6
+2026 Q2,Japan,Nvidia,323412.2
+2026 Q2,Jordan,AMD,68.7
+2026 Q2,Jordan,Nvidia,822.3
+2026 Q2,Kazakhstan,AMD,329.5
+2026 Q2,Kazakhstan,Nvidia,5216.0
+2026 Q2,Kenya,AMD,151.8
+2026 Q2,Kenya,Nvidia,1289.3
+2026 Q2,Kosovo,AMD,13.0
+2026 Q2,Kosovo,Nvidia,147.5
+2026 Q2,Kuwait,AMD,44.2
+2026 Q2,Kuwait,Nvidia,582.4
+2026 Q2,Kyrgyzstan,AMD,61.0
+2026 Q2,Kyrgyzstan,Nvidia,973.0
+2026 Q2,Laos,AMD,13.4
+2026 Q2,Laos,Nvidia,167.8
+2026 Q2,Lebanon,AMD,23.299999999999997
+2026 Q2,Lebanon,Nvidia,333.1
+2026 Q2,Lesotho,AMD,0.30000000000000004
+2026 Q2,Lesotho,Nvidia,7.1000000000000005
+2026 Q2,Liberia,AMD,7.0
+2026 Q2,Liberia,Nvidia,98.8
+2026 Q2,Libya,AMD,58.9
+2026 Q2,Libya,Nvidia,656.5
+2026 Q2,Liechtenstein,AMD,8.1
+2026 Q2,Liechtenstein,Nvidia,56.599999999999994
+2026 Q2,Madagascar,AMD,12.5
+2026 Q2,Madagascar,Nvidia,213.10000000000002
+2026 Q2,Malawi,AMD,13.899999999999999
+2026 Q2,Malawi,Nvidia,144.9
+2026 Q2,Malaysia,AMD,58504.8
+2026 Q2,Malaysia,Nvidia,603173.2
+2026 Q2,Maldives,AMD,48.0
+2026 Q2,Maldives,Nvidia,525.1
+2026 Q2,Mali,Nvidia,20.6
+2026 Q2,Marshall Islands,AMD,2.0
+2026 Q2,Marshall Islands,Nvidia,14.100000000000001
+2026 Q2,Martinique,AMD,5.699999999999999
+2026 Q2,Martinique,Nvidia,60.5
+2026 Q2,Mauritania,AMD,8.3
+2026 Q2,Mauritania,Nvidia,219.29999999999998
+2026 Q2,Mauritius,AMD,13.899999999999999
+2026 Q2,Mauritius,Nvidia,235.6
+2026 Q2,Melilla,AMD,0.5
+2026 Q2,Melilla,Nvidia,4.6
+2026 Q2,Mexico,Nvidia,15407.1
+2026 Q2,Micronesia,Nvidia,3.9000000000000004
+2026 Q2,Micronesia and Palau,AMD,0.7
+2026 Q2,Micronesia and Palau,Nvidia,16.5
+2026 Q2,Moldova,AMD,11.8
+2026 Q2,Moldova,Nvidia,162.6
+2026 Q2,Monaco,AMD,4.6
+2026 Q2,Monaco,Nvidia,26.5
+2026 Q2,Mongolia,AMD,86.5
+2026 Q2,Mongolia,Nvidia,1086.8
+2026 Q2,Montenegro,AMD,15.7
+2026 Q2,Montenegro,Nvidia,236.7
+2026 Q2,Montserrat,Nvidia,0.4
+2026 Q2,Morocco,AMD,169.9
+2026 Q2,Morocco,Nvidia,2071.4
+2026 Q2,Mozambique,AMD,2.4000000000000004
+2026 Q2,Mozambique,Nvidia,168.3
+2026 Q2,Myanmar,AMD,1.4
+2026 Q2,Myanmar,Nvidia,21.3
+2026 Q2,Namibia,AMD,12.0
+2026 Q2,Namibia,Nvidia,148.2
+2026 Q2,Nauru,AMD,0.3
+2026 Q2,Nauru,Nvidia,7.2
+2026 Q2,Nepal,AMD,35.5
+2026 Q2,Nepal,Nvidia,251.2
+2026 Q2,New Caledonia,AMD,3.5999999999999996
+2026 Q2,New Caledonia,Nvidia,135.3
+2026 Q2,New Zealand,AMD,1952.6999999999998
+2026 Q2,New Zealand,Nvidia,20562.5
+2026 Q2,Nicaragua,AMD,2.0
+2026 Q2,Nicaragua,Nvidia,18.799999999999997
+2026 Q2,Niger,AMD,11.3
+2026 Q2,Niger,Nvidia,105.5
+2026 Q2,Nigeria,AMD,44.8
+2026 Q2,Nigeria,Nvidia,526.7
+2026 Q2,Norfolk Island,AMD,0.7
+2026 Q2,Norfolk Island,Nvidia,9.8
+2026 Q2,North Macedonia,AMD,76.9
+2026 Q2,North Macedonia,Nvidia,1085.3999999999999
+2026 Q2,Norway,AMD,12498.6
+2026 Q2,Norway,Nvidia,117589.6
+2026 Q2,Oman,AMD,505.2
+2026 Q2,Oman,Nvidia,5829.8
+2026 Q2,Pakistan,AMD,55.3
+2026 Q2,Pakistan,Nvidia,640.5
+2026 Q2,Palau,AMD,11.5
+2026 Q2,Palau,Nvidia,136.29999999999998
+2026 Q2,Palestine,AMD,9.2
+2026 Q2,Palestine,Nvidia,134.0
+2026 Q2,Panama,AMD,19.9
+2026 Q2,Panama,Nvidia,237.8
+2026 Q2,Papua New Guinea,AMD,10.8
+2026 Q2,Papua New Guinea,Nvidia,192.3
+2026 Q2,Paraguay,AMD,374.7
+2026 Q2,Paraguay,Nvidia,4189.5
+2026 Q2,Peru,AMD,100.9
+2026 Q2,Peru,Nvidia,1610.1
+2026 Q2,Philippines,AMD,932.5
+2026 Q2,Philippines,Nvidia,12254.600000000002
+2026 Q2,Puerto Rico,AMD,0.8999999999999999
+2026 Q2,Puerto Rico,Nvidia,19.7
+2026 Q2,Qatar,AMD,466.8
+2026 Q2,Qatar,Nvidia,6354.0
+2026 Q2,Republic of the Congo,AMD,9.1
+2026 Q2,Republic of the Congo,Nvidia,327.29999999999995
+2026 Q2,Rwanda,AMD,17.2
+2026 Q2,Rwanda,Nvidia,330.9
+2026 Q2,Réunion,AMD,1.3
+2026 Q2,Réunion,Nvidia,14.2
+2026 Q2,Saint Helena,AMD,4.2
+2026 Q2,Saint Helena,Nvidia,30.8
+2026 Q2,Saint Kitts and Nevis,AMD,2.1
+2026 Q2,Saint Kitts and Nevis,Nvidia,34.099999999999994
+2026 Q2,Saint Lucia,AMD,6.4
+2026 Q2,Saint Lucia,Nvidia,215.39999999999998
+2026 Q2,Saint Pierre and Miquelon,AMD,1.8
+2026 Q2,Saint Pierre and Miquelon,Nvidia,19.1
+2026 Q2,Saint Vincent and the Grenadines,AMD,2.4
+2026 Q2,Saint Vincent and the Grenadines,Nvidia,19.5
+2026 Q2,Samoa,AMD,1.9
+2026 Q2,Samoa,Nvidia,15.200000000000001
+2026 Q2,Saudi Arabia,AMD,998.3
+2026 Q2,Saudi Arabia,Nvidia,12524.9
+2026 Q2,Senegal,AMD,8.2
+2026 Q2,Senegal,Nvidia,139.5
+2026 Q2,Serbia,AMD,112.5
+2026 Q2,Serbia,Nvidia,1404.1999999999998
+2026 Q2,Seychelles,AMD,39.900000000000006
+2026 Q2,Seychelles,Nvidia,491.2
+2026 Q2,Sierra Leone,AMD,5.1
+2026 Q2,Sierra Leone,Nvidia,46.8
+2026 Q2,Singapore,AMD,7151.299999999999
+2026 Q2,Singapore,Google,7234.7
+2026 Q2,Singapore,Nvidia,37384.3
+2026 Q2,Sint Maarten,AMD,2.4
+2026 Q2,Sint Maarten,Nvidia,65.4
+2026 Q2,Solomon Islands,Nvidia,0.9
+2026 Q2,Somalia,AMD,2.5
+2026 Q2,Somalia,Nvidia,83.1
+2026 Q2,South Africa,AMD,4603.700000000001
+2026 Q2,South Africa,Nvidia,45513.9
+2026 Q2,South Georgia,AMD,0.2
+2026 Q2,South Georgia,Nvidia,2.8
+2026 Q2,South Korea,AMD,8924.1
+2026 Q2,South Korea,Nvidia,95838.9
+2026 Q2,South Sudan,Nvidia,30.7
+2026 Q2,Sri Lanka,AMD,60.9
+2026 Q2,Sri Lanka,Nvidia,561.4
+2026 Q2,Sudan,Nvidia,1.7999999999999998
+2026 Q2,Suriname,AMD,13.0
+2026 Q2,Suriname,Nvidia,128.1
+2026 Q2,Switzerland,AMD,2963.4
+2026 Q2,Switzerland,Nvidia,34482.5
+2026 Q2,São Tomé and Príncipe,AMD,1.2
+2026 Q2,São Tomé and Príncipe,Nvidia,8.5
+2026 Q2,Tajikistan,AMD,0.5
+2026 Q2,Tajikistan,Nvidia,99.6
+2026 Q2,Tanzania,AMD,37.7
+2026 Q2,Tanzania,Nvidia,360.2
+2026 Q2,Thailand,AMD,16065.3
+2026 Q2,Thailand,Nvidia,108395.7
+2026 Q2,Timor-Leste,AMD,12.0
+2026 Q2,Timor-Leste,Nvidia,117.3
+2026 Q2,Togo,AMD,0.30000000000000004
+2026 Q2,Togo,Nvidia,19.7
+2026 Q2,Tokelau,Nvidia,2.1
+2026 Q2,Tonga,AMD,0.4
+2026 Q2,Tonga,Nvidia,10.6
+2026 Q2,Trinidad and Tobago,AMD,24.4
+2026 Q2,Trinidad and Tobago,Nvidia,349.70000000000005
+2026 Q2,Tunisia,AMD,8.3
+2026 Q2,Tunisia,Nvidia,168.7
+2026 Q2,Turkey,AMD,946.3
+2026 Q2,Turkey,Nvidia,11892.8
+2026 Q2,Turkmenistan,AMD,1.9
+2026 Q2,Turkmenistan,Nvidia,31.700000000000003
+2026 Q2,Turks and Caicos Islands,AMD,0.1
+2026 Q2,Turks and Caicos Islands,Nvidia,8.5
+2026 Q2,Tuvalu,AMD,0.4
+2026 Q2,Tuvalu,Nvidia,1.6
+2026 Q2,U.S. Virgin Islands,AMD,0.2
+2026 Q2,U.S. Virgin Islands,Nvidia,2.5
+2026 Q2,Uganda,AMD,9.5
+2026 Q2,Uganda,Nvidia,164.4
+2026 Q2,Ukraine,AMD,258.3
+2026 Q2,Ukraine,Nvidia,2024.8
+2026 Q2,United Arab Emirates,AMD,7701.3
+2026 Q2,United Arab Emirates,Nvidia,83123.1
+2026 Q2,United Kingdom,AMD,34724.2
+2026 Q2,United Kingdom,Nvidia,304531.4
+2026 Q2,United States,AMD,1141797.1
+2026 Q2,United States,Amazon,1328284.3
+2026 Q2,United States,Google,4770337.3
+2026 Q2,United States,Nvidia,12470685.399999999
+2026 Q2,Unspecified,AMD,6.699999999999999
+2026 Q2,Unspecified,Nvidia,81.3
+2026 Q2,Uruguay,AMD,103.0
+2026 Q2,Uruguay,Nvidia,1052.3
+2026 Q2,Uzbekistan,AMD,62.300000000000004
+2026 Q2,Uzbekistan,Nvidia,3478.1
+2026 Q2,Vanuatu,AMD,3.3
+2026 Q2,Vanuatu,Nvidia,22.4
+2026 Q2,Vatican City,AMD,0.30000000000000004
+2026 Q2,Vatican City,Nvidia,8.399999999999999
+2026 Q2,Venezuela,AMD,43.3
+2026 Q2,Venezuela,Nvidia,451.5
+2026 Q2,Wallis and Futuna,Nvidia,5.8
+2026 Q2,Yemen,AMD,0.2
+2026 Q2,Yemen,Nvidia,5.0
+2026 Q2,Zambia,AMD,36.2
+2026 Q2,Zambia,Nvidia,495.79999999999995
+2026 Q2,Zimbabwe,AMD,39.7
+2026 Q2,Zimbabwe,Nvidia,336.4
