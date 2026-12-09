@@ -18,6 +18,10 @@ def q_date(q):
 
 
 country["date"] = country["quarter"].map(q_date)
+# share of world: each value (estimate and both percentiles) divided by the world point estimate of that quarter
+WORLD = country.groupby("quarter")["h100e"].sum()
+for col in ("h100e", "h100e_low", "h100e_high"):
+    country[f"{col}_share"] = country[col] / country["quarter"].map(WORLD)
 designer["date"] = designer["quarter"].map(q_date)
 
 # ---------------- map areas ----------------
@@ -179,42 +183,54 @@ def v2_figure(sel):
     base_layout(fig, margin=dict(l=8, r=12, t=4, b=40), bargap=0, dragmode=False)
     fig.update_xaxes(type="log", title=axis_title(f"Cumulative H100e through {sel['window'][1]} (log scale; bar = 5th–95th percentile)"),
                      gridcolor="#eeeeee", linecolor=GREY, fixedrange=True)
-    fig.update_yaxes(fixedrange=True, ticksuffix="  ", tickfont=dict(size=12))
+    fig.update_yaxes(fixedrange=True, ticksuffix="  ", tickfont=dict(size=12),
+                     tickmode="array", tickvals=labels)          # every row keeps its label, even in a short window
     return fig
 
 
 # ---------------- V3: timeline with uncertainty bands and export-control dates (when) ----------------
-def v3_figure(sel):
+def v3_figure(sel, measure="abs"):
+    share = measure == "share"
     cols = colour_of(sel)
     fig = go.Figure()
     lo_q, hi_q = sel["window"]
     if (lo_q, hi_q) != (QUARTERS[0], QUARTERS[-1]):
         fig.add_vrect(x0=q_date(lo_q) - pd.Timedelta(days=45), x1=q_date(hi_q) + pd.Timedelta(days=45),
                       fillcolor="#888888", opacity=0.1, line_width=0)
+    sfx = "_share" if share else ""
     for c, colour in cols.items():
         d = country[country["country"] == c].sort_values("date")
-        d = d[d["h100e"] >= 1e3]
+        if not share:
+            d = d[d["h100e"] >= 1e3]
         if d.empty:
             continue
-        fig.add_trace(go.Scatter(x=list(d["date"]) + list(d["date"][::-1]),
-                                 y=list(d["h100e_high"]) + list(d["h100e_low"].clip(lower=1e3)[::-1]),
-                                 fill="toself", fillcolor=colour, opacity=0.15, line_width=0, hoverinfo="skip"))
+        y, lo, hi = d[f"h100e{sfx}"], d[f"h100e_low{sfx}"], d[f"h100e_high{sfx}"]
+        if not share:
+            lo = lo.clip(lower=1e3)
+        if c == sel["focus"]:          # one band at a time (the focus country), so bands never pile up
+            fig.add_trace(go.Scatter(x=list(d["date"]) + list(d["date"][::-1]), y=list(hi) + list(lo[::-1]),
+                                     fill="toself", fillcolor=colour, opacity=0.18, line_width=0, hoverinfo="skip"))
+        val = (lambda v: f"{v:.1%}") if share else fmt
         fig.add_trace(go.Scatter(
-            x=d["date"], y=d["h100e"], mode="lines+markers", line=dict(color=colour, width=2.5),
+            x=d["date"], y=y, mode="lines+markers", line=dict(color=colour, width=2.5 if c == sel["focus"] else 1.8),
             marker=dict(size=4, color=colour), customdata=np.stack(
-                [d["quarter"], d["h100e"].map(fmt), d["h100e_low"].map(fmt), d["h100e_high"].map(fmt)], axis=-1),
-            hovertemplate=f"<b>{c}</b> %{{customdata[0]}}<br>%{{customdata[1]}} H100e (%{{customdata[2]}}–%{{customdata[3]}})<extra></extra>"))
-        last = d.iloc[-1]
-        fig.add_annotation(x=last["date"], y=np.log10(last["h100e"]), text=f"<b>{c}</b>", xanchor="left",
-                           showarrow=False, xshift=6, font=dict(color=colour, size=12))
+                [d["quarter"], y.map(val), lo.map(val), hi.map(val)], axis=-1),
+            hovertemplate=f"<b>{c}</b> %{{customdata[0]}}<br>%{{customdata[1]}}"
+                          + (" of world" if share else " H100e") + " (%{customdata[2]}–%{customdata[3]})<extra></extra>"))
+        fig.add_annotation(x=d["date"].iloc[-1], y=y.iloc[-1] if share else np.log10(y.iloc[-1]), text=f"<b>{c}</b>",
+                           xanchor="left", showarrow=False, xshift=6, font=dict(color=colour, size=12))
     for day, label in EVENTS:
         fig.add_vline(x=pd.Timestamp(day), line=dict(color=GREY, dash="dash", width=1))
         fig.add_annotation(x=pd.Timestamp(day), y=1, yref="paper", text=label, showarrow=False, xanchor="left",
                            yanchor="top", xshift=3, font=dict(size=10, color=TEXT))
     base_layout(fig, margin=dict(l=60, r=110, t=8, b=40), dragmode="select", selectdirection="h")
     fig.update_xaxes(title=axis_title("Quarter"), linecolor=GREY, fixedrange=True, showgrid=False)
-    fig.update_yaxes(type="log", title=axis_title("Cumulative H100e (log)"), gridcolor="#eeeeee", fixedrange=True,
-                     range=[3, 7.6])                                   # 1k to 40M; lower bands are clipped at 1k
+    if share:
+        fig.update_yaxes(title=axis_title("Share of world H100e"), tickformat=".0%", gridcolor="#eeeeee",
+                         fixedrange=True, rangemode="tozero")
+    else:
+        fig.update_yaxes(type="log", title=axis_title("Cumulative H100e (log)"), gridcolor="#eeeeee", fixedrange=True,
+                         range=[3, 7.6])                               # 1k to 40M; lower bands are clipped at 1k
     return fig
 
 
@@ -260,9 +276,9 @@ def v4_figure(sel):
 
 
 # ---------------- layout ----------------
-def view(title, graph_id, hint):
-    return html.Div(className="frame", children=[
-        html.Div(className="frame-title", children=[html.Span(title, id=f"{graph_id}-title")]),
+def view(title, graph_id, hint, size, controls=None):
+    return html.Div(className=f"frame {size}", children=[
+        html.Div(className="frame-title", children=[html.Span(title, id=f"{graph_id}-title"), controls]),
         html.Div(hint, className="frame-hint"),
         dcc.Graph(id=graph_id, className="graph", config={"displayModeBar": False}, responsive=True)])
 
@@ -277,13 +293,18 @@ app.layout = html.Div(className="page", children=[
         html.Button("Reset", id="reset", className="reset")]),
     html.Div(className="grid", children=[
         view("V1  Where: AI compute by country", "v1",
-             "Click a country to add or remove it · hover for its value"),
+             "Click a country to add or remove it · hover for its value", "narrow"),
         view("V3  When: cumulative compute of selected countries", "v3",
-             "Drag across quarters to set the time window · bands show the 5th–95th percentile range"),
+             "Drag across quarters to set the time window · the band shows the focus country's 5th–95th percentile range",
+             "wide", dcc.RadioItems(id="measure", className="measure", inline=True, value="abs",
+                                    options=[{"label": "H100e", "value": "abs"},
+                                             {"label": "Share of world", "value": "share"}])),
         view("V2  How much: ranking with uncertainty", "v2",
-             "Click a row to add or remove a country · values are cumulative through the window's last quarter"),
+             ["Click a row to add or remove a country · values are cumulative through the window's last quarter", html.Br(),
+              "Chips kept after declared re-exports, not an inventory of installed chips; "
+              "some may still be in transit or leave undeclared (Epoch AI)"], "wide"),
         view("V4  From whom: chip designers behind one country's compute", "v4",
-             "Shows the most recently clicked country · dotted lines bound the total's 90% range"),
+             "Shows the most recently clicked country · dotted lines bound the total's 90% range", "narrow"),
     ]),
     html.Div(className="footer", children=[
         "Data: Epoch AI, AI Chip Imports (estimates from customs and production records). "
@@ -350,9 +371,10 @@ def describe(sel):
 
 
 @app.callback(Output("v1", "figure"), Output("v2", "figure"), Output("v3", "figure"), Output("v4", "figure"),
-              Output("v4-title", "children"), Output("status", "children"), Input("sel", "data"))
-def redraw(sel):
-    return (v1_figure(sel), v2_figure(sel), v3_figure(sel), v4_figure(sel),
+              Output("v4-title", "children"), Output("status", "children"), Input("sel", "data"),
+              Input("measure", "value"))
+def redraw(sel, measure):
+    return (v1_figure(sel), v2_figure(sel), v3_figure(sel, measure), v4_figure(sel),
             f"V4  From whom: chip designers behind {sel['focus']}'s compute", describe(sel))
 
 
