@@ -151,12 +151,13 @@ def v1_figure(sel):
         fig.add_annotation(x=0.02 + i * 0.12, y=0, yanchor="top", xref="paper", yref="paper", showarrow=False, xanchor="left",
                            text=f"<span style='color:{colour};font-size:16px'>■</span> {label}", font=dict(size=11, color=TEXT))
     fig.add_annotation(x=0.62, y=0, yanchor="top", xref="paper", yref="paper", showarrow=False, xanchor="left",
-                       text="H100e, cumulative", font=dict(size=11, color=TEXT))
+                       text="H100e, cumulative; bins at powers of ten", font=dict(size=11, color=TEXT))
     return fig
 
 
 # ---------------- V2: ranking with uncertainty (how much; the comparison view) ----------------
 TOP_N = 15
+NAME_COL = 0.2          # share of the V2 width used by the name column
 
 
 def v2_figure(sel):
@@ -168,23 +169,30 @@ def v2_figure(sel):
     colour = [cols.get(c, GREY) for c in d.index]
     labels = [f"{c} (aggregate)" if c == "European Union" else c for c in d.index]
     fig = go.Figure()
-    # invisible full-width bars: the whole row is a click target
+    row_data = np.stack([d.index, d["h100e"].map(fmt), d["h100e_low"].map(fmt), d["h100e_high"].map(fmt)], axis=-1)
+    row_tip = "<b>%{customdata[0]}</b><br>%{customdata[1]} H100e<br>90% range %{customdata[2]}–%{customdata[3]}<extra></extra>"
+    # invisible full-width bars: the whole row is a click target, in the plot and in the name column
+    # (a trace with hoverinfo "skip" cannot be clicked, so the tooltip lives on these bars)
     fig.add_trace(go.Bar(y=labels, x=[d["h100e_high"].max() * 3] * len(d), base=[d["h100e_low"].min() / 3] * len(d),
-                         orientation="h", marker_color="rgba(0,0,0,0)", customdata=np.stack(
-                             [d.index, d["h100e"].map(fmt), d["h100e_low"].map(fmt), d["h100e_high"].map(fmt)], axis=-1),
-                         # the tooltip lives on the row (a trace with hoverinfo "skip" cannot be clicked)
-                         hovertemplate="<b>%{customdata[0]}</b><br>%{customdata[1]} H100e<br>"
-                                       "90% range %{customdata[2]}–%{customdata[3]}<extra></extra>"))
+                         orientation="h", marker_color="rgba(0,0,0,0)", customdata=row_data, hovertemplate=row_tip))
+    # names are text inside the figure, not axis tick labels: tick labels cannot be clicked in Plotly
+    fig.add_trace(go.Bar(y=labels, x=[1] * len(d), orientation="h", marker_color="rgba(0,0,0,0)", xaxis="x2",
+                         customdata=row_data, hovertemplate=row_tip))
+    fig.add_trace(go.Scatter(y=labels, x=[0.97] * len(d), mode="text", text=labels, textposition="middle left",
+                             textfont=dict(size=12, color=[INK if c == GREY else c for c in colour]),
+                             xaxis="x2", hoverinfo="skip"))
     for (c, r), lab, col in zip(d.iterrows(), labels, colour):
         fig.add_trace(go.Scatter(x=[max(r.h100e_low, 1), r.h100e_high], y=[lab, lab], mode="lines",
                                  line=dict(color=col, width=6), opacity=0.35, hoverinfo="skip"))
     fig.add_trace(go.Scatter(x=d["h100e"], y=labels, mode="markers", marker=dict(color=colour, size=9),
                              hoverinfo="skip"))
     base_layout(fig, margin=dict(l=8, r=12, t=4, b=40), bargap=0, dragmode=False)
-    fig.update_xaxes(type="log", title=axis_title(f"Cumulative H100e through {sel['window'][1]} (log scale; bar = 5th–95th percentile)"),
-                     gridcolor="#eeeeee", linecolor=GREY, fixedrange=True)
-    fig.update_yaxes(fixedrange=True, ticksuffix="  ", tickfont=dict(size=12),
-                     tickmode="array", tickvals=labels)          # every row keeps its label, even in a short window
+    fig.update_layout(xaxis=dict(domain=[NAME_COL, 1]),
+                      xaxis2=dict(domain=[0, NAME_COL], range=[0, 1], visible=False, fixedrange=True))
+    fig.layout.xaxis.update(type="log", title=axis_title(f"Cumulative H100e through {sel['window'][1]} "
+                                                          "(log scale; bar = 90% range)"),
+                            gridcolor="#eeeeee", linecolor=GREY, fixedrange=True)
+    fig.update_yaxes(fixedrange=True, showticklabels=False)
     return fig
 
 
@@ -198,15 +206,18 @@ def v3_figure(sel, measure="abs"):
         fig.add_vrect(x0=q_date(lo_q) - pd.Timedelta(days=45), x1=q_date(hi_q) + pd.Timedelta(days=45),
                       fillcolor="#888888", opacity=0.1, line_width=0)
     sfx = "_share" if share else ""
+    # log axis floor: the decade below the smallest value (band included) of any selected country, so nothing is cut off
+    picked = country[country["country"].isin(cols) & (country["h100e_low"] > 0)]
+    floor = max(0, int(np.floor(np.log10(picked["h100e_low"].min())))) if not picked.empty else 3
     for c, colour in cols.items():
         d = country[country["country"] == c].sort_values("date")
         if not share:
-            d = d[d["h100e"] >= 1e3]
+            d = d[d["h100e"] > 0]                                       # log axis: zero cannot be drawn
         if d.empty:
             continue
         y, lo, hi = d[f"h100e{sfx}"], d[f"h100e_low{sfx}"], d[f"h100e_high{sfx}"]
         if not share:
-            lo = lo.clip(lower=1e3)
+            lo = lo.clip(lower=10 ** floor)
         if c == sel["focus"]:          # one band at a time (the focus country), so bands never pile up
             fig.add_trace(go.Scatter(x=list(d["date"]) + list(d["date"][::-1]), y=list(hi) + list(lo[::-1]),
                                      fill="toself", fillcolor=colour, opacity=0.18, line_width=0, hoverinfo="skip"))
@@ -230,7 +241,7 @@ def v3_figure(sel, measure="abs"):
                          fixedrange=True, rangemode="tozero")
     else:
         fig.update_yaxes(type="log", title=axis_title("Cumulative H100e (log)"), gridcolor="#eeeeee", fixedrange=True,
-                         range=[3, 7.6])                               # 1k to 40M; lower bands are clipped at 1k
+                         range=[floor, 7.6], dtick=1)                   # lower band edges are clipped at the floor
     return fig
 
 
@@ -293,14 +304,18 @@ app.layout = html.Div(className="page", children=[
         html.Button("Reset", id="reset", className="reset")]),
     html.Div(className="grid", children=[
         view("V1  Where: AI compute by country", "v1",
-             "Click a country to add or remove it · hover for its value", "narrow"),
+             ["Click a country to add or remove it · hover for its value", html.Br(),
+              "The EU is one importer, so all member states share its colour"], "narrow"),
         view("V3  When: cumulative compute of selected countries", "v3",
-             "Drag across quarters to set the time window · the band shows the focus country's 5th–95th percentile range",
+             ["Drag across quarters to set the time window · the band is the focus country's 90% range "
+              "(5th–95th percentile)", html.Br(),
+              "Log scale because countries differ by orders of magnitude; Share of world gives a linear view"],
              "wide", dcc.RadioItems(id="measure", className="measure", inline=True, value="abs",
                                     options=[{"label": "H100e", "value": "abs"},
                                              {"label": "Share of world", "value": "share"}])),
         view("V2  How much: ranking with uncertainty", "v2",
-             ["Click a row to add or remove a country · values are cumulative through the window's last quarter", html.Br(),
+             ["Click a row or name to add or remove a country · cumulative through the window's last quarter · log scale",
+              html.Br(),
               "Chips kept after declared re-exports, not an inventory of installed chips; "
               "some may still be in transit or leave undeclared (Epoch AI)"], "wide"),
         view("V4  From whom: chip designers behind one country's compute", "v4",
@@ -309,7 +324,7 @@ app.layout = html.Div(className="page", children=[
     html.Div(className="footer", children=[
         "Data: Epoch AI, AI Chip Imports (estimates from customs and production records). "
         "H100e = compute relative to one Nvidia H100. "
-        "The EU is reported as one importer and drawn over all member states."]),
+        "Ranges are 90% ranges (5th–95th percentile)."]),
 ])
 
 
@@ -363,8 +378,12 @@ def update_selection(v1_click, v2_click, v3_box, _reset, sel):
 def describe(sel):
     snap = snapshot(sel["window"][1])
     world = snap["h100e"].sum()
-    share = lambda c: snap.loc[c, "h100e"] / world
-    parts = [f"{c} {share(c):.0%}" if share(c) >= 0.005 else f"{c} <1%" for c in sel["countries"] if c in snap.index]
+    def part(c):
+        r = snap.loc[c, ["h100e", "h100e_low", "h100e_high"]] / world
+        if r.h100e < 0.005:
+            return f"{c} <1%"
+        return f"{c} {r.h100e:.0%} ({r.h100e_low * 100:.0f}–{r.h100e_high:.0%})"
+    parts = [part(c) for c in sel["countries"] if c in snap.index]
     window = f"{sel['window'][0]}–{sel['window'][1]}"
     share = " · ".join(parts) if parts else "no country selected"
     return f"World: {fmt(world)} H100e through {sel['window'][1]} · share of world: {share} · window {window}"

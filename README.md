@@ -9,7 +9,7 @@ Live dashboard: https://inforvis-final.onrender.com/ (free hosting; the first lo
 Four linked views of estimated AI chip imports, measured in H100-equivalents (H100e):
 
 - **V1 Where**: world map in five bins, used to select countries
-- **V2 How much**: log-scale ranking with 5th–95th percentile ranges
+- **V2 How much**: log-scale ranking with 90% ranges (5th–95th percentile)
 - **V3 When**: cumulative compute over time, in H100e or as a share of the world, with US export-control dates
 - **V4 From whom**: chip designers behind one country's compute
 
@@ -27,7 +27,7 @@ Then open http://127.0.0.1:8050/.
 
 ## Example usage
 
-- Click a country on the map or a row in the ranking to add it (up to five); click again to remove it.
+- Click a country on the map or a row or name in the ranking to add it (up to five); click again to remove it.
 - Drag across quarters in V3 to set a time window; every view updates to that window. Press Reset to clear it.
 - Switch V3 between H100e and Share of world.
 - V4 shows the most recently clicked country.
