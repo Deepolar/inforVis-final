@@ -27,7 +27,7 @@ Then open http://127.0.0.1:8050/.
 
 ## Example usage
 
-- Click a country on the map or a row or name in the ranking to add it (up to five); click again to remove it.
+- Click a country on the map or a row or name in the ranking to add it (up to five); click again, or press × on its tag under the status line, to remove it.
 - Drag across quarters in V3 to set a time window; every view updates to that window. Press Reset to clear it.
 - Switch V3 between H100e and Share of world.
 - V4 shows the most recently clicked country.

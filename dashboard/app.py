@@ -2,7 +2,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
-from dash import Dash, dcc, html, Input, Output, State, ctx
+from dash import Dash, dcc, html, Input, Output, State, ctx, ALL, no_update
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "clean"
 
@@ -18,6 +18,7 @@ def q_date(q):
 
 
 country["date"] = country["quarter"].map(q_date)
+DATE_Q = {q_date(q): q for q in QUARTERS}         # date -> "2025 Q2" for hover labels
 # share of world: each value (estimate and both percentiles) divided by the world point estimate of that quarter
 WORLD = country.groupby("quarter")["h100e"].sum()
 for col in ("h100e", "h100e_low", "h100e_high"):
@@ -51,7 +52,7 @@ AREAS = (country[country["iso3"] != ""][["iso3", "country"]].drop_duplicates()
          .drop_duplicates("iso3"))
 
 # ---------------- colours ----------------
-# selected countries: Okabe-Ito hues (colour-blind safe), assigned in the order they were selected
+# selected countries: Okabe-Ito hues (colour-blind safe); a new country takes the first free one
 PICK = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00"]
 MAX_PICK = len(PICK)
 # map bins: one grey-blue ramp, light to dark (ordered data -> lightness); selected countries take their pick colour
@@ -69,7 +70,9 @@ INK, GREY, TEXT = "#222222", "#9aa3ad", "#555555"
 EVENTS = [("2022-10-07", "Oct 2022 US export controls"), ("2023-10-17", "Oct 2023 update"),
           ("2024-12-02", "Dec 2024 update")]
 
-DEFAULT = {"countries": ["United States", "China"], "focus": "China", "window": [QUARTERS[0], QUARTERS[-1]]}
+# each selected country keeps the colour it got when it was added, until it is removed
+DEFAULT = {"countries": ["United States", "China"], "colours": {"United States": PICK[0], "China": PICK[1]},
+           "focus": "China", "window": [QUARTERS[0], QUARTERS[-1]], "note": ""}
 
 
 def fmt(v):
@@ -82,7 +85,7 @@ def fmt(v):
 
 
 def colour_of(sel):
-    return {c: PICK[i] for i, c in enumerate(sel["countries"])}
+    return {c: sel["colours"][c] for c in sel["countries"]}
 
 
 def base_layout(fig, **kw):
@@ -197,6 +200,29 @@ def v2_figure(sel):
 
 
 # ---------------- V3: timeline with uncertainty bands and export-control dates (when) ----------------
+LABEL_GAP = 0.075       # minimum gap between V3 end labels, as a share of the plot height
+
+
+def spread(ends):
+    """End labels sorted by height -> same labels, at least LABEL_GAP apart. Labels that would overlap form a group
+    centred on the mean of their true heights, so each name moves as little as possible, up or down."""
+    groups = []                                            # each group: [list of labels, centre]
+    for e in ends:
+        groups.append([[e], e[0]])
+        while len(groups) > 1:
+            (lo, c_lo), (hi, c_hi) = groups[-2], groups[-1]
+            if c_lo + (len(lo) - 1) * LABEL_GAP / 2 + LABEL_GAP <= c_hi - (len(hi) - 1) * LABEL_GAP / 2:
+                break
+            members = lo + hi
+            groups[-2:] = [[members, float(np.mean([m[0] for m in members]))]]
+    out = []
+    for members, centre in groups:
+        n = len(members)
+        start = min(max(centre - (n - 1) * LABEL_GAP / 2, 0), 1 - (n - 1) * LABEL_GAP)   # keep the group inside the plot
+        out += [[start + i * LABEL_GAP] + m[1:] for i, m in enumerate(members)]
+    return out
+
+
 def v3_figure(sel, measure="abs"):
     share = measure == "share"
     cols = colour_of(sel)
@@ -209,6 +235,11 @@ def v3_figure(sel, measure="abs"):
     # log axis floor: the decade below the smallest value (band included) of any selected country, so nothing is cut off
     picked = country[country["country"].isin(cols) & (country["h100e_low"] > 0)]
     floor = max(0, int(np.floor(np.log10(picked["h100e_low"].min())))) if not picked.empty else 3
+    top = 7.6
+    if share:                          # fixed top, so label positions can be computed as fractions of the axis
+        f = picked[picked["country"] == sel["focus"]]["h100e_high_share"].max()
+        top = max(picked["h100e_share"].max(), 0 if np.isnan(f) else f) * 1.08 if not picked.empty else 1
+    ends = []                          # (axis fraction, country, colour, date) of each line's right end
     for c, colour in cols.items():
         d = country[country["country"] == c].sort_values("date")
         if not share:
@@ -228,20 +259,24 @@ def v3_figure(sel, measure="abs"):
                 [d["quarter"], y.map(val), lo.map(val), hi.map(val)], axis=-1),
             hovertemplate=f"<b>{c}</b> %{{customdata[0]}}<br>%{{customdata[1]}}"
                           + (" of world" if share else " H100e") + " (%{customdata[2]}–%{customdata[3]})<extra></extra>"))
-        fig.add_annotation(x=d["date"].iloc[-1], y=y.iloc[-1] if share else np.log10(y.iloc[-1]), text=f"<b>{c}</b>",
-                           xanchor="left", showarrow=False, xshift=6, font=dict(color=colour, size=12))
+        frac = y.iloc[-1] / top if share else (np.log10(y.iloc[-1]) - floor) / (top - floor)
+        ends.append([frac, c, colour, d["date"].iloc[-1]])
+    for frac, c, colour, x in spread(sorted(ends)):
+        fig.add_annotation(x=x, y=frac, yref="y domain", text=f"<b>{c}</b>", xanchor="left", yanchor="middle",
+                           showarrow=False, xshift=6, font=dict(color=colour, size=12))
     for day, label in EVENTS:
         fig.add_vline(x=pd.Timestamp(day), line=dict(color=GREY, dash="dash", width=1))
         fig.add_annotation(x=pd.Timestamp(day), y=1, yref="paper", text=label, showarrow=False, xanchor="left",
                            yanchor="top", xshift=3, font=dict(size=10, color=TEXT))
     base_layout(fig, margin=dict(l=60, r=110, t=8, b=40), dragmode="select", selectdirection="h")
-    fig.update_xaxes(title=axis_title("Quarter"), linecolor=GREY, fixedrange=True, showgrid=False)
+    fig.update_xaxes(title=axis_title("Quarter"), linecolor=GREY, fixedrange=True, showgrid=False,
+                     range=[q_date(QUARTERS[0]) - pd.Timedelta(days=30), q_date(QUARTERS[-1]) + pd.Timedelta(days=30)])
     if share:
         fig.update_yaxes(title=axis_title("Share of world H100e"), tickformat=".0%", gridcolor="#eeeeee",
-                         fixedrange=True, rangemode="tozero")
+                         fixedrange=True, range=[0, top])
     else:
         fig.update_yaxes(type="log", title=axis_title("Cumulative H100e (log)"), gridcolor="#eeeeee", fixedrange=True,
-                         range=[floor, 7.6], dtick=1)                   # lower band edges are clipped at the floor
+                         range=[floor, top], dtick=1)                   # lower band edges are clipped at the floor
     return fig
 
 
@@ -265,7 +300,8 @@ def v4_figure(sel):
     for g in present:
         fig.add_trace(go.Scatter(x=d.index, y=d[g], stackgroup="one", mode="lines", line=dict(width=0.5, color="white"),
                                  fillcolor=DESIGNER_COLORS[g], name=g,
-                                 hovertemplate=f"<b>{g}</b> %{{x|%Y}}: %{{y:,.0f}} H100e<extra></extra>"))
+                                 customdata=[DATE_Q[t] for t in d.index],
+                                 hovertemplate=f"<b>{g}</b> %{{customdata}}: %{{y:,.0f}} H100e<extra></extra>"))
     # direct labels at the right end, in stacking order
     if present:
         last = d[present].iloc[-1]
@@ -300,12 +336,18 @@ app.layout = html.Div(className="page", children=[
     dcc.Store(id="sel", data=DEFAULT),
     html.Div(className="header", children=[
         html.Div([html.H1("Where do the world's AI chips go? Global AI compute by country, 2022–2026"),
-                  html.Div(id="status", className="status")]),
+                  html.Div(id="status", className="status"),
+                  html.Div(id="picks", className="picks")]),
         html.Button("Reset", id="reset", className="reset")]),
     html.Div(className="grid", children=[
         view("V1  Where: AI compute by country", "v1",
              ["Click a country to add or remove it · hover for its value", html.Br(),
               "The EU is one importer, so all member states share its colour"], "narrow"),
+        view("V2  How much: ranking with uncertainty", "v2",
+             ["Click a row or name to add or remove a country · cumulative through the window's last quarter · log scale",
+              html.Br(),
+              "Chips kept after declared re-exports, not an inventory of installed chips; "
+              "some may still be in transit or leave undeclared (Epoch AI)"], "wide"),
         view("V3  When: cumulative compute of selected countries", "v3",
              ["Drag across quarters to set the time window · the band is the focus country's 90% range "
               "(5th–95th percentile)", html.Br(),
@@ -313,11 +355,6 @@ app.layout = html.Div(className="page", children=[
              "wide", dcc.RadioItems(id="measure", className="measure", inline=True, value="abs",
                                     options=[{"label": "H100e", "value": "abs"},
                                              {"label": "Share of world", "value": "share"}])),
-        view("V2  How much: ranking with uncertainty", "v2",
-             ["Click a row or name to add or remove a country · cumulative through the window's last quarter · log scale",
-              html.Br(),
-              "Chips kept after declared re-exports, not an inventory of installed chips; "
-              "some may still be in transit or leave undeclared (Epoch AI)"], "wide"),
         view("V4  From whom: chip designers behind one country's compute", "v4",
              "Shows the most recently clicked country · dotted lines bound the total's 90% range", "narrow"),
     ]),
@@ -329,16 +366,20 @@ app.layout = html.Div(className="page", children=[
 
 
 def toggle(sel, c):
-    sel = dict(sel)
-    chosen = list(sel["countries"])
+    sel = dict(sel, note="")
+    chosen, colours = list(sel["countries"]), dict(sel["colours"])
     if c in chosen:
         chosen.remove(c)
+        colours.pop(c)
         if sel["focus"] == c:
             sel["focus"] = chosen[-1] if chosen else c
+    elif len(chosen) >= MAX_PICK:
+        return dict(sel, note=f"Up to {MAX_PICK} countries: remove one before adding {c}")
     else:
-        chosen = (chosen + [c])[-MAX_PICK:]
+        chosen.append(c)
+        colours[c] = next(p for p in PICK if p not in colours.values())
         sel["focus"] = c
-    sel["countries"] = chosen
+    sel["countries"], sel["colours"] = chosen, colours
     return sel
 
 
@@ -356,6 +397,8 @@ def apply_event(sel, trigger, value):
             c = c[0]
         if c in set(country["country"]):
             return toggle(sel, c)
+    if trigger == "chip.n_clicks" and value:
+        return toggle(sel, ctx.triggered_id["country"])
     if trigger == "v3.selectedData":
         r = (value or {}).get("range", {}).get("x")
         if r:
@@ -368,11 +411,26 @@ def apply_event(sel, trigger, value):
 
 @app.callback(Output("sel", "data"),
               Input("v1", "clickData"), Input("v2", "clickData"), Input("v3", "selectedData"),
-              Input("reset", "n_clicks"), State("sel", "data"), prevent_initial_call=True)
-def update_selection(v1_click, v2_click, v3_box, _reset, sel):
-    trigger = f"{ctx.triggered_id}.{ctx.triggered[0]['prop_id'].split('.')[-1]}"
-    value = {"v1.clickData": v1_click, "v2.clickData": v2_click, "v3.selectedData": v3_box}.get(trigger)
+              Input("reset", "n_clicks"), Input({"type": "chip", "country": ALL}, "n_clicks"),
+              State("sel", "data"), prevent_initial_call=True)
+def update_selection(v1_click, v2_click, v3_box, _reset, _chips, sel):
+    tid = ctx.triggered_id
+    trigger = f"{tid['type'] if isinstance(tid, dict) else tid}.{ctx.triggered[0]['prop_id'].split('.')[-1]}"
+    if trigger == "chip.n_clicks" and not ctx.triggered[0]["value"]:
+        return no_update                     # chips were just redrawn, not clicked
+    value = {"v1.clickData": v1_click, "v2.clickData": v2_click, "v3.selectedData": v3_box,
+             "chip.n_clicks": ctx.triggered[0]["value"]}.get(trigger)
     return apply_event(sel, trigger, value)
+
+
+@app.callback(Output("picks", "children"), Input("sel", "data"))
+def picks(sel):
+    """Selected countries as tags with a remove button, so removing never depends on hitting the map again."""
+    tags = [html.Button([html.Span("●", style={"color": sel["colours"][c]}), f" {c} ", html.B("×")],
+                        id={"type": "chip", "country": c}, className="chip", title=f"Remove {c}")
+            for c in sel["countries"]]
+    count = html.Span(f"{len(sel['countries'])}/{MAX_PICK} selected", className="count")
+    return [count, *tags] + ([html.Span(sel["note"], className="note")] if sel.get("note") else [])
 
 
 def describe(sel):
