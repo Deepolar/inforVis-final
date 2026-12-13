@@ -13,9 +13,13 @@ Four linked views of estimated AI chip imports, measured in H100-equivalents (H1
 - **V3 When**: cumulative compute over time, in H100e or as a share of the world, with US export-control dates
 - **V4 From whom**: chip designers behind one country's compute
 
-## Run locally
+## Dependencies
 
-Requires Python 3.12.
+- Python 3.12
+- Dash 4.4.1, Plotly 7.1.0, pandas 3.0.6, numpy 2.5.2 (pinned in `dashboard/requirements.txt`)
+- gunicorn, only for hosting
+
+## Run locally
 
 ```bash
 pip install -r dashboard/requirements.txt
